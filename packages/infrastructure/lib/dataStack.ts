@@ -1,7 +1,13 @@
 import { RemovalPolicy, Stack, type StackProps } from "aws-cdk-lib";
 import * as dynamodb from "aws-cdk-lib/aws-dynamodb";
 import type { Construct } from "constructs";
-import { BUSINESSES_TABLE, MESSAGES_TABLE, USERS_TABLE } from "./constants";
+import {
+  BUSINESSES_TABLE,
+  MESSAGES_TABLE,
+  PROFILE_NJ_IDENTITY_BINDINGS_TABLE,
+  PROFILE_NJ_STAGES,
+  USERS_TABLE,
+} from "./constants";
 import { createDynamoDBTable } from "./stackUtils";
 export interface DataStackProps extends StackProps {
   stage: string;
@@ -130,5 +136,17 @@ export class DataStack extends Stack {
       removalPolicy,
     );
     this.messagesTable = createMessagesTable(this, messagesTableName, props.stage, removalPolicy);
+
+    // Maps a ProfileNJ user's Cognito username to the resident ID it signed up with. Written once
+    // by CognitoStack's pre sign-up trigger, so the API never has to trust the user-writable claim.
+    if (PROFILE_NJ_STAGES.includes(props.stage)) {
+      createDynamoDBTable(this, {
+        id: "ProfileNJIdentityBindingsTable",
+        tableName: `${PROFILE_NJ_IDENTITY_BINDINGS_TABLE}-${props.stage}`,
+        stage: props.stage,
+        removalPolicy,
+        partitionKey: { name: "cognitoUsername", type: dynamodb.AttributeType.STRING },
+      });
+    }
   }
 }

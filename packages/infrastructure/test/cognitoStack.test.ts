@@ -143,4 +143,96 @@ describe("CognitoStack", () => {
       expect(webClientProviders(template)).toEqual(["myNJ"]);
     });
   });
+
+  describe("ProfileNJ resident ID binding trigger", () => {
+    const BINDINGS_TABLE_ARN =
+      "arn:aws:dynamodb:us-east-1:123456789012:table/profile-nj-identity-bindings-table-dev";
+
+    const createDevTemplate = (): Template => {
+      process.env.PROFILE_NJ_OIDC_CONFIG_FILE = writeProfileNJConfigFile();
+      return createCognitoTemplate({ stage: "dev" });
+    };
+
+    const triggerLogicalId = (template: Template): string => {
+      const functions = Object.keys(template.findResources("AWS::Lambda::Function"));
+      expect(functions).toHaveLength(1);
+      return functions[0];
+    };
+
+    it("runs the trigger before Cognito creates a user in a ProfileNJ environment", () => {
+      const template = createDevTemplate();
+      const triggerId = triggerLogicalId(template);
+
+      expect(() => {
+        template.hasResourceProperties("AWS::Cognito::UserPool", {
+          LambdaConfig: { PreSignUp: { "Fn::GetAtt": [triggerId, "Arn"] } },
+        });
+        template.hasResourceProperties("AWS::Lambda::Function", {
+          Environment: {
+            Variables: Match.objectLike({
+              PROFILE_NJ_IDENTITY_BINDINGS_TABLE: "profile-nj-identity-bindings-table-dev",
+            }),
+          },
+        });
+      }).not.toThrow();
+    });
+
+    it("lets only this user pool invoke the trigger", () => {
+      const template = createDevTemplate();
+      const triggerId = triggerLogicalId(template);
+
+      expect(() => {
+        template.resourceCountIs("AWS::Lambda::Permission", 1);
+        template.hasResourceProperties("AWS::Lambda::Permission", {
+          Action: "lambda:InvokeFunction",
+          FunctionName: { "Fn::GetAtt": [triggerId, "Arn"] },
+          Principal: "cognito-idp.amazonaws.com",
+          SourceArn: { "Fn::GetAtt": [Match.stringLikeRegexp("^UserPool"), "Arn"] },
+        });
+      }).not.toThrow();
+    });
+
+    it("limits the trigger's DynamoDB access to writing and reading the binding table", () => {
+      const template = createDevTemplate();
+
+      const statements = Object.values(template.findResources("AWS::IAM::Policy")).flatMap(
+        (policy) =>
+          (policy as { Properties: { PolicyDocument: { Statement: { Action: unknown }[] } } })
+            .Properties.PolicyDocument.Statement,
+      );
+      const dynamoStatements = statements.filter((statement) =>
+        JSON.stringify(statement.Action).includes("dynamodb:"),
+      );
+      expect(dynamoStatements).toHaveLength(1);
+      expect(() =>
+        template.hasResourceProperties("AWS::IAM::Policy", {
+          PolicyDocument: {
+            Statement: Match.arrayWith([
+              Match.objectLike({
+                Action: ["dynamodb:GetItem", "dynamodb:PutItem"],
+                Effect: "Allow",
+                Resource: BINDINGS_TABLE_ARN,
+              }),
+            ]),
+          },
+        }),
+      ).not.toThrow();
+      template.resourcePropertiesCountIs(
+        "AWS::IAM::Role",
+        { ManagedPolicyArns: Match.anyValue() },
+        0,
+      );
+    });
+
+    it.each(["prod", "staging"])("adds no trigger in a non-ProfileNJ environment (%s)", (stage) => {
+      process.env.PROFILE_NJ_OIDC_CONFIG_FILE = writeProfileNJConfigFile();
+      const template = createCognitoTemplate({ stage });
+
+      template.resourceCountIs("AWS::Lambda::Function", 0);
+      template.resourceCountIs("AWS::Lambda::Permission", 0);
+      template.hasResourceProperties("AWS::Cognito::UserPool", {
+        LambdaConfig: Match.absent(),
+      });
+    });
+  });
 });

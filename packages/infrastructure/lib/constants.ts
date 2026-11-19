@@ -98,3 +98,4 @@ export const PROFILE_NJ_STAGES: readonly string[] = [DEV_STAGE];
 export const PROFILE_NJ_PROVIDER_NAME = "ProfileNJ";
 export const PROFILE_NJ_RESIDENT_ID_ATTRIBUTE_NAME = "profileNJResidentId";
 export const PROFILE_NJ_RESIDENT_ID_CLAIM = "https://login.nj.gov/claims/resident_id";
+export const PROFILE_NJ_IDENTITY_BINDINGS_TABLE = "profile-nj-identity-bindings-table";

@@ -115,7 +115,7 @@ describe("DataStack", () => {
       });
       const template = Template.fromStack(stack);
 
-      template.resourceCountIs("AWS::DynamoDB::Table", 3);
+      template.resourceCountIs("AWS::DynamoDB::Table", 4);
 
       template.hasResourceProperties("AWS::DynamoDB::Table", {
         TableName: "users-table-dev",
@@ -155,4 +155,37 @@ describe("DataStack", () => {
       });
     }).not.toThrow();
   });
+
+  test("creates the ProfileNJ identity binding table in a ProfileNJ stage", () => {
+    const stack = new DataStack(app, "TestDataStackBindingsDev", { stage: "dev" });
+    const template = Template.fromStack(stack);
+
+    expect(() =>
+      template.hasResource("AWS::DynamoDB::Table", {
+        Properties: Match.objectLike({
+          TableName: "profile-nj-identity-bindings-table-dev",
+          BillingMode: "PAY_PER_REQUEST",
+          KeySchema: [{ AttributeName: "cognitoUsername", KeyType: "HASH" }],
+          AttributeDefinitions: [{ AttributeName: "cognitoUsername", AttributeType: "S" }],
+        }),
+        DeletionPolicy: "Retain",
+        UpdateReplacePolicy: "Retain",
+      }),
+    ).not.toThrow();
+  });
+
+  test.each(["prod", "staging", "local"])(
+    "has no ProfileNJ identity binding table in a non-ProfileNJ stage (%s)",
+    (stage) => {
+      const stack = new DataStack(app, `TestDataStackBindings-${stage}`, { stage });
+      const template = Template.fromStack(stack);
+
+      template.resourcePropertiesCountIs(
+        "AWS::DynamoDB::Table",
+        { TableName: `profile-nj-identity-bindings-table-${stage}` },
+        0,
+      );
+      template.resourceCountIs("AWS::DynamoDB::Table", 3);
+    },
+  );
 });

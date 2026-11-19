@@ -1,6 +1,10 @@
 import * as fs from "node:fs";
-import { RemovalPolicy, Stack, type StackProps } from "aws-cdk-lib";
+import path from "node:path";
+import { API_SERVICE_NAME } from "@businessnjgov/navigator-backend/src/libs/constants";
+import { Duration, RemovalPolicy, Stack, type StackProps } from "aws-cdk-lib";
 import * as cognito from "aws-cdk-lib/aws-cognito";
+import * as iam from "aws-cdk-lib/aws-iam";
+import * as lambda from "aws-cdk-lib/aws-lambda";
 import type { Construct } from "constructs";
 import {
   COGNITO_DOMAIN_NAME,
@@ -8,11 +12,13 @@ import {
   COGNITO_USERPOOL_NAME,
   COGNITO_USERPOOL_WEBCLIENT_NAME,
   PROD_STAGE,
+  PROFILE_NJ_IDENTITY_BINDINGS_TABLE,
   PROFILE_NJ_PROVIDER_NAME,
   PROFILE_NJ_RESIDENT_ID_ATTRIBUTE_NAME,
   PROFILE_NJ_RESIDENT_ID_CLAIM,
   PROFILE_NJ_STAGES,
 } from "./constants";
+import { createLambda } from "./stackUtils";
 
 export interface CognitoStackProps extends StackProps {
   stage: string;
@@ -58,6 +64,41 @@ const readProfileNJOidcConfig = (): ProfileNJOidcConfig => {
   return parsed;
 };
 
+// Writes the create-only Cognito username -> resident ID binding the API resolves ProfileNJ users
+// through. Its role can touch only the binding table and its own log group.
+const createProfileNJPreSignUpTrigger = (stack: Stack, stage: string): lambda.IFunction => {
+  const functionName = `${API_SERVICE_NAME}-${stage}-profileNjPreSignUp`;
+  const bindingsTable = `${PROFILE_NJ_IDENTITY_BINDINGS_TABLE}-${stage}`;
+  const role = new iam.Role(stack, "ProfileNJPreSignUpRole", {
+    assumedBy: new iam.ServicePrincipal("lambda.amazonaws.com"),
+  });
+  role.addToPrincipalPolicy(
+    new iam.PolicyStatement({
+      actions: ["dynamodb:GetItem", "dynamodb:PutItem"],
+      resources: [`arn:aws:dynamodb:${stack.region}:${stack.account}:table/${bindingsTable}`],
+    }),
+  );
+  role.addToPrincipalPolicy(
+    new iam.PolicyStatement({
+      actions: ["logs:CreateLogStream", "logs:PutLogEvents"],
+      resources: [
+        `arn:aws:logs:${stack.region}:${stack.account}:log-group:/aws/lambda/${functionName}:*`,
+      ],
+    }),
+  );
+  return createLambda(stack, {
+    id: "ProfileNJPreSignUpTrigger",
+    stage,
+    functionName,
+    entry: path.join(__dirname, "../../navigator-backend/src/functions/profileNjPreSignUp/app.ts"),
+    handler: "handler",
+    role,
+    // Cognito waits about 5 seconds for a trigger before retrying it.
+    timeout: Duration.seconds(5),
+    environment: { PROFILE_NJ_IDENTITY_BINDINGS_TABLE: bindingsTable },
+  });
+};
+
 export class CognitoStack extends Stack {
   constructor(scope: Construct, id: string, props: CognitoStackProps) {
     super(scope, id, props);
@@ -71,6 +112,10 @@ export class CognitoStack extends Stack {
 
     const profileNJConfig = PROFILE_NJ_STAGES.includes(props.stage)
       ? readProfileNJOidcConfig()
+      : undefined;
+
+    const profileNJPreSignUpTrigger = profileNJConfig
+      ? createProfileNJPreSignUpTrigger(this, props.stage)
       : undefined;
 
     const webClientName =
@@ -150,6 +195,10 @@ export class CognitoStack extends Stack {
         emailSendingAccount: "COGNITO_DEFAULT",
       },
 
+      lambdaConfig: profileNJPreSignUpTrigger
+        ? { preSignUp: profileNJPreSignUpTrigger.functionArn }
+        : undefined,
+
       schema: [
         {
           attributeDataType: "String",
@@ -202,6 +251,14 @@ export class CognitoStack extends Stack {
       ],
     });
     userPool.applyRemovalPolicy(RemovalPolicy.RETAIN);
+    if (profileNJPreSignUpTrigger) {
+      new lambda.CfnPermission(this, "ProfileNJPreSignUpInvokePermission", {
+        action: "lambda:InvokeFunction",
+        functionName: profileNJPreSignUpTrigger.functionArn,
+        principal: "cognito-idp.amazonaws.com",
+        sourceArn: userPool.attrArn,
+      });
+    }
     const userpoolDomain = new cognito.CfnUserPoolDomain(this, "UserPoolDomain", {
       domain: domainName,
       userPoolId: userPool.ref,
