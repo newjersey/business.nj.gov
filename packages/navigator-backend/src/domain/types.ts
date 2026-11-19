@@ -154,6 +154,18 @@ export interface MessagesDataClient {
   getMessagesByUserId: (userId: string) => Promise<MessageData[]>;
 }
 
+export interface ProfileNJIdentityBindingClient {
+  readonly findResidentId: (cognitoUsername: string) => Promise<string | undefined>;
+  readonly bind: (cognitoUsername: string, residentId: string) => Promise<void>;
+}
+
+export class ProfileNJBindingConflictError extends Error {
+  constructor() {
+    super("Cognito username is already bound to a different ProfileNJ resident ID");
+    this.name = "ProfileNJBindingConflictError";
+  }
+}
+
 export interface BusinessNameClient {
   search: (name: string) => Promise<NameAvailabilityResponse>;
 }

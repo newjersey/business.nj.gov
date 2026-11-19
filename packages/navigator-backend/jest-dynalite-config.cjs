@@ -227,6 +227,25 @@ module.exports = {
         WriteCapacityUnits: 1,
       },
     },
+    {
+      TableName: "profile-nj-identity-bindings-table-test",
+      AttributeDefinitions: [
+        {
+          AttributeName: "cognitoUsername",
+          AttributeType: "S",
+        },
+      ],
+      KeySchema: [
+        {
+          AttributeName: "cognitoUsername",
+          KeyType: "HASH",
+        },
+      ],
+      ProvisionedThroughput: {
+        ReadCapacityUnits: 1,
+        WriteCapacityUnits: 1,
+      },
+    },
   ],
   basePort: 8002,
 };
