@@ -225,6 +225,9 @@ importers:
       '@aws-sdk/client-s3':
         specifier: 3.1197.0
         version: 3.1197.0
+      '@aws-sdk/client-secrets-manager':
+        specifier: 3.1197.0
+        version: 3.1197.0
       '@aws-sdk/client-ses':
         specifier: 3.1197.0
         version: 3.1197.0
@@ -586,6 +589,9 @@ importers:
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
+      '@types/oracledb':
+        specifier: 26.0.1
+        version: 26.0.1
       '@types/react':
         specifier: 19.3.4
         version: 19.3.4
@@ -912,6 +918,9 @@ importers:
       '@aws-sdk/client-s3':
         specifier: 3.1197.0
         version: 3.1197.0
+      '@aws-sdk/client-secrets-manager':
+        specifier: 3.1197.0
+        version: 3.1197.0
       '@aws-sdk/client-ses':
         specifier: 3.1197.0
         version: 3.1197.0
@@ -1015,6 +1024,9 @@ importers:
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
+      '@types/oracledb':
+        specifier: 26.0.1
+        version: 26.0.1
       '@types/simple-oauth2':
         specifier: 5.0.8
         version: 5.0.8
@@ -1786,6 +1798,10 @@ packages:
 
   '@aws-sdk/client-s3@3.1197.0':
     resolution: {integrity: sha512-xnWa0OaopKKAbVJ/d8sMuFCbMNhnqq5+IHnDBtUhwLFPg/vc/oFX/ubaVeAyYynQfqwQ24L/Rh+bQzBe96/5Rw==}
+    engines: {node: '>=20.0.0'}
+
+  '@aws-sdk/client-secrets-manager@3.1197.0':
+    resolution: {integrity: sha512-IG4YfacX0lwxrymvCIgciTyL2ehAzKqEtiiEH5ln7/cVbGP9sOGUZaecEABOkdyDtfB0QFgjBkzyylQoBppsRA==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/client-ses@3.1197.0':
@@ -5838,6 +5854,9 @@ packages:
 
   '@types/normalize-package-data@2.4.4':
     resolution: {integrity: sha512-37i+OaWTh9qeK4LSHPsyRC7NahnGotNuZvjLSgcPzblpHB3rrCJxAOgI5gCdKm7coonsaX1Of0ILiTcnZjbfxA==}
+
+  '@types/oracledb@26.0.1':
+    resolution: {integrity: sha512-+PN2zINSM1vNtRiIz5D2WDboSuMv1YIe66XI3y+X1m4VGz9Ley4yyP65EwnANsBeF1qH/EpKjr5oj6sVIlq8ag==}
 
   '@types/parse-json@4.0.2':
     resolution: {integrity: sha512-dISoDXWWQwUquiKsyZ4Ng+HX2KsPL7LyHKHQwgGFEA3IaKac4Obd+h2a/a6waisAoepJlBcx9paWqjA8/HVjCw==}
@@ -14366,6 +14385,20 @@ snapshots:
       - '@aws-sdk/client-sso-oidc'
       - '@aws-sdk/client-sts'
 
+  '@aws-sdk/client-secrets-manager@3.1197.0':
+    dependencies:
+      '@aws-sdk/core': 3.982.2
+      '@aws-sdk/credential-provider-node': 3.973.2
+      '@aws-sdk/types': 3.975.2
+      '@smithy/core': 3.43.3
+      '@smithy/fetch-http-handler': 5.8.1
+      '@smithy/node-http-handler': 4.14.2
+      '@smithy/types': 4.21.0
+      tslib: 2.9.1
+    transitivePeerDependencies:
+      - '@aws-sdk/client-sso-oidc'
+      - '@aws-sdk/client-sts'
+
   '@aws-sdk/client-ses@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
@@ -18907,6 +18940,10 @@ snapshots:
       undici-types: 8.9.0
 
   '@types/normalize-package-data@2.4.4': {}
+
+  '@types/oracledb@26.0.1':
+    dependencies:
+      '@types/node': 26.6.12
 
   '@types/parse-json@4.0.2': {}
 
