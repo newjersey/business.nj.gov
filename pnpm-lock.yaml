@@ -333,8 +333,8 @@ importers:
         specifier: 5.3.0
         version: 5.3.0(supports-color@11.0.0)
       fast-deep-equal:
-        specifier: 3.1.3
-        version: 3.1.3
+        specifier: 3.1.5
+        version: 3.1.5
       focus-trap-react:
         specifier: 12.0.4
         version: 12.0.4(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(prop-types@15.8.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -1320,8 +1320,8 @@ importers:
         specifier: 3.20.0
         version: 3.20.0(@types/hoist-non-react-statics@3.3.7(@types/react@19.2.17))(@types/lodash@4.17.28)(@types/node@26.6.12)(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(common-tags@1.8.2)(graphql@15.11.0)(immer@11.2.15)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(scheduler@0.27.0)(supports-color@11.0.0)(use-sync-external-store@1.7.0(react@19.2.8))
       fast-deep-equal:
-        specifier: 3.1.3
-        version: 3.1.3
+        specifier: 3.1.5
+        version: 3.1.5
       focus-trap-react:
         specifier: 12.0.4
         version: 12.0.4(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(prop-types@15.8.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -8634,8 +8634,8 @@ packages:
   extsprintf@1.3.0:
     resolution: {integrity: sha512-11Ndz7Nv+mvAC1j0ktTa7fAb0vLyGGX+rMHNBYQviQDGU0Hw7lhctJANqbPhu9nV9/izT/IntTgZ7Im/9LJs9g==}
 
-  fast-deep-equal@3.1.3:
-    resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
+  fast-deep-equal@3.1.5:
+    resolution: {integrity: sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==}
 
   fast-equals@6.4.4:
     resolution: {integrity: sha512-/vnng5tjhhCKynETvbDGPQi8hYr1owoZLZZTjQ9+xnTKC55Fhz1MQBo79O4vyaFI3kR8AfkN1BpLpGq8LGPkkQ==}
@@ -19639,18 +19639,18 @@ snapshots:
   ajv-keywords@5.1.0(ajv@8.20.0):
     dependencies:
       ajv: 8.20.0
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
 
   ajv@6.15.0:
     dependencies:
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       fast-json-stable-stringify: 2.1.0
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
 
   ajv@8.20.0:
     dependencies:
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       fast-uri: 3.1.9
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
@@ -22235,7 +22235,7 @@ snapshots:
 
   extsprintf@1.3.0: {}
 
-  fast-deep-equal@3.1.3: {}
+  fast-deep-equal@3.1.5: {}
 
   fast-equals@6.4.4: {}
 
@@ -25970,7 +25970,7 @@ snapshots:
       '@react-dnd/invariant': 2.0.0
       '@react-dnd/shallowequal': 2.0.0
       dnd-core: 14.0.1
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       hoist-non-react-statics: 3.3.2
       react: 19.2.8
     optionalDependencies:
