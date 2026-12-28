@@ -1,5 +1,5 @@
 {
-  "name": "@businessnjgovnavigator/content-types",
+  "name": "@businessnjgov/content-types",
   "version": "1.0.0",
   "description": "Content type definitions for business.nj.gov navigator",
   "private": true,

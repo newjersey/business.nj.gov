@@ -55,7 +55,7 @@ jobs:
 
       - name: Build Content Types
         shell: bash
-        run: pnpm --filter @businessnjgovnavigator/content-types run build
+        run: pnpm --filter @businessnjgov/content-types run build
 
       - name: Deploy Static Site
         uses: ./.github/actions/deploy-static-site

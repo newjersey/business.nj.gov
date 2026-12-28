@@ -48,7 +48,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build content-types
-        run: pnpm --filter @businessnjgovnavigator/content-types run build
+        run: pnpm --filter @businessnjgov/content-types run build
 
       - name: Build content
         run: pnpm --filter @businessnjgovnavigator/content run build

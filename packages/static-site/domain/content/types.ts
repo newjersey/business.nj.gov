@@ -24,7 +24,7 @@ export type {
   TaskLink,
   TaxAgency,
   TaxFilingMethod,
-} from "@businessnjgovnavigator/content-types";
+} from "@businessnjgov/content-types";
 
 /** A static page managed in the CMS with structured heading/text sections. */
 export interface PageItem {

@@ -29,7 +29,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import type { License } from "@businessnjgovnavigator/content-types";
+import type { License } from "@businessnjgov/content-types";
 import {
   loadAllLicenses,
   type WebflowLicenseCard,
