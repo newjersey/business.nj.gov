@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { cmsCollections } from "@businessnjgovnavigator/shared/lib/search/cmsCollections";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 
 interface CmsCollection {
   readonly label: string;

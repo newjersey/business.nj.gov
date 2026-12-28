@@ -2,8 +2,8 @@
 // JSDoc types
 // ---------------------------------------------------------------------------
 
-/** @typedef {import('conventional-commits-parser').Commit} Commit */
-/** @typedef {import('conventional-changelog-writer').Context} WriterContext */
+/** @typedef {import('conventional-commits-parser').CommitBase & {type: string | null, scope: string | null, subject: string | null, hash?: string | null, shortHash?: string | null}} Commit */
+/** @typedef {import('conventional-changelog-writer').TemplateContext} WriterContext */
 
 // ---------------------------------------------------------------------------
 // Constants
@@ -53,7 +53,7 @@ const adoWorkItemUrl = (ticketId) => {
 const shouldDiscard = (commit) => {
   if (commit.notes.length > 0) return false;
   const releasable = ["feat", "fix", "perf", "revert"];
-  return !releasable.includes(commit.type) && !commit.revert;
+  return !releasable.includes(commit.type ?? "") && !commit.revert;
 };
 
 /**
@@ -88,6 +88,7 @@ const resolveType = (commit) => {
  * @returns {{ subject: string, issues: string[] }}
  */
 const linkifyIssues = (subject, repoBase) => {
+  /** @type {string[]} */
   const issues = [];
   const result = subject.replace(/\[AB#(\d+)\]|#([0-9]+)/g, (match, adoIssue, ghIssue) => {
     if (adoIssue !== undefined) {
@@ -130,27 +131,27 @@ const linkifyMentions = (subject, host) =>
  * @returns {Commit | undefined}
  */
 const adoTransform = (commit, context) => {
-  for (const note of commit.notes) {
-    note.title = "BREAKING CHANGES";
-  }
-
   if (shouldDiscard(commit)) return;
 
-  commit.type = resolveType(commit);
-  if (commit.scope === "*") commit.scope = "";
-  if (typeof commit.hash === "string") commit.shortHash = commit.hash.substring(0, 7);
+  const transformed = {
+    ...commit,
+    notes: commit.notes.map((note) => ({ ...note, title: "BREAKING CHANGES" })),
+    type: resolveType(commit),
+    scope: commit.scope === "*" ? "" : commit.scope,
+    shortHash: typeof commit.hash === "string" ? commit.hash.substring(0, 7) : commit.shortHash,
+  };
 
-  if (typeof commit.subject === "string") {
+  if (typeof transformed.subject === "string") {
     const repoBase = context.repository
       ? `${context.host}/${context.owner}/${context.repository}`
       : context.repoUrl;
 
-    const { subject, issues } = linkifyIssues(commit.subject, repoBase);
-    commit.subject = context.host ? linkifyMentions(subject, context.host) : subject;
-    commit.references = commit.references.filter((ref) => !issues.includes(ref.issue));
+    const { subject, issues } = linkifyIssues(transformed.subject, repoBase);
+    transformed.subject = context.host ? linkifyMentions(subject, context.host) : subject;
+    transformed.references = transformed.references.filter((ref) => !issues.includes(ref.issue));
   }
 
-  return commit;
+  return transformed;
 };
 
 // ---------------------------------------------------------------------------

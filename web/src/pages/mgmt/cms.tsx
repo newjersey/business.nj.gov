@@ -1,5 +1,5 @@
 import type CmsType from "decap-cms-app";
-import jsYaml from "js-yaml";
+import * as jsYaml from "js-yaml";
 import type { GetStaticPropsResult } from "next";
 import dynamic from "next/dynamic";
 import type { ReactElement } from "react";
