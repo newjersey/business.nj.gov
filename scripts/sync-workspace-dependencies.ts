@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as yaml from "js-yaml";
+import { isInternalWorkspacePackage } from "./workspace-package-names.ts";
 
 interface Manifest {
   name?: string;
@@ -14,7 +15,7 @@ interface WorkspaceManifest {
   readonly manifest: Manifest;
 }
 
-/** Synchronize Navigator dependencies and the shared Git hook tooling. */
+/** Synchronize workspace dependencies and the shared Git hook tooling. */
 export const syncDependencies = (
   root: Manifest,
   workspaces: readonly WorkspaceManifest[],
@@ -26,7 +27,10 @@ export const syncDependencies = (
   const knownDependencies = { ...rootDependencies, ...rootDevDependencies };
 
   for (const { manifest } of workspaces) {
-    if (manifest.name === "@businessnjgovnavigator/static-site") {
+    if (
+      manifest.name === "@businessnjgovnavigator/static-site" ||
+      manifest.name === "@businessnjgov/static-site"
+    ) {
       const lintStaged = rootDevDependencies["lint-staged"];
       if (lintStaged && manifest.devDependencies?.["lint-staged"]) {
         manifest.devDependencies["lint-staged"] = lintStaged;
@@ -37,7 +41,7 @@ export const syncDependencies = (
       const dependencies = manifest[section];
       if (!dependencies) continue;
       for (const [name, version] of Object.entries(dependencies)) {
-        if (name.startsWith("@businessnjgovnavigator/")) continue;
+        if (isInternalWorkspacePackage(name)) continue;
         const rootVersion = knownDependencies[name];
         if (rootVersion) {
           dependencies[name] = rootVersion;
