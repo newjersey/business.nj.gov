@@ -214,7 +214,7 @@
     "playwright-core": "1.66.1",
     "raw-loader": "4.0.2",
     "rimraf": "6.1.6",
-    "sass": "1.109.0",
+    "sass": "2.3.0",
     "sass-loader": "17.2.0",
     "seedrandom": "3.0.5",
     "semantic-release": "26.0.3",
