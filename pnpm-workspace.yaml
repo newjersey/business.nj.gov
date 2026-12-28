@@ -63,7 +63,10 @@ overrides:
   glob-parent: 6.0.2
   ansi-regex: 5.0.1
   trim-newlines: 5.0.0
-  react-is: 19.2.8
+  react-is: 19.3.1
+  # react-uswds 11.2.0 develops against focus-trap-react 12 despite its v11 peer.
+  # Remove when the installed react-uswds release accepts v12 as a peer.
+  "@trussworks/react-uswds@11.2.0>focus-trap-react": 12.0.4
   "nc>netcat": "git+https://github.com/dsueltenfuss/netcat.git#d24823a031f3da36d383945f5bfa354b41006fff"
 
 packageExtensions:
