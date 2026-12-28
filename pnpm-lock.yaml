@@ -246,12 +246,12 @@ importers:
       '@aws-sdk/util-format-url':
         specifier: 3.972.67
         version: 3.972.67
+      '@businessnjgov/content-types':
+        specifier: workspace:*
+        version: link:packages/content-types
       '@businessnjgovnavigator/content':
         specifier: workspace:*
         version: link:content
-      '@businessnjgovnavigator/content-types':
-        specifier: workspace:*
-        version: link:packages/content-types
       '@businessnjgovnavigator/shared':
         specifier: workspace:*
         version: link:shared
@@ -1021,7 +1021,7 @@ importers:
         specifier: 4.0.3
         version: 4.0.3
     devDependencies:
-      '@businessnjgovnavigator/content-types':
+      '@businessnjgov/content-types':
         specifier: workspace:*
         version: link:../packages/content-types
       '@businessnjgovnavigator/shared':
@@ -1072,7 +1072,7 @@ importers:
 
   packages/static-site:
     dependencies:
-      '@businessnjgovnavigator/content-types':
+      '@businessnjgov/content-types':
         specifier: workspace:*
         version: link:../content-types
       '@newjersey/feedback-widget':
@@ -1190,12 +1190,12 @@ importers:
 
   shared:
     dependencies:
+      '@businessnjgov/content-types':
+        specifier: workspace:*
+        version: link:../packages/content-types
       '@businessnjgovnavigator/content':
         specifier: workspace:*
         version: link:../content
-      '@businessnjgovnavigator/content-types':
-        specifier: workspace:*
-        version: link:../packages/content-types
       dayjs:
         specifier: 1.11.23
         version: 1.11.23

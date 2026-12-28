@@ -30,7 +30,7 @@ COPY shared/package.json shared/package.json
 COPY web/package.json web/package.json
 COPY packages/content-types packages/content-types
 COPY packages/static-site packages/static-site
-RUN pnpm --filter @businessnjgovnavigator/content-types deploy /tmp/content-types --network-concurrency=4 --child-concurrency=2 \
+RUN pnpm --filter @businessnjgov/content-types deploy /tmp/content-types --network-concurrency=4 --child-concurrency=2 \
   && /tmp/content-types/node_modules/.bin/tsc --build /source/packages/content-types/tsconfig.json \
   && pnpm --filter @businessnjgovnavigator/static-site deploy /app/packages/static-site --network-concurrency=4 --child-concurrency=2
 COPY content/lib /app/content/lib

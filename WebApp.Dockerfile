@@ -24,7 +24,7 @@ COPY packages/static-site/package.json packages/static-site/package.json
 COPY shared/package.json shared/package.json
 COPY web/package.json web/package.json
 
-RUN pnpm --filter @businessnjgovnavigator/content-types \
+RUN pnpm --filter @businessnjgov/content-types \
   --filter @businessnjgovnavigator/content \
   --filter @businessnjgovnavigator/shared \
   --filter @businessnjgovnavigator/web install --frozen-lockfile --network-concurrency=4 --child-concurrency=2
@@ -39,7 +39,7 @@ COPY packages/content-types packages/content-types
 COPY shared shared
 COPY web web
 
-RUN pnpm --filter @businessnjgovnavigator/content-types run build \
+RUN pnpm --filter @businessnjgov/content-types run build \
   && pnpm --filter @businessnjgovnavigator/content run build \
   && pnpm --filter @businessnjgovnavigator/shared run build
 

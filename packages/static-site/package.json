@@ -77,7 +77,7 @@
     "*": "biome check --write --error-on-warnings --no-errors-on-unmatched"
   },
   "dependencies": {
-    "@businessnjgovnavigator/content-types": "workspace:*",
+    "@businessnjgov/content-types": "workspace:*",
     "@newjersey/feedback-widget": "0.8.3",
     "@newjersey/njwds": "2.9.1",
     "@trussworks/react-uswds": "13.0.1",

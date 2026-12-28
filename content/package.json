@@ -21,7 +21,7 @@
     "gray-matter": "4.0.3"
   },
   "devDependencies": {
-    "@businessnjgovnavigator/content-types": "workspace:*",
+    "@businessnjgov/content-types": "workspace:*",
     "@businessnjgovnavigator/shared": "workspace:*",
     "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.1.2",

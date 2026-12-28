@@ -11,7 +11,7 @@ applications:
               'require("../../package.json").packageManager.split("@")[1].split("+")[0]')"
             - curl -fsSL https://get.pnpm.io/install.sh | PNPM_NO_MODIFY_PATH=1 SHELL=/bin/sh sh
             - pnpm --dir ../.. install --frozen-lockfile
-            - pnpm --dir ../.. --filter @businessnjgovnavigator/content-types run build
+            - pnpm --dir ../.. --filter @businessnjgov/content-types run build
             - pnpm --dir ../.. --filter @businessnjgovnavigator/content run build
         build:
           commands:
