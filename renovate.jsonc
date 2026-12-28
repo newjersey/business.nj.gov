@@ -20,29 +20,27 @@
 
   "labels": ["dependencies", "renovate"],
 
-  // Temporary batch: remove PR and branch limits until the eligible PRs are created.
-  "prHourlyLimit": 0,
-  "prConcurrentLimit": 0,
-  "branchConcurrentLimit": 0,
+  // Allow up to five new PRs per hour and four open PRs and branches at once.
+  "prHourlyLimit": 5,
+  "prConcurrentLimit": 4,
+  "branchConcurrentLimit": 4,
   "automerge": false,
 
   // CI runs on PRs, not on Renovate branches.
   "prCreation": "immediate",
 
-  // Temporary batch: allow branch creation outside the normal off-hours schedule.
+  // Allow branch creation at any time.
   "schedule": [],
   "timezone": "US/Eastern",
 
-  // Temporary batch: require at least one day and a release timestamp.
-  "minimumReleaseAge": "1 day",
-  "minimumReleaseAgeBehaviour": "timestamp-required",
+  // Wait three days for regular updates and synchronize package-manager checks.
+  "minimumReleaseAge": "3 days",
   "minimumReleaseAgePackageManagerSync": true,
-  "internalChecksFilter": "strict",
 
   // OSV feed flags MALICIOUS packages, not only CVEs.
   "osvVulnerabilityAlerts": true,
 
-  // Apply the batch cooldown to security fixes as well.
+  // Security fixes have a shorter cooldown and still require manual review.
   "vulnerabilityAlerts": {
     "minimumReleaseAge": "1 day",
     "schedule": [],
@@ -64,8 +62,8 @@
   // security override in pnpm-workspace.yaml stays until decap-cms drops it.
   "ignoreDeps": ["node", "cimg/node", "kill-port", "semantic-release", "pnpm", "trim"],
 
-  // Refresh stale dependency branches during the configured off-hours window.
-  "rebaseWhen": "behind-base-branch",
+  // Rebase dependency branches when they conflict with the base branch.
+  "rebaseWhen": "conflicted",
 
   "packageRules": [
     // Our reusable workflows intentionally follow main, not a pinned commit.
@@ -89,13 +87,6 @@
       "matchUpdateTypes": ["major"],
       "labels": ["ci", "breaking-change"],
       "automerge": false
-    },
-
-    // Normal automerge policy, overridden by the temporary batch rule below.
-    {
-      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
-      "automerge": true,
-      "automergeStrategy": "rebase"
     },
 
     // Auth/CMS surfaces are high-blast-radius: always review by hand. Include
@@ -232,11 +223,18 @@
       "groupName": "axe"
     },
 
-    // Normal Python requirements policy, overridden by the temporary batch rule below.
+    // Let Renovate check CI before merging Python updates; main has no required checks.
     {
-      "matchManagers": ["pip_requirements"],
+      "matchManagers": ["pep621", "pip_requirements"],
       "automerge": true,
-      "ignoreTests": true
+      "platformAutomerge": false,
+      "ignoreTests": false
+    },
+
+    // Review design-system updates manually.
+    {
+      "matchPackageNames": ["/uswds|njwds/i"],
+      "automerge": false
     },
 
     // Static-site dependencies often differ from other workspaces. The branch
@@ -252,15 +250,6 @@
       "groupName": "lint-staged",
       "additionalBranchPrefix": "",
       "separateMajorMinor": false
-    },
-    // Temporary batch: review every PR and exclude direct design-system updates.
-    {
-      "matchPackageNames": ["*"],
-      "automerge": false
-    },
-    {
-      "matchPackageNames": ["/uswds|njwds/i"],
-      "enabled": false
     }
   ]
 }
