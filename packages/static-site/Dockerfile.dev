@@ -22,7 +22,7 @@ WORKDIR /source
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY api/package.json api/package.json
 COPY api/cdk/package.json api/cdk/package.json
-COPY api/src/functions/messagingService/reactEmail/package.json api/src/functions/messagingService/reactEmail/package.json
+COPY packages/email-templates/package.json packages/email-templates/package.json
 COPY content/package.json content/package.json
 COPY packages/content-types/package.json packages/content-types/package.json
 COPY packages/static-site/package.json packages/static-site/package.json

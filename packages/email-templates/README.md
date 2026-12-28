@@ -7,7 +7,7 @@ This workspace uses [React Email](https://react.email/) to build HTML emails as 
 Each `.tsx` file in the `./emails` folder is treated as an email. To preview and iterate on these:
 
 ```bash
-cd api/src/functions/messagingService/reactEmail
+cd packages/email-templates
 pnpm run dev:email
 ```
 
@@ -18,10 +18,10 @@ This starts a preview app at `localhost:3001` where you can view emails, check c
 Compile email components to static HTML:
 
 ```bash
-pnpm --filter @businessnjgovnavigator/react-email run build  # from repo root
+pnpm --filter @businessnjgov/email-templates run build  # from repo root
 ```
 
-The build script (`build.tsx`) renders React Email components to HTML and outputs them to `../email-templates/`. The messaging service Lambda reads these pre-built HTML files as strings at runtime.
+The build script (`build.tsx`) renders React Email components to HTML and text in `api/src/functions/messagingService/email-templates/`. The messaging service Lambda reads these pre-built files as strings at runtime.
 
 ## Adding a new email
 

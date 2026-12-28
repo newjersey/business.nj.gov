@@ -1,4 +1,4 @@
-# reactEmail/
+# email-templates/
 
 React Email workspace for building static HTML and plaintext email templates.
 The messaging service Lambda reads generated templates from
@@ -14,8 +14,8 @@ pnpm run build          # Render templates to static HTML and text
 From the repo root, use the workspace name:
 
 ```bash
-pnpm --filter @businessnjgovnavigator/react-email run build
-pnpm --filter @businessnjgovnavigator/react-email run dev:email
+pnpm --filter @businessnjgov/email-templates run build
+pnpm --filter @businessnjgov/email-templates run dev:email
 ```
 
 `dev:email` uses the root `package.json`'s `@react-email/ui`, which this
@@ -27,7 +27,7 @@ copy of `next`). Keep it in root, at the same version as `react-email`.
 - Email React components live in `emails/`.
 - Shared email components live in `components/`.
 - `build.tsx` imports each email component and writes generated `.html` and
-  `.txt` files to `../email-templates/`.
+  `.txt` files to `api/src/functions/messagingService/email-templates/`.
 - When adding an email, update `build.tsx` and commit both the source component
   and generated template output.
 

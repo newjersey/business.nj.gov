@@ -1,9 +1,9 @@
 packages:
   - api
   - api/cdk
-  - api/src/functions/messagingService/reactEmail
   - content
   - packages/content-types
+  - packages/email-templates
   - packages/static-site
   - shared
   - web

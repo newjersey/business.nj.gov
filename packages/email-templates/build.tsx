@@ -15,7 +15,7 @@ const templates: readonly EmailTemplate[] = [
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const outputDir = path.join(__dirname, "../email-templates");
+const outputDir = path.join(__dirname, "../../api/src/functions/messagingService/email-templates");
 
 async function buildEmailTemplate(template: EmailTemplate): Promise<void> {
   const html = await render(template.element);
