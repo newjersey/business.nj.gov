@@ -1,7 +1,7 @@
 import { getMergedConfig } from "@businessnjgovnavigator/shared";
 import type * as materialUi from "@mui/material";
 import { useMediaQuery } from "@mui/material";
-import { fireEvent, screen, within } from "@testing-library/react";
+import { fireEvent, getDefaultNormalizer, screen, within } from "@testing-library/react";
 import type { GetStaticPropsContext } from "next";
 import { useRouter } from "next/router";
 import type { ReactNode } from "react";
@@ -121,13 +121,14 @@ describe("learn task page", () => {
 
   it("renders the Find NAICS CMS content", () => {
     const learnStep = Config.learnPages.steps[2];
+    const [introduction, list] = Config.learnPageFindNaics.content.split("\n\n");
+    const firstListItem = list.split("\n")[0].replace(/^\s*[-*+]\s+/, "");
+    const normalize = getDefaultNormalizer();
 
     renderWithUserData(<LearnTaskPage learnStep={learnStep} />);
 
-    expect(
-      screen.getByText(Config.learnPageFindNaics.content.split("\n\n")[0]),
-    ).toBeInTheDocument();
-    expect(screen.getByText("Register for NJ state taxes")).toBeInTheDocument();
+    expect(screen.getByText(normalize(introduction))).toBeInTheDocument();
+    expect(screen.getByText(normalize(firstListItem))).toBeInTheDocument();
   });
 
   it("renders the EIN overview and callout CMS content", () => {
