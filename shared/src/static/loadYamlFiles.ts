@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 
 // Function to read all YAML files in a directory and parse them
 export const loadYamlFiles = (): Record<string, unknown>[] => {
