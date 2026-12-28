@@ -13,7 +13,7 @@ sharedWorkspaceLockfile: true
 includeWorkspaceRoot: false
 pmOnFail: error
 saveExact: true
-# Temporary Renovate batch: enforce the one-day cooldown for pnpm resolutions.
+# Enforce a one-day floor for pnpm resolutions, subject to exclusions below.
 minimumReleaseAge: 1440
 minimumReleaseAgeStrict: true
 # One-time Next.js security exception; remove after 2026-12-16 18:55:02 UTC
