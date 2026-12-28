@@ -5,6 +5,7 @@ import {
   type FocusEvent,
   type ReactElement,
   type ReactNode,
+  type SyntheticEvent,
   useState,
 } from "react";
 import { MenuOptionSelected } from "@/components/MenuOptionSelected";
@@ -42,7 +43,7 @@ export const StateDropdown = (props: Props): ReactElement => {
     props.onValidation?.(props.fieldName, invalid);
   };
 
-  const handleInputChange = (_event: ChangeEvent<unknown>, value: string | null): void => {
+  const handleInputChange = (_event: SyntheticEvent | null, value: string | null): void => {
     if (value === null || value === "") {
       props.onSelect(undefined);
     } else {
