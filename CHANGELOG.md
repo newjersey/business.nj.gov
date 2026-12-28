@@ -1,3 +1,15 @@
+# [2026.32.0](https://github.com/newjersey/navigator.business.nj.gov/compare/v2026.31.2...v2026.32.0) (2026-12-28)
+
+### Bug Fixes
+
+* **deps:** update dependency @trussworks/react-uswds to v13 ([016eec7](https://github.com/newjersey/navigator.business.nj.gov/commit/016eec7af38a3fb4709cabdd4af78522fcf97314))
+* **deps:** update dependency axios to v1.23.0 ([d1e6a2f](https://github.com/newjersey/navigator.business.nj.gov/commit/d1e6a2f5b82df04fa08d60ada3fc0031c9162c1d))
+* **deps:** update dependency fast-deep-equal to v3.1.5 ([5f9cb2a](https://github.com/newjersey/navigator.business.nj.gov/commit/5f9cb2a4ecc0bad99cdb4bd5b35a19b455dc5715))
+
+### Features
+
+* project-local uv version ([603bd57](https://github.com/newjersey/navigator.business.nj.gov/commit/603bd57afb8b2335656f2a4c0b3d952f0b52cd1e))
+
 ## [2026.31.2](https://github.com/newjersey/navigator.business.nj.gov/compare/v2026.31.1...v2026.31.2) (2026-12-22)
 
 
