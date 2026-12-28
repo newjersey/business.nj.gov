@@ -7,7 +7,7 @@ runs:
     - name: Validate Dependency Policy
       shell: bash
       run: |
-        pnpm run test:dependency-policy
+        pnpm run validate:dependencies
 
     - name: Run Typecheck
       shell: bash

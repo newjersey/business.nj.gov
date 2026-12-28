@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as yaml from "js-yaml";
+import { isInternalWorkspacePackage } from "./workspace-package-names.ts";
 
 /**
  * Enforces reproducible dependency declarations across package manifests and
@@ -25,7 +26,6 @@ const DEPENDENCY_SECTIONS = [
 const EXACT_SEMVER =
   /^\d+\.\d+\.\d+(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?$/;
 const ALLOWED_PROTOCOL = /^(?:file|git\+https?|https?|link|patch|portal|workspace):/;
-const INTERNAL_PACKAGE_PREFIX = "@businessnjgovnavigator/";
 
 type DependencySection = (typeof DEPENDENCY_SECTIONS)[number];
 
@@ -71,7 +71,7 @@ export const isAllowedDependencyVersion = (packageName: string, value: unknown):
     return true;
   }
 
-  return value === "*" && packageName.startsWith(INTERNAL_PACKAGE_PREFIX);
+  return value === "*" && isInternalWorkspacePackage(packageName);
 };
 
 /**
