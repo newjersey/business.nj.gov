@@ -1,5 +1,5 @@
 {
-  "name": "@businessnjgovnavigator/react-email",
+  "name": "@businessnjgov/email-templates",
   "type": "module",
   "dependencies": {
     "@react-email/render": "2.3.2",

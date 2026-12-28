@@ -88,16 +88,11 @@
       }
     },
     {
-      "includes": [
-        "api/cdk/**",
-        "api/scripts/**",
-        "api/src/functions/messagingService/reactEmail/**"
-      ],
+      "includes": ["api/cdk/**", "api/scripts/**", "packages/email-templates/**"],
       "linter": {
         "rules": {
           "style": {
-            // api's path aliases don't cover these dirs:
-            // cdk and reactEmail have their own tsconfig; scripts import each other.
+            // cdk and email-templates have their own tsconfig; scripts import each other.
             "noRestrictedImports": "off"
           }
         }
@@ -279,7 +274,7 @@
       }
     },
     {
-      "includes": ["api/scripts/**", "api/src/functions/messagingService/reactEmail/build.tsx"],
+      "includes": ["api/scripts/**", "packages/email-templates/build.tsx"],
       "linter": {
         "rules": {
           "suspicious": {

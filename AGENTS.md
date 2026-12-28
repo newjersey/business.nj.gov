@@ -8,19 +8,19 @@ it. `AGENTS.md` is read by Codex; `CLAUDE.md` is read by Claude Code.
 Business.NJ.gov Navigator is a TypeScript monorepo managed with pnpm 12
 workspaces. See `.nvmrc` for the required Node version.
 
-| Package                                          | Purpose                                                                          |
-| ------------------------------------------------ | -------------------------------------------------------------------------------- |
-| `shared/`                                        | Domain types, shared utilities, and cross-package domain logic                   |
-| `content/`                                       | Markdown/YAML/JSON content build system                                          |
-| `api/`                                           | Express backend deployed as AWS Lambda functions                                 |
-| `api/cdk/`                                       | AWS CDK infrastructure for the backend                                           |
-| `api/src/functions/messagingService/reactEmail/` | React Email templates compiled to static HTML/text                               |
-| `web/`                                           | Next.js frontend using MUI, SCSS, and Amplify auth                               |
-| `packages/content-types/`                        | Shared TypeScript content type definitions used by `content/` and `web`          |
-| `packages/static-site/`                          | Static Next.js site (App Router, next-intl i18n, Biome, Vitest, Playwright a11y) |
+| Package                     | Purpose                                                                          |
+| --------------------------- | -------------------------------------------------------------------------------- |
+| `shared/`                   | Domain types, shared utilities, and cross-package domain logic                   |
+| `content/`                  | Markdown/YAML/JSON content build system                                          |
+| `api/`                      | Express backend deployed as AWS Lambda functions                                 |
+| `api/cdk/`                  | AWS CDK infrastructure for the backend                                           |
+| `packages/email-templates/` | React Email templates compiled to static HTML/text                               |
+| `web/`                      | Next.js frontend using MUI, SCSS, and Amplify auth                               |
+| `packages/content-types/`   | Shared TypeScript content type definitions used by `content/` and `web`          |
+| `packages/static-site/`     | Static Next.js site (App Router, next-intl i18n, Biome, Vitest, Playwright a11y) |
 
 Build order is `content-types` -> `content` -> `shared` -> `api` / `api-cdk` /
-`react-email` / `web`.
+`email-templates` / `web`.
 
 Two TypeScript versions are installed outside `packages/static-site`. `tsc` is
 TypeScript 7 (`@typescript/native`). `import "typescript"` is TypeScript 6,
@@ -101,7 +101,7 @@ pnpm --filter @businessnjgovnavigator/content run test
 # Workspace-specific examples
 pnpm --filter @businessnjgovnavigator/api run test
 pnpm --filter @businessnjgovnavigator/api-cdk run test
-pnpm --filter @businessnjgovnavigator/react-email run build
+pnpm --filter @businessnjgov/email-templates run build
 pnpm --filter @businessnjgovnavigator/web run test
 pnpm --filter @businessnjgovnavigator/shared run test
 ```
