@@ -5,7 +5,7 @@
   "ignorePaths": [
     "**/node_modules/**",
     "out/**",
-    "web/out/**",
+    "packages/navigator-frontend/out/**",
     "package.json",
     "packages/content/lib/industry.json",
     "packages/content/test/**",

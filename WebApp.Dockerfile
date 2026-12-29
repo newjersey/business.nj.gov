@@ -21,12 +21,12 @@ COPY packages/content/package.json packages/content/package.json
 COPY packages/content-types/package.json packages/content-types/package.json
 COPY packages/static-site/package.json packages/static-site/package.json
 COPY packages/shared/package.json packages/shared/package.json
-COPY web/package.json web/package.json
+COPY packages/navigator-frontend/package.json packages/navigator-frontend/package.json
 
 RUN pnpm --filter @businessnjgov/content-types \
   --filter @businessnjgov/content \
   --filter @businessnjgov/shared \
-  --filter @businessnjgovnavigator/web install --frozen-lockfile --network-concurrency=4 --child-concurrency=2
+  --filter @businessnjgov/navigator-frontend install --frozen-lockfile --network-concurrency=4 --child-concurrency=2
 
 FROM dependencies AS builder
 
@@ -36,16 +36,16 @@ COPY jest.shared.ts jest.shared.ts
 COPY packages/content packages/content
 COPY packages/content-types packages/content-types
 COPY packages/shared packages/shared
-COPY web web
+COPY packages/navigator-frontend packages/navigator-frontend
 
 RUN pnpm --filter @businessnjgov/content-types run build \
   && pnpm --filter @businessnjgov/content run build \
   && pnpm --filter @businessnjgov/shared run build
 
-RUN --mount=type=secret,id=web-build-environment,target=/app/web/.env.production,required=true \
-  pnpm --filter @businessnjgovnavigator/web run build \
-  && rm -f /app/web/.next/standalone/web/.env.production \
-  && ! find /app/web/.next/standalone -name ".env*" -print | grep -q .
+RUN --mount=type=secret,id=web-build-environment,target=/app/packages/navigator-frontend/.env.production,required=true \
+  pnpm --filter @businessnjgov/navigator-frontend run build \
+  && rm -f /app/packages/navigator-frontend/.next/standalone/packages/navigator-frontend/.env.production \
+  && ! find /app/packages/navigator-frontend/.next/standalone -name ".env*" -print | grep -q .
 
 FROM node:26.15.1-alpine AS runner
 
@@ -61,13 +61,13 @@ ENV HOSTNAME=0.0.0.0 \
 # below. Keep curl installed so this image satisfies both checks.
 RUN apk --no-cache add curl
 
-COPY --from=builder --chown=node:node /app/web/.next/standalone ./
-COPY --from=builder --chown=node:node /app/web/.next/static ./web/.next/static
-COPY --from=builder --chown=node:node /app/web/public ./web/public
+COPY --from=builder --chown=node:node /app/packages/navigator-frontend/.next/standalone ./
+COPY --from=builder --chown=node:node /app/packages/navigator-frontend/.next/static ./packages/navigator-frontend/.next/static
+COPY --from=builder --chown=node:node /app/packages/navigator-frontend/public ./packages/navigator-frontend/public
 COPY --chown=node:node scripts/healthcheck-web.mjs ./scripts/healthcheck-web.mjs
 
 USER node
-WORKDIR /app/web
+WORKDIR /app/packages/navigator-frontend
 
 EXPOSE 3000
 

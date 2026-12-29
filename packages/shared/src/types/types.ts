@@ -77,7 +77,7 @@ export type FormationFieldErrorState = {
 
 export const profileFieldsFromConfig = getMergedConfig().profileDefaults.fields;
 
-// The subset of the Decap CMS config (web/public/mgmt/config.yml) that search reads.
+// The subset of the Decap CMS config that search reads.
 export interface CmsConfigField {
   readonly name: string;
   readonly label: string;

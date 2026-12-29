@@ -29,7 +29,7 @@ async function main() {
       "pnpm --filter @businessnjgov/content run dev && " +
         "pnpm --filter @businessnjgov/shared run dev && " +
         "pnpm -r --parallel --filter @businessnjgovnavigator/api " +
-        "--filter @businessnjgovnavigator/web run dev",
+        "--filter @businessnjgov/navigator-frontend run dev",
     );
 
     // On Ctrl+C or process termination

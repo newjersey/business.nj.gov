@@ -8,16 +8,16 @@ it. `AGENTS.md` is read by Codex; `CLAUDE.md` is read by Claude Code.
 Business.NJ.gov Navigator is a TypeScript monorepo managed with pnpm 12
 workspaces. See `.nvmrc` for the required Node version.
 
-| Package                     | Purpose                                                                          |
-| --------------------------- | -------------------------------------------------------------------------------- |
-| `packages/shared/`          | Domain types, shared utilities, and cross-package domain logic                   |
-| `packages/content/`         | Markdown/YAML/JSON content build system                                          |
-| `api/`                      | Express backend deployed as AWS Lambda functions                                 |
-| `packages/infrastructure/`  | AWS CDK infrastructure for the backend and public site                           |
-| `packages/email-templates/` | React Email templates compiled to static HTML/text                               |
-| `web/`                      | Next.js frontend using MUI, SCSS, and Amplify auth                               |
-| `packages/content-types/`   | Shared TypeScript content type definitions used by `packages/content/` and `web` |
-| `packages/static-site/`     | Static Next.js site (App Router, next-intl i18n, Biome, Vitest, Playwright a11y) |
+| Package                        | Purpose                                                                          |
+| ------------------------------ | -------------------------------------------------------------------------------- |
+| `packages/shared/`             | Domain types, shared utilities, and cross-package domain logic                   |
+| `packages/content/`            | Markdown/YAML/JSON content build system                                          |
+| `api/`                         | Express backend deployed as AWS Lambda functions                                 |
+| `packages/infrastructure/`     | AWS CDK infrastructure for the backend and public site                           |
+| `packages/email-templates/`    | React Email templates compiled to static HTML/text                               |
+| `packages/navigator-frontend/` | Next.js frontend using MUI, SCSS, and Amplify auth                               |
+| `packages/content-types/`      | Shared TypeScript content type definitions used by `packages/content/` and `web` |
+| `packages/static-site/`        | Static Next.js site (App Router, next-intl i18n, Biome, Vitest, Playwright a11y) |
 
 Build order is `content-types` -> `content` -> `shared` -> `api` / `infrastructure` /
 `email-templates` / `web`.
@@ -102,13 +102,13 @@ pnpm --filter @businessnjgov/content run test
 pnpm --filter @businessnjgovnavigator/api run test
 pnpm --filter @businessnjgov/infrastructure run test
 pnpm --filter @businessnjgov/email-templates run build
-pnpm --filter @businessnjgovnavigator/web run test
+pnpm --filter @businessnjgov/navigator-frontend run test
 pnpm --filter @businessnjgov/shared run test
 ```
 
 ## Repo-Specific Guardrails
 
-- The Decap CMS config at `web/public/mgmt/config.yml` is generated. Edit
+- The Decap CMS config at `packages/navigator-frontend/public/mgmt/config.yml` is generated. Edit
   source fragments and run `pnpm run decap:build-config`; do not hand-edit the
   generated config.
 - Content source files are compiled by `packages/content/` and consumed through
@@ -118,7 +118,7 @@ pnpm --filter @businessnjgov/shared run test
   and run root typechecking.
 - If user data types or migrations change, check the API migration and user
   schema guidance before editing.
-- Prefer existing domain logic in `packages/shared/src/domain-logic/`, `web/src/lib/`,
+- Prefer existing domain logic in `packages/shared/src/domain-logic/`, `packages/navigator-frontend/src/lib/`,
   and `api/src/libs/` before creating new utilities.
 
 ## Done Criteria

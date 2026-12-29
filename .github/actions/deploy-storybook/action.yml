@@ -12,12 +12,12 @@ runs:
     - name: Build Storybook
       shell: bash
       run: |
-        pnpm --filter @businessnjgovnavigator/web run build-storybook -o .storybook/build
+        pnpm --filter @businessnjgov/navigator-frontend run build-storybook -o .storybook/build
 
     - name: Upload Storybook to S3
       shell: bash
       run: |
-        aws s3 sync web/.storybook/build s3://${{ inputs.storybook_s3_bucket }} --delete
+        aws s3 sync packages/navigator-frontend/.storybook/build s3://${{ inputs.storybook_s3_bucket }} --delete
 
     - name: Configure Storybook S3 Website
       shell: bash

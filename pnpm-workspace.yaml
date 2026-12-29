@@ -4,9 +4,9 @@ packages:
   - packages/content-types
   - packages/email-templates
   - packages/infrastructure
+  - packages/navigator-frontend
   - packages/shared
   - packages/static-site
-  - web
 
 nodeLinker: hoisted
 sharedWorkspaceLockfile: true

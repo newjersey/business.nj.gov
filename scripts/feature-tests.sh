@@ -43,15 +43,15 @@ while ! echo exit | nc localhost ${API_PORT}; do sleep 1; done
 
 # need to start api before building webapp so that it can query for municipalities
 echo "📦 building webapp"
-API_BASE_URL=${API_BASE_URL} DISABLE_GTM=true pnpm --filter @businessnjgovnavigator/web run build
+API_BASE_URL=${API_BASE_URL} DISABLE_GTM=true pnpm --filter @businessnjgov/navigator-frontend run build
 
 echo "🚀 starting webapp"
-pnpm --filter @businessnjgovnavigator/web run start --port=${WEB_PORT} &
+pnpm --filter @businessnjgov/navigator-frontend run start --port=${WEB_PORT} &
 while ! echo exit | nc localhost ${WEB_PORT}; do sleep 1; done
 
 echo "🌟 app started"
 
-CYPRESS_API_BASE_URL=${API_BASE_URL} pnpm --filter @businessnjgovnavigator/web run cypress:run:feature --browser=chrome --config baseUrl=http://localhost:${WEB_PORT}
+CYPRESS_API_BASE_URL=${API_BASE_URL} pnpm --filter @businessnjgov/navigator-frontend run cypress:run:feature --browser=chrome --config baseUrl=http://localhost:${WEB_PORT}
 
 set +e
 

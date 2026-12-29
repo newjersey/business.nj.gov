@@ -27,7 +27,7 @@ COPY packages/content/package.json packages/content/package.json
 COPY packages/content-types/package.json packages/content-types/package.json
 COPY packages/static-site/package.json packages/static-site/package.json
 COPY packages/shared/package.json packages/shared/package.json
-COPY web/package.json web/package.json
+COPY packages/navigator-frontend/package.json packages/navigator-frontend/package.json
 COPY packages/content-types packages/content-types
 COPY packages/static-site packages/static-site
 RUN pnpm --filter @businessnjgov/content-types deploy /tmp/content-types --network-concurrency=4 --child-concurrency=2 \

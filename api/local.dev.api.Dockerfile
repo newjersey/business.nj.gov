@@ -19,7 +19,7 @@ COPY packages/content/package.json ./packages/content/
 COPY packages/content-types/package.json ./packages/content-types/
 COPY packages/static-site/package.json ./packages/static-site/
 COPY packages/shared/package.json ./packages/shared/
-COPY web/package.json ./web/
+COPY packages/navigator-frontend/package.json ./packages/navigator-frontend/
 
 RUN pnpm --filter @businessnjgovnavigator/api... install --frozen-lockfile --network-concurrency=4 --child-concurrency=2
 

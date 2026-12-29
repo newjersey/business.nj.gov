@@ -40,7 +40,7 @@ def load_netlifycms_config_if_exists(config_path: Path) -> Optional[Dict[str, An
     Load NetlifyCMS config file if it exists.
     
     Args:
-        config_path: Path to the web/public/mgmt/config.yml file
+        config_path: Path to the frontend public/mgmt/config.yml file
         
     Returns:
         Parsed config dictionary or None if file doesn't exist
@@ -809,7 +809,7 @@ def main() -> None:
     project_root = script_dir.parent.parent.parent
     
     # Check for NetlifyCMS config file and load collections
-    config_path = project_root / 'web/public/mgmt/config.yml'
+    config_path = project_root / 'packages/navigator-frontend/public/mgmt/config.yml'
     netlifycms_config = load_netlifycms_config_if_exists(config_path)
     available_collections = {}
     

@@ -47,7 +47,7 @@ Source content lives in `src/[type]/` directories. Examples:
 
 Fundings and licenses can be synced from external sources:
 
-- Airtable: `pnpm run airtable:dump` (from `web/`)
+- Airtable: `pnpm run airtable:dump` (from `packages/navigator-frontend/`)
 
 Do not hand-edit files that are managed by these sync scripts.
 

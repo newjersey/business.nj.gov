@@ -34,6 +34,6 @@ def add_displayname_to_md_files(directory):
 
 
 # Specify the directory containing the Markdown files
-md_directory = "../../web/src/lib/roadmap/fixtures/tasks"
+md_directory = "../navigator-frontend/src/lib/roadmap/fixtures/tasks"
 
 add_displayname_to_md_files(md_directory)

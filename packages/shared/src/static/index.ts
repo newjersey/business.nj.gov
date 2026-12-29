@@ -1,3 +1,4 @@
+export * from "./contentDirectory";
 export * from "./helpers";
 export * from "./loadAllAddOns";
 export * from "./loadAllLicenses";

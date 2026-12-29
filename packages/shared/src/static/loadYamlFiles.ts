@@ -1,10 +1,17 @@
 import fs from "node:fs";
 import path from "node:path";
 import * as yaml from "js-yaml";
+import { getContentDirectory } from "./contentDirectory";
 
 // Function to read all YAML files in a directory and parse them
 export const loadYamlFiles = (): Record<string, unknown>[] => {
-  const directoryPath = path.join(process.cwd(), "web", "decap-config", "collections");
+  const directoryPath = path.join(
+    getContentDirectory(),
+    "..",
+    "navigator-frontend",
+    "decap-config",
+    "collections",
+  );
   const files = fs.readdirSync(directoryPath);
   const yamlFiles = files.filter(
     (file) => path.extname(file) === ".yml" || path.extname(file) === ".yaml",
