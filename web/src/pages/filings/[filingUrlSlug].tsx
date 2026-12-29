@@ -2,13 +2,13 @@ import {
   defaultDateFormat,
   parseDateWithFormat,
   type TaxFilingCalendarEvent,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import {
   type FilingUrlSlugParameter,
   loadAllFilingUrlSlugs,
   loadFilingByUrlSlug,
-} from "@businessnjgovnavigator/shared/static";
-import type { Filing, TaxFilingMethod } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/static";
+import type { Filing, TaxFilingMethod } from "@businessnjgov/shared/types";
 import { Accordion, AccordionDetails, AccordionSummary } from "@mui/material";
 import type { GetStaticPathsResult, GetStaticPropsResult } from "next";
 import type { ReactElement } from "react";

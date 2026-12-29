@@ -1,4 +1,4 @@
-import { generateBusiness } from "@businessnjgovnavigator/shared/test";
+import { generateBusiness } from "@businessnjgov/shared/test";
 import { screen } from "@testing-library/react";
 import { TaskPageSwitchComponent } from "@/components/TaskPageSwitchComponent";
 import { generateFormationDbaContent, generateRoadmap, generateTask } from "@/test/factories";

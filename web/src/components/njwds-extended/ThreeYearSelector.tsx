@@ -1,4 +1,4 @@
-import { getCurrentDate } from "@businessnjgovnavigator/shared/dateHelpers";
+import { getCurrentDate } from "@businessnjgov/shared/dateHelpers";
 import { IconButton } from "@mui/material";
 import type { ReactElement, ReactNode } from "react";
 import { Icon } from "@/components/njwds/Icon";

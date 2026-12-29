@@ -1,14 +1,14 @@
 import {
   BUSINESS_ADDRESS_LINE_1_MAX_CHAR,
   BUSINESS_ADDRESS_LINE_2_MAX_CHAR,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { FormationAddress } from "@businessnjgovnavigator/shared/index";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { FormationAddress } from "@businessnjgov/shared/index";
 import type {
   AddressFieldErrorState,
   AddressFields,
   FieldsForAddressErrorHandling,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { getFormationFieldText } from "@/components/tasks/business-formation/formationFieldContent";
 import { isZipCodeIntl } from "@/lib/domain-logic/isZipCodeIntl";
 import { isZipCodeNj } from "@/lib/domain-logic/isZipCodeNj";

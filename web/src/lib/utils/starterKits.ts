@@ -1,4 +1,4 @@
-import { getIndustries } from "@businessnjgovnavigator/shared/industry";
+import { getIndustries } from "@businessnjgov/shared/industry";
 
 export const STARTER_KITS_GENERIC_SLUG = "nj-business";
 

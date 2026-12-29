@@ -2,7 +2,7 @@ import type {
   FieldErrorType,
   FormContextFieldProps,
   FormContextType,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { type OutlinedInputProps, TextField, type TextFieldProps } from "@mui/material";
 import {
   type ChangeEvent,

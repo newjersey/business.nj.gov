@@ -10,7 +10,7 @@ import {
   OperatingPhaseId,
   type ProfileData,
   type UserData,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -21,8 +21,8 @@ import { getEmployerAccessQuarterlyDropdownOptions } from "@/lib/domain-logic/ge
 import { WithStatefulProfileData } from "@/test/mock/withStatefulProfileData";
 import { WithStatefulUserData } from "@/test/mock/withStatefulUserData";
 
-jest.mock("@businessnjgovnavigator/shared/dateHelpers", () => {
-  const actual = jest.requireActual("@businessnjgovnavigator/shared/dateHelpers");
+jest.mock("@businessnjgov/shared/dateHelpers", () => {
+  const actual = jest.requireActual("@businessnjgov/shared/dateHelpers");
   const dayjsMod = jest.requireActual("dayjs");
   const realDayjs = dayjsMod.default || dayjsMod;
   return {

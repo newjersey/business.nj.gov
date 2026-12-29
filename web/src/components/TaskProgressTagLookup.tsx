@@ -1,5 +1,5 @@
-import type { TaskProgress } from "@businessnjgovnavigator/shared";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import type { TaskProgress } from "@businessnjgov/shared";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import type { ReactElement } from "react";
 import { Tag } from "@/components/njwds-extended/Tag";
 

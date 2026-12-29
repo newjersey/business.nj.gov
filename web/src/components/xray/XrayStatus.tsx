@@ -1,4 +1,4 @@
-import type { FacilityDetails, XraySearchError } from "@businessnjgovnavigator/shared/";
+import type { FacilityDetails, XraySearchError } from "@businessnjgov/shared/";
 import { TextField } from "@mui/material";
 import {
   type ChangeEvent,

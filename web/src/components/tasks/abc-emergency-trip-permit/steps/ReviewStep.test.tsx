@@ -1,5 +1,5 @@
-import type { EmergencyTripPermitApplicationInfo } from "@businessnjgovnavigator/shared";
-import { generateEmergencyTripPermitApplicationData } from "@businessnjgovnavigator/shared/test";
+import type { EmergencyTripPermitApplicationInfo } from "@businessnjgov/shared";
+import { generateEmergencyTripPermitApplicationData } from "@businessnjgov/shared/test";
 import { render, screen } from "@testing-library/react";
 import { ReviewStep } from "@/components/tasks/abc-emergency-trip-permit/steps/ReviewStep";
 import { EmergencyTripPermitContext } from "@/contexts/EmergencyTripPermitContext";

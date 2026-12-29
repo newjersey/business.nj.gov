@@ -1,4 +1,4 @@
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import type { Business } from "@businessnjgov/shared/userData";
 import { Checkbox, useMediaQuery } from "@mui/material";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext, useEffect, useRef, useState } from "react";

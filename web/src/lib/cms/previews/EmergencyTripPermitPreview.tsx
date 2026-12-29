@@ -1,4 +1,4 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import type { ReactElement } from "react";
 import { EmergencyTripPermit } from "@/components/tasks/abc-emergency-trip-permit/EmergencyTripPermit";
 import {

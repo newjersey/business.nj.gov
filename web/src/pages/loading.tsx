@@ -1,4 +1,4 @@
-import { onboardingCompleted } from "@businessnjgovnavigator/shared/";
+import { onboardingCompleted } from "@businessnjgov/shared/";
 import type { GetStaticPropsResult } from "next";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext, useEffect, useState } from "react";

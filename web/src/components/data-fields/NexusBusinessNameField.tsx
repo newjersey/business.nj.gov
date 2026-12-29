@@ -1,5 +1,5 @@
-import { formationTaskId } from "@businessnjgovnavigator/shared";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import { formationTaskId } from "@businessnjgov/shared";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import { type ReactElement, type ReactNode, useContext } from "react";
 import { ProfileDataContext } from "@/contexts/profileDataContext";
 import { useConfig } from "@/lib/data-hooks/useConfig";

@@ -10,8 +10,8 @@ import {
   getCurrentDate,
   type TaskProgress,
   taxTaskId,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { TaskProgressCheckbox } from "@/components/TaskProgressCheckbox";

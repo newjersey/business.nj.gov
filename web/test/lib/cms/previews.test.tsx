@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { generateBusiness, generateUserDataForBusiness } from "@businessnjgovnavigator/shared/test";
+import { generateBusiness, generateUserDataForBusiness } from "@businessnjgov/shared/test";
 import { render, waitFor } from "@testing-library/react";
 import type { ReactElement } from "react";
 import * as api from "@/lib/api-client/apiClient";

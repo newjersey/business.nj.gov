@@ -1,5 +1,5 @@
-import { convertTaskMd } from "@businessnjgovnavigator/shared";
-import type { Task, TaskDependencies, TaskLink } from "@businessnjgovnavigator/shared/types";
+import { convertTaskMd } from "@businessnjgov/shared";
+import type { Task, TaskDependencies, TaskLink } from "@businessnjgov/shared/types";
 
 export const fetchTaskByFilename = async (filename: string): Promise<Task> => {
   const taskWithoutLinks = convertTaskMd(await fetchTaskFile(filename));

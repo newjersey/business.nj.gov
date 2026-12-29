@@ -1,5 +1,5 @@
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import type { AnytimeActionTask } from "@businessnjgovnavigator/shared/types";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
+import type { AnytimeActionTask } from "@businessnjgov/shared/types";
 import { getNonEssentialQuestionAnytimeActions } from "@/lib/domain-logic/getNonEssentialQuestionAnytimeActions";
 
 export const getAnytimeActionsFromNonEssentialQuestions = (

@@ -1,4 +1,4 @@
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import type { Business } from "@businessnjgov/shared/userData";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";
 import { DocumentTile } from "@/components/DocumentTile";

@@ -1,4 +1,4 @@
-import { loadAllContextualInfo } from "@businessnjgovnavigator/shared/src/static";
+import { loadAllContextualInfo } from "@businessnjgov/shared/src/static";
 
 export const contextualLinkRegexGlobal = /[^`|]*`[^|]+\|([^`]+)`/g;
 export const allContextualInfoFileNames = (): Set<string> =>

@@ -1,13 +1,13 @@
-import { getIndustries } from "@businessnjgovnavigator/shared/industry";
+import { getIndustries } from "@businessnjgov/shared/industry";
 import {
   generateBusiness,
   generateMunicipality,
   generateProfileData,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import {
   createEmptyTaskDisplayContent,
   type TaskWithLicenseTaskId,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { Accordion, AccordionDetails, AccordionSummary } from "@mui/material";
 import { type ReactElement, useState } from "react";
 import { Icon } from "@/components/njwds/Icon";

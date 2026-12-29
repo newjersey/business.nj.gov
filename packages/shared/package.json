@@ -1,5 +1,5 @@
 {
-  "name": "@businessnjgovnavigator/shared",
+  "name": "@businessnjgov/shared",
   "version": "1.0.0",
   "description": "A shared library for the business.nj.gov navigator",
   "private": true,
@@ -18,7 +18,7 @@
     "snapshot:update": "jest --updateSnapshot",
     "format": "biome format --write .",
     "format:check": "biome format .",
-    "spellcheck": "cspell 'src/**/*.ts' '!**/*.test.ts' --config ../cspell.json --no-progress",
+    "spellcheck": "cspell 'src/**/*.ts' '!**/*.test.ts' --config ../../cspell.json --no-progress",
     "test": "jest",
     "typecheck": "tsc --noemit"
   },

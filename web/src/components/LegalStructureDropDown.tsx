@@ -1,5 +1,5 @@
-import { type LegalStructure, LegalStructures } from "@businessnjgovnavigator/shared";
-import type { FormContextFieldProps } from "@businessnjgovnavigator/shared/types";
+import { type LegalStructure, LegalStructures } from "@businessnjgov/shared";
+import type { FormContextFieldProps } from "@businessnjgov/shared/types";
 import {
   FormControl,
   FormHelperText,

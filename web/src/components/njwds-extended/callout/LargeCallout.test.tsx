@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { render, screen } from "@testing-library/react";
 import type { CalloutTypes } from "@/components/njwds-extended/callout/calloutHelpers";
 import { LargeCallout } from "@/components/njwds-extended/callout/LargeCallout";

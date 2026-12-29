@@ -2,7 +2,7 @@ import {
   arrayOfOwnershipTypes,
   LookupOwnershipTypeById,
   type OwnershipType,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import {
   Checkbox,
   FormControl,

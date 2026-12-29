@@ -1,8 +1,8 @@
+import { getMergedConfig } from "@businessnjgov/shared";
 import { completeNewBusinessOnboarding } from "@businessnjgovnavigator/cypress/support/helpers/helpers-onboarding";
 import { randomNonHomeBasedIndustry } from "@businessnjgovnavigator/cypress/support/helpers/helpers-select-industries";
 import { onDashboardPage } from "@businessnjgovnavigator/cypress/support/page_objects/dashboardPage";
 import { onOnboardingPage } from "@businessnjgovnavigator/cypress/support/page_objects/onboardingPage";
-import { getMergedConfig } from "@businessnjgovnavigator/shared";
 
 const Config = getMergedConfig();
 

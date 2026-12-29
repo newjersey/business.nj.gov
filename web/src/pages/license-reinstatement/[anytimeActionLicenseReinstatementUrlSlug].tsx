@@ -2,8 +2,8 @@ import {
   type AnytimeActionLicenseReinstatementUrlSlugParameter,
   loadAllAnytimeActionLicenseReinstatementsUrlSlugs,
   loadAnytimeActionLicenseReinstatementsByUrlSlug,
-} from "@businessnjgovnavigator/shared/static";
-import type { AnytimeActionLicenseReinstatement } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/static";
+import type { AnytimeActionLicenseReinstatement } from "@businessnjgov/shared/types";
 import type { GetStaticPathsResult, GetStaticPropsResult } from "next";
 import type { ReactElement } from "react";
 import { PageSkeleton } from "@/components/njwds-layout/PageSkeleton";

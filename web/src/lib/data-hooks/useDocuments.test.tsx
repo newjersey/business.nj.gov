@@ -1,4 +1,4 @@
-import type { ProfileDocuments } from "@businessnjgovnavigator/shared/";
+import type { ProfileDocuments } from "@businessnjgov/shared/";
 import { act, render, waitFor } from "@testing-library/react";
 import * as sessionHelper from "@/lib/auth/sessionHelper";
 import { useDocuments } from "@/lib/data-hooks/useDocuments";

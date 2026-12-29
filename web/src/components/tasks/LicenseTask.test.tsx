@@ -6,15 +6,15 @@ import {
   generateLicenseSearchNameAndAddress,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared";
-import { generateLicenseDetails, taskIdLicenseNameMapping } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { generateLicenseDetails, taskIdLicenseNameMapping } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateFormationData,
   generateFormationFormData,
   generateFormationSubmitResponse,
   generateLicenseStatusItem,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { LicenseTask } from "@/components/tasks/LicenseTask";

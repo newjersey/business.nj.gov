@@ -2,7 +2,7 @@ import {
   corpLegalStructures,
   createEmptyFormationMember,
   type FormationMember,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import { type ReactElement, useContext } from "react";
 import { Addresses } from "@/components/tasks/business-formation/contacts/Addresses";
 import { BusinessFormationContext } from "@/contexts/businessFormationContext";

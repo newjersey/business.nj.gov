@@ -12,10 +12,10 @@ import {
   LookupOwnershipTypeById,
   LookupSectorTypeById,
   randomInt,
-} from "@businessnjgovnavigator/shared";
-import { generateOwningProfileData, OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { generateTaxFilingData, randomLegalStructure } from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared";
+import { generateOwningProfileData, OperatingPhaseId } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateTaxFilingData, randomLegalStructure } from "@businessnjgov/shared/test";
 import { fireEvent, screen, waitFor, within } from "@testing-library/react";
 import * as api from "@/lib/api-client/apiClient";
 import { ROUTES } from "@/lib/domain-logic/routes";

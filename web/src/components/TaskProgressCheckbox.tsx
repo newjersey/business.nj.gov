@@ -1,7 +1,7 @@
-import { formationTaskId } from "@businessnjgovnavigator/shared/";
-import { isFormationTask, isTaxTask } from "@businessnjgovnavigator/shared/domain-logic/taskIds";
-import { emptyProfileData } from "@businessnjgovnavigator/shared/profileData";
-import type { TaskProgress } from "@businessnjgovnavigator/shared/userData";
+import { formationTaskId } from "@businessnjgov/shared/";
+import { isFormationTask, isTaxTask } from "@businessnjgov/shared/domain-logic/taskIds";
+import { emptyProfileData } from "@businessnjgov/shared/profileData";
+import type { TaskProgress } from "@businessnjgov/shared/userData";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, type ReactNode, useEffect, useState } from "react";
 import { ArrowTooltip } from "@/components/ArrowTooltip";

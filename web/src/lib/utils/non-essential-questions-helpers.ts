@@ -1,6 +1,6 @@
-import { LookupIndustryById } from "@businessnjgovnavigator/shared/industry";
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import { LookupSectorTypeById } from "@businessnjgovnavigator/shared/sector";
+import { LookupIndustryById } from "@businessnjgov/shared/industry";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
+import { LookupSectorTypeById } from "@businessnjgov/shared/sector";
 
 export const hasNonEssentialQuestions = (profileData: ProfileData): boolean => {
   if (

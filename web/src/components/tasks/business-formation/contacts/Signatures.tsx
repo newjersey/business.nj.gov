@@ -3,7 +3,7 @@ import {
   createEmptyFormationSigner,
   type FormationSigner,
   type SignerTitle,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import { Checkbox, FormHelperText, MenuItem, Select, useMediaQuery } from "@mui/material";
 import { type ChangeEvent, type ReactElement, type ReactNode, useContext, useMemo } from "react";
 import { Content } from "@/components/Content";

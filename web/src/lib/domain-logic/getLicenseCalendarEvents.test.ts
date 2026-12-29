@@ -2,10 +2,10 @@ import {
   generateLicenseDetails,
   randomElementFromArray,
   taskIdLicenseNameMapping,
-} from "@businessnjgovnavigator/shared/";
-import { getCurrentDate, getJanOfYear } from "@businessnjgovnavigator/shared/dateHelpers";
-import { defaultDateFormat } from "@businessnjgovnavigator/shared/defaultConstants";
-import { generateLicenseData } from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/";
+import { getCurrentDate, getJanOfYear } from "@businessnjgov/shared/dateHelpers";
+import { defaultDateFormat } from "@businessnjgov/shared/defaultConstants";
+import { generateLicenseData } from "@businessnjgov/shared/test";
 import dayjs from "dayjs";
 import objectSupport from "dayjs/plugin/objectSupport";
 import { getLicenseCalendarEvents } from "@/lib/domain-logic/getLicenseCalendarEvents";

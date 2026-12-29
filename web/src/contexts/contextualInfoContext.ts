@@ -1,4 +1,4 @@
-import type { ContextualInfo } from "@businessnjgovnavigator/shared/types";
+import type { ContextualInfo } from "@businessnjgov/shared/types";
 import { createContext, type Dispatch, type SetStateAction } from "react";
 
 export interface ContextualInfoContextType {

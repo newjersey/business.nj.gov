@@ -1,6 +1,6 @@
-import { getCurrentDate, parseDateWithFormat } from "@businessnjgovnavigator/shared/dateHelpers";
-import { LookupOperatingPhaseById } from "@businessnjgovnavigator/shared/operatingPhase";
-import { arrayOfOwnershipTypes } from "@businessnjgovnavigator/shared/ownership";
+import { getCurrentDate, parseDateWithFormat } from "@businessnjgov/shared/dateHelpers";
+import { LookupOperatingPhaseById } from "@businessnjgov/shared/operatingPhase";
+import { arrayOfOwnershipTypes } from "@businessnjgov/shared/ownership";
 import {
   type Certification,
   type County,
@@ -8,8 +8,8 @@ import {
   type Funding,
   FundingStatusOrder,
   type SidebarCardContent,
-} from "@businessnjgovnavigator/shared/types";
-import type { Business, UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/types";
+import type { Business, UserData } from "@businessnjgov/shared/userData";
 import { SMALL_BUSINESS_MAX_EMPLOYEE_COUNT } from "@/lib/domain-logic/smallBusinessEnterprise";
 
 export const sortCertifications = (certifications: Certification[]): Certification[] => {

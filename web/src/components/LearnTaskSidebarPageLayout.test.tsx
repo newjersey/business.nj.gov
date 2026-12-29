@@ -1,5 +1,5 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import type * as materialUi from "@mui/material";
 import { useMediaQuery } from "@mui/material";
 import { fireEvent, render, screen, within } from "@testing-library/react";

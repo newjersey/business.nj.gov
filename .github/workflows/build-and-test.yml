@@ -143,7 +143,7 @@ jobs:
             api/src/functions/messagingService/email-templates/ \
             packages/content/lib/ \
             packages/content-types/lib/ \
-            shared/lib/ \
+            packages/shared/lib/ \
             web/public/mgmt/config.yml \
             web/src/lib/cms/CollectionMap.json
 

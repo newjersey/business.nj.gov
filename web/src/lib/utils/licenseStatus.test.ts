@@ -5,7 +5,7 @@ import {
   generateUserDataForBusiness,
   randomElementFromArray,
   taskIdLicenseNameMapping,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import {
   getLicenseStatusResultsFromLicenses,
   licenseDataModifyingFunction,

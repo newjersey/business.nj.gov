@@ -1,4 +1,4 @@
-import type { EmergencyTripPermitStepNames } from "@businessnjgovnavigator/shared/types";
+import type { EmergencyTripPermitStepNames } from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import { type ReactElement, useContext } from "react";
 import { Alert } from "@/components/njwds-extended/Alert";

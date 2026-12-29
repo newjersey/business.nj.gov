@@ -1,5 +1,5 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+import type { Task } from "@businessnjgov/shared/types";
+import type { UserData } from "@businessnjgov/shared/userData";
 import { type ReactElement, useEffect, useState } from "react";
 import { NavBarDesktop } from "@/components/navbar/desktop/NavBarDesktop";
 import { NavBarMobile } from "@/components/navbar/mobile/NavBarMobile";

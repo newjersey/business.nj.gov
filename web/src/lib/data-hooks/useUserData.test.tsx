@@ -4,8 +4,8 @@ import {
   generateUser,
   generateUserData,
   type UserData,
-} from "@businessnjgovnavigator/shared";
-import type { UserDataError } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import type { UserDataError } from "@businessnjgov/shared/types";
 import { act, render, renderHook, waitFor } from "@testing-library/react";
 import {
   type Dispatch,

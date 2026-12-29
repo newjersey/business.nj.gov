@@ -1,5 +1,5 @@
-import { generateProfileData, type ProfileData } from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { generateProfileData, type ProfileData } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import type * as materialUi from "@mui/material";
 import { createTheme, ThemeProvider, useMediaQuery } from "@mui/material";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";

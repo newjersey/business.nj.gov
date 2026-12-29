@@ -1,5 +1,5 @@
-import { loadXrayRenewalCalendarEvent } from "@businessnjgovnavigator/shared/static";
-import type { XrayRenewalCalendarEventType } from "@businessnjgovnavigator/shared/types";
+import { loadXrayRenewalCalendarEvent } from "@businessnjgov/shared/static";
+import type { XrayRenewalCalendarEventType } from "@businessnjgov/shared/types";
 import type { GetStaticPropsResult } from "next";
 import type { ReactElement } from "react";
 import { PageSkeleton } from "@/components/njwds-layout/PageSkeleton";

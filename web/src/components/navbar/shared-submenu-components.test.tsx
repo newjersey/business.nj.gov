@@ -1,9 +1,9 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateProfileData,
   generateUserData,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { MenuList } from "@mui/material";
 import { fireEvent, screen, render as testingLibraryRender, waitFor } from "@testing-library/react";
 import type { ReactElement, ReactNode } from "react";

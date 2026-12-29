@@ -1,9 +1,5 @@
-import type { Roadmap, Task } from "@businessnjgovnavigator/shared/types";
-import {
-  type SectionType,
-  sectionNames,
-  type TaskProgress,
-} from "@businessnjgovnavigator/shared/userData";
+import type { Roadmap, Task } from "@businessnjgov/shared/types";
+import { type SectionType, sectionNames, type TaskProgress } from "@businessnjgov/shared/userData";
 import { useContext, useMemo } from "react";
 import { RoadmapContext } from "@/contexts/roadmapContext";
 import { useUserData } from "@/lib/data-hooks/useUserData";

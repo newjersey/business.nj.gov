@@ -23,15 +23,10 @@ import {
   type PublicFilingLegalType,
   publicFilingLegalTypes,
   randomInt,
-  randomIntFromInterval,
   type SectionType,
   taskIdLicenseNameMapping,
-} from "@businessnjgovnavigator/shared";
-import {
-  filterRandomIndustry,
-  randomIndustry,
-  randomSector,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared";
+import { filterRandomIndustry, randomIndustry, randomSector } from "@businessnjgov/shared/test";
 import {
   AllCounties,
   type AnytimeActionLicenseReinstatement,
@@ -59,7 +54,7 @@ import {
   type TaskWithLicenseTaskId,
   type TaskWithoutLinks,
   type XrayRenewalCalendarEventType,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import type { ActiveUser } from "@/lib/auth/AuthContext";
 import { randomElementFromArray } from "@/test/helpers/helpers-utilities";
 
@@ -445,13 +440,24 @@ export const generateActiveUser = (overrides: Partial<ActiveUser>): ActiveUser =
   };
 };
 
+const generateRandomZipCode = (): string => {
+  const zipCodeCount = 1999;
+  // Accept only complete sets of ZIP codes from the 16-bit sample space.
+  const sampleLimit = zipCodeCount * 32;
+  while (true) {
+    const sample = crypto.getRandomValues(new Uint16Array(1))[0];
+    if (sample >= sampleLimit) continue;
+    return `0${7001 + (sample % zipCodeCount)}`;
+  }
+};
+
 export const generateAddress = (overrides: Partial<FormationAddress>): FormationAddress => {
   return {
     addressLine1: `some-address-1-${randomInt()}`,
     addressLine2: `some-address-2-${randomInt()}`,
     addressMunicipality: undefined,
     addressState: undefined,
-    addressZipCode: `0${randomIntFromInterval("7001", "8999")}`,
+    addressZipCode: generateRandomZipCode(),
     addressCity: `some-city-${randomInt()}`,
     addressProvince: undefined,
     addressCountry: undefined,

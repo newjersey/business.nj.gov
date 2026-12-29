@@ -1,5 +1,5 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
-import { generateBusiness } from "@businessnjgovnavigator/shared/test";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
+import { generateBusiness } from "@businessnjgov/shared/test";
 import { type ReactElement, useState } from "react";
 import { RemoveBusinessModal } from "@/components/dashboard/RemoveBusinessModal";
 import { RemoveBusinessContext } from "@/contexts/removeBusinessContext";

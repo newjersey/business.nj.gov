@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { NeedsAccountModal } from "@/components/auth/NeedsAccountModal";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

@@ -1,12 +1,12 @@
-import { generateUser } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { LookupIndustryById } from "@businessnjgovnavigator/shared/industry";
-import type { BusinessPersona } from "@businessnjgovnavigator/shared/profileData";
+import { generateUser } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { LookupIndustryById } from "@businessnjgov/shared/industry";
+import type { BusinessPersona } from "@businessnjgov/shared/profileData";
 import {
   generateBusiness,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { render, screen } from "@testing-library/react";
 import { DashboardHeader } from "@/components/dashboard/DashboardHeader";

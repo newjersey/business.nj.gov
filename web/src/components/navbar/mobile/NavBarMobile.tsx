@@ -1,6 +1,6 @@
-import { getCurrentBusiness } from "@businessnjgovnavigator/shared/index";
-import type { Task } from "@businessnjgovnavigator/shared/types";
-import type { Business, UserData } from "@businessnjgovnavigator/shared/userData";
+import { getCurrentBusiness } from "@businessnjgov/shared/index";
+import type { Task } from "@businessnjgov/shared/types";
+import type { Business, UserData } from "@businessnjgov/shared/userData";
 import { type ReactElement, useState } from "react";
 import { NavBarLogoOnlyMobile } from "@/components/navbar/mobile/NavBarLogoOnlyMobile";
 import { NavBarMobileAccountSlideOutMenu } from "@/components/navbar/mobile/NavBarMobileAccountSlideOutMenu";

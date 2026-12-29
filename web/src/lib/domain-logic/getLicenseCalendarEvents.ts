@@ -4,8 +4,8 @@ import {
   type LicenseData,
   type Licenses,
   parseDate,
-} from "@businessnjgovnavigator/shared";
-import { type LicenseName, taskIdLicenseNameMapping } from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared";
+import { type LicenseName, taskIdLicenseNameMapping } from "@businessnjgov/shared/";
 
 export const getLicenseCalendarEvents = (
   licenseData: LicenseData | undefined,

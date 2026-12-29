@@ -3,8 +3,8 @@ import {
   type LicenseSearchNameAndAddress,
   type LicenseTaskId,
   taskIdLicenseNameMapping,
-} from "@businessnjgovnavigator/shared/";
-import type { LicenseSearchError } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/";
+import type { LicenseSearchError } from "@businessnjgov/shared/types";
 import { TextField } from "@mui/material";
 import { type ChangeEvent, type FormEvent, type ReactElement, useState } from "react";
 import { Alert } from "@/components/njwds-extended/Alert";

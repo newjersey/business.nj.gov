@@ -1,5 +1,5 @@
-import { businessStructureTaskId } from "@businessnjgovnavigator/shared/";
-import { emptyProfileData } from "@businessnjgovnavigator/shared/profileData";
+import { businessStructureTaskId } from "@businessnjgov/shared/";
+import { emptyProfileData } from "@businessnjgov/shared/profileData";
 import { type ReactElement, useContext } from "react";
 import { PrimaryButton } from "@/components/njwds-extended/PrimaryButton";
 import { ProfileDataContext } from "@/contexts/profileDataContext";

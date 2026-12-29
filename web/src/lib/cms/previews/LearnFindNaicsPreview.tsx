@@ -1,4 +1,4 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import type { ReactElement } from "react";
 import { FindNaics } from "@/components/learn/FindNaics";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

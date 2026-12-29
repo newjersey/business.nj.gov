@@ -1,9 +1,6 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { OperatingPhaseId } from "@businessnjgovnavigator/shared/operatingPhase";
-import {
-  generateBusiness,
-  generateProfileData,
-} from "@businessnjgovnavigator/shared/test/factories";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { OperatingPhaseId } from "@businessnjgov/shared/operatingPhase";
+import { generateBusiness, generateProfileData } from "@businessnjgov/shared/test/factories";
 import {
   getPersonalizeTaskButtonTabValue,
   getRoadmapHeadingText,

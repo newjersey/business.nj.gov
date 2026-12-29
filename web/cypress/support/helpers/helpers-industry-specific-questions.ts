@@ -1,8 +1,5 @@
-import { randomElementFromArray } from "@businessnjgovnavigator/cypress/support/helpers/helpers";
-import type { OnboardingPage } from "@businessnjgovnavigator/cypress/support/page_objects/onboardingPage";
-import type { StartingOnboardingData } from "@businessnjgovnavigator/cypress/support/types";
-import type { Industry } from "@businessnjgovnavigator/shared/lib/shared/src/industry";
-import { randomInt } from "@businessnjgovnavigator/shared/lib/shared/src/intHelpers";
+import type { Industry } from "@businessnjgov/shared/lib/shared/src/industry";
+import { randomInt } from "@businessnjgov/shared/lib/shared/src/intHelpers";
 import {
   cannabisLicenseOptions,
   carServiceOptions,
@@ -11,7 +8,10 @@ import {
   employmentPlacementOptions,
   propertyLeaseTypeOptions,
   residentialConstructionOptions,
-} from "@businessnjgovnavigator/shared/lib/shared/src/profileData";
+} from "@businessnjgov/shared/lib/shared/src/profileData";
+import { randomElementFromArray } from "@businessnjgovnavigator/cypress/support/helpers/helpers";
+import type { OnboardingPage } from "@businessnjgovnavigator/cypress/support/page_objects/onboardingPage";
+import type { StartingOnboardingData } from "@businessnjgovnavigator/cypress/support/types";
 
 // The industry-specific "essential question" fields, shared by onboarding and the profile page.
 // homeBasedQuestion is a non-essential question handled separately by each caller.

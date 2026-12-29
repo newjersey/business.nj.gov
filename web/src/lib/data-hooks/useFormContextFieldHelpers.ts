@@ -2,7 +2,7 @@ import {
   type FieldErrorType,
   FieldStateActionKind,
   type FormContextType,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { type Context, use, useEffect } from "react";
 
 export const useFormContextFieldHelpers = <T, FieldError = FieldErrorType>(

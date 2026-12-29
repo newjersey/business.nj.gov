@@ -1,4 +1,4 @@
-import type { CrtkBusinessDetails } from "@businessnjgovnavigator/shared";
+import type { CrtkBusinessDetails } from "@businessnjgov/shared";
 import type { CrtkStatusLookup, UpdateCrtk } from "@domain/types";
 import { getCurrentDateISOString } from "@shared/dateHelpers";
 import type { Business, UserData } from "@shared/userData";

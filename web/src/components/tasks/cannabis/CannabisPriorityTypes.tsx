@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import { Checkbox, FormControlLabel } from "@mui/material";
 import type React from "react";
 import { type ReactElement, useEffect, useState } from "react";

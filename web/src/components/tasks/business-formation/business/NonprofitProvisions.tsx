@@ -1,4 +1,4 @@
-import type { FormationFields, FormationTextField } from "@businessnjgovnavigator/shared";
+import type { FormationFields, FormationTextField } from "@businessnjgov/shared";
 import { type ChangeEvent, type ReactElement, type ReactNode, useContext } from "react";
 import { Heading } from "@/components/njwds-extended/Heading";
 import { FormationRadio } from "@/components/tasks/business-formation/business/FormationRadio";

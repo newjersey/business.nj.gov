@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { RaffleBingoPaginator } from "@/components/tasks/RaffleBingoPaginator";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

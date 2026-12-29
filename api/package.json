@@ -47,7 +47,7 @@
     "@aws-sdk/client-ssm": "3.1197.0",
     "@aws-sdk/lib-dynamodb": "3.1197.0",
     "@aws-sdk/util-dynamodb": "3.996.11",
-    "@businessnjgovnavigator/shared": "workspace:*",
+    "@businessnjgov/shared": "workspace:*",
     "@smithy/node-http-handler": "4.14.2",
     "@smithy/util-base64": "4.6.2",
     "axios": "1.23.0",
@@ -70,7 +70,7 @@
   },
   "devDependencies": {
     "@aws-sdk/client-cognito-identity-provider": "3.1197.0",
-    "@businessnjgovnavigator/shared": "workspace:*",
+    "@businessnjgov/shared": "workspace:*",
     "@jest/types": "30.5.1",
     "@types/cors": "2.8.19",
     "@types/express": "5.0.6",

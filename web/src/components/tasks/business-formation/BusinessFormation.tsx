@@ -11,9 +11,9 @@ import {
   type InputFile,
   type NameAvailability,
   type PublicFilingLegalType,
-} from "@businessnjgovnavigator/shared/";
-import { getCurrentBusiness } from "@businessnjgovnavigator/shared/domain-logic/getCurrentBusiness";
-import type { FormationDbaDisplayContent, Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/";
+import { getCurrentBusiness } from "@businessnjgov/shared/domain-logic/getCurrentBusiness";
+import type { FormationDbaDisplayContent, Task } from "@businessnjgov/shared/types";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { Content } from "@/components/Content";

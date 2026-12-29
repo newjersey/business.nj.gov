@@ -1,4 +1,13 @@
 import {
+  type CarServiceType,
+  carServiceOptions,
+  getIndustries,
+  type Industry,
+  type PropertyLeaseType,
+  type ResidentialConstructionType,
+  randomInt,
+} from "@businessnjgov/shared";
+import {
   completeEmploymentAgencyOnboarding,
   randomElementFromArray,
   setMobileViewport,
@@ -10,15 +19,6 @@ import {
   onOnboardingPageRemoteWorkerBusiness,
   onOnboardingPageStartingBusiness,
 } from "@businessnjgovnavigator/cypress/support/page_objects/onboardingPageNew";
-import {
-  type CarServiceType,
-  carServiceOptions,
-  getIndustries,
-  type Industry,
-  type PropertyLeaseType,
-  type ResidentialConstructionType,
-  randomInt,
-} from "@businessnjgovnavigator/shared";
 
 const enabledIndustries = getIndustries().filter((element: Industry) => {
   return element.isEnabled && element.id !== "domestic-employer";

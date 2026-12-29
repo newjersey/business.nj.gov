@@ -6,8 +6,8 @@ import {
   generateBusinessNameAvailability,
   generateFormationFormData,
   type NameAvailability,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import type * as materialUi from "@mui/material";
 import { screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

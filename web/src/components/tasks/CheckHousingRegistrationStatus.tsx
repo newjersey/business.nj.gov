@@ -3,11 +3,11 @@ import {
   type HousingMunicipality,
   type Municipality,
   toProperCase,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import type {
   HotelMotelRegistrationSearchError,
   MultipleDwellingSearchError,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { TextField } from "@mui/material";
 import { type ChangeEvent, type FormEvent, type ReactElement, useEffect, useState } from "react";
 import { Content } from "@/components/Content";

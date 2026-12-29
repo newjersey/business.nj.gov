@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { TaxClearanceCertificateData } from "@businessnjgovnavigator/shared/taxClearanceCertificate";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { TaxClearanceCertificateData } from "@businessnjgov/shared/taxClearanceCertificate";
 import { fireEvent, screen } from "@testing-library/react";
 import type { ReactElement } from "react";
 import {

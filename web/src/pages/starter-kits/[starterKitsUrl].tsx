@@ -1,7 +1,7 @@
-import { emptyRoadmapTaskData, type Industry } from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { LookupIndustryById } from "@businessnjgovnavigator/shared/index";
-import type { Roadmap } from "@businessnjgovnavigator/shared/types";
+import { emptyRoadmapTaskData, type Industry } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { LookupIndustryById } from "@businessnjgov/shared/index";
+import type { Roadmap } from "@businessnjgov/shared/types";
 import type { GetStaticPathsResult } from "next";
 import type { ReactElement } from "react";
 import { NavBar } from "@/components/navbar/NavBar";

@@ -1,6 +1,6 @@
-import { createEmptyProfileData } from "@businessnjgovnavigator/shared/profileData";
-import { generateBusiness, generateUserDataForBusiness } from "@businessnjgovnavigator/shared/test";
-import { CURRENT_VERSION } from "@businessnjgovnavigator/shared/userData";
+import { createEmptyProfileData } from "@businessnjgov/shared/profileData";
+import { generateBusiness, generateUserDataForBusiness } from "@businessnjgov/shared/test";
+import { CURRENT_VERSION } from "@businessnjgov/shared/userData";
 import { addAdditionalBusiness } from "@/lib/domain-logic/addAdditionalBusiness";
 
 describe("addAdditionalBusiness", () => {

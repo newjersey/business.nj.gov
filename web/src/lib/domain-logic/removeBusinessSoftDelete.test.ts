@@ -1,4 +1,4 @@
-import { generateBusiness, generateUserData } from "@businessnjgovnavigator/shared/test";
+import { generateBusiness, generateUserData } from "@businessnjgov/shared/test";
 import { removeBusinessSoftDelete } from "@/lib/domain-logic/removeBusinessSoftDelete";
 
 describe("remove business soft delete", () => {

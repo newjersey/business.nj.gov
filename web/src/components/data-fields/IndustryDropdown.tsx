@@ -3,9 +3,9 @@ import {
   getIndustries,
   type Industry,
   LookupIndustryById,
-} from "@businessnjgovnavigator/shared";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
-import { nexusLocationInNewJersey } from "@businessnjgovnavigator/shared/domain-logic/nexusLocationInNewJersey";
+} from "@businessnjgov/shared";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
+import { nexusLocationInNewJersey } from "@businessnjgov/shared/domain-logic/nexusLocationInNewJersey";
 import {
   Autocomplete,
   createFilterOptions,

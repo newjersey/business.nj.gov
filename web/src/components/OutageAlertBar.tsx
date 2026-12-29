@@ -1,4 +1,4 @@
-import type { OutageAlertType, OutageConfig } from "@businessnjgovnavigator/shared/types";
+import type { OutageAlertType, OutageConfig } from "@businessnjgov/shared/types";
 import axios from "axios";
 import { type ReactElement, useContext, useState } from "react";
 import { AuthContext } from "@/contexts/authContext";

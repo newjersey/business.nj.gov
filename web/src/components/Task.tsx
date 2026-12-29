@@ -1,4 +1,4 @@
-import type * as types from "@businessnjgovnavigator/shared/types";
+import type * as types from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import Link from "next/link";
 import { type ReactElement, type ReactNode, useContext } from "react";

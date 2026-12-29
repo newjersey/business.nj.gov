@@ -1,5 +1,5 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
-import { generateBusiness, generateProfileData } from "@businessnjgovnavigator/shared/test";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
+import { generateBusiness, generateProfileData } from "@businessnjgov/shared/test";
 import { type ReactElement, useState } from "react";
 import { TaxAccessStepOne } from "@/components/filings-calendar/tax-access/TaxAccessStepOne";
 import { TaxAccessStepTwo } from "@/components/filings-calendar/tax-access/TaxAccessStepTwo";

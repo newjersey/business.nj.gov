@@ -3,12 +3,9 @@ import {
   type GetFilingResponse,
   generateBusiness,
   type ProfileData,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import {
-  generateFormationData,
-  generateGetFilingResponse,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateFormationData, generateGetFilingResponse } from "@businessnjgov/shared/test";
 import { screen } from "@testing-library/react";
 import { FormationSuccessPage } from "@/components/tasks/business-formation/success/FormationSuccessPage";
 import { generateFormationProfileData } from "@/test/helpers/helpers-formation";

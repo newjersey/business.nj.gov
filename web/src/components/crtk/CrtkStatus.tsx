@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import { TextField } from "@mui/material";
 import {
   type ChangeEvent,

@@ -1,10 +1,10 @@
-import { LookupFundingAgencyById } from "@businessnjgovnavigator/shared/";
+import { LookupFundingAgencyById } from "@businessnjgov/shared/";
 import {
   type FundingUrlSlugParameter,
   loadAllFundingUrlSlugs,
   loadFundingByUrlSlug,
-} from "@businessnjgovnavigator/shared/static";
-import type { Funding } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/static";
+import type { Funding } from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import type { GetStaticPathsResult, GetStaticPropsResult } from "next";
 import type { ReactElement } from "react";

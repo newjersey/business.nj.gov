@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import dayjs, { type Dayjs } from "dayjs";
 
 export interface EmployerRatesQuarterObject {

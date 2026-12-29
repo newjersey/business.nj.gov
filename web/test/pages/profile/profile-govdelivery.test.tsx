@@ -1,10 +1,6 @@
-import {
-  type Business,
-  generateUserDataForBusiness,
-  type UserData,
-} from "@businessnjgovnavigator/shared";
-import { generateOwningProfileData } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { type Business, generateUserDataForBusiness, type UserData } from "@businessnjgov/shared";
+import { generateOwningProfileData } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { render, screen, waitFor } from "@testing-library/react";
 import { act } from "react";

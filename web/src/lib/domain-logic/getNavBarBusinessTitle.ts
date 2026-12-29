@@ -1,14 +1,10 @@
-import {
-  type Business,
-  LookupIndustryById,
-  LookupLegalStructureById,
-} from "@businessnjgovnavigator/shared";
-import { determineIfNexusDbaNameNeeded } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { type Business, LookupIndustryById, LookupLegalStructureById } from "@businessnjgov/shared";
+import { determineIfNexusDbaNameNeeded } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   isOwningBusiness,
   isRemoteWorkerOrSellerBusiness,
-} from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
+} from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
 
 export const getNavBarBusinessTitle = (
   business: Business | undefined,

@@ -1,4 +1,4 @@
-import { LookupFundingAgencyById } from "@businessnjgovnavigator/shared";
+import { LookupFundingAgencyById } from "@businessnjgov/shared";
 import { screen } from "@testing-library/react";
 import FundingPage from "@/pages/funding/[fundingUrlSlug]";
 import { generateFunding } from "@/test/factories";

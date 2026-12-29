@@ -1,4 +1,4 @@
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import { useMediaQuery } from "@mui/material";
 import { type ReactElement, useContext, useRef, useState } from "react";
 import type { ProfileDataFieldProps } from "@/components/data-fields/ProfileDataField";

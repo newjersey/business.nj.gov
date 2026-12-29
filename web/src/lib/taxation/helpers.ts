@@ -1,5 +1,5 @@
-import { LookupLegalStructureById } from "@businessnjgovnavigator/shared/legalStructure";
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
+import { LookupLegalStructureById } from "@businessnjgov/shared/legalStructure";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
 import { postTaxFilingsOnboarding } from "@/lib/api-client/apiClient";
 import type { UpdateQueue } from "@/lib/UpdateQueue";
 

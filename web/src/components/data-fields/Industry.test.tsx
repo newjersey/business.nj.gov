@@ -1,15 +1,11 @@
-import {
-  filterRandomIndustry,
-  generateProfileData,
-  randomIndustry,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { filterRandomIndustry, generateProfileData, randomIndustry } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   createEmptyProfileData,
   emptyIndustrySpecificData,
   industrySpecificDataChoices,
   type ProfileData,
-} from "@businessnjgovnavigator/shared/profileData";
+} from "@businessnjgov/shared/profileData";
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { renderToStaticMarkup } from "react-dom/server.node";

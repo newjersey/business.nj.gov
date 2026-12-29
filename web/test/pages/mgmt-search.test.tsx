@@ -1,5 +1,5 @@
-import { ConfigContext, type ConfigType, getMergedConfig } from "@businessnjgovnavigator/shared";
-import type { CmsConfig } from "@businessnjgovnavigator/shared/types";
+import { ConfigContext, type ConfigType, getMergedConfig } from "@businessnjgov/shared";
+import type { CmsConfig } from "@businessnjgov/shared/types";
 import { fireEvent, render, screen } from "@testing-library/react";
 import * as api from "@/lib/api-client/apiClient";
 import SearchContentPage from "@/pages/mgmt/search";

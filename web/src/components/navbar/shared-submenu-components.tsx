@@ -1,4 +1,4 @@
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+import type { UserData } from "@businessnjgov/shared/userData";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext } from "react";
 import { ButtonIcon } from "@/components/ButtonIcon";

@@ -1,6 +1,6 @@
-import { emptyCigaretteLicenseData } from "@businessnjgovnavigator/shared/cigaretteLicense";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { emptyFormationAddressData } from "@businessnjgovnavigator/shared/formationData";
+import { emptyCigaretteLicenseData } from "@businessnjgov/shared/cigaretteLicense";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { emptyFormationAddressData } from "@businessnjgov/shared/formationData";
 import {
   generateBusiness,
   generateCigaretteLicenseData,
@@ -8,8 +8,8 @@ import {
   generateFormationFormData,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type { Business, UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { Business, UserData } from "@businessnjgov/shared/userData";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

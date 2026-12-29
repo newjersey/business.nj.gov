@@ -11,20 +11,17 @@ import {
   getCurrentDate,
   type ProfileData,
   randomInt,
-} from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateFormationFormData,
   generateFormationSubmitResponse,
   generateMunicipality,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type {
-  FormationDbaDisplayContent,
-  FormationStepNames,
-} from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { FormationDbaDisplayContent, FormationStepNames } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import type * as materialUi from "@mui/material";
 import { act, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

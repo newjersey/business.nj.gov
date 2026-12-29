@@ -7,7 +7,7 @@ import {
   LookupSectorTypeById,
   type PropertyLeaseType,
   type ResidentialConstructionType,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 
 class OnboardingSharedElements {
   getBusinessPersonaRadio(radio: string) {

@@ -1,9 +1,5 @@
-import {
-  type Business,
-  findIndustryByNaicsCode,
-  LookupIndustryById,
-} from "@businessnjgovnavigator/shared";
-import type { NaicsCodeObject, Task } from "@businessnjgovnavigator/shared/types";
+import { type Business, findIndustryByNaicsCode, LookupIndustryById } from "@businessnjgov/shared";
+import type { NaicsCodeObject, Task } from "@businessnjgov/shared/types";
 import { FormControl, FormControlLabel, Radio, RadioGroup } from "@mui/material";
 import type React from "react";
 import { type ReactElement, useContext, useMemo, useState } from "react";

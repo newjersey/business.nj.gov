@@ -4,8 +4,8 @@ import {
   type EmergencyTripPermitUserEnteredFieldNames,
   getEarliestPermitDate,
   parseDateWithFormat,
-} from "@businessnjgovnavigator/shared";
-import { FieldStateActionKind } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { FieldStateActionKind } from "@businessnjgov/shared/types";
 import { DatePicker, LocalizationProvider } from "@mui/x-date-pickers";
 import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
 import type dayjs from "dayjs";

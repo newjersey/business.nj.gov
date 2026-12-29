@@ -1,4 +1,4 @@
-import type { Roadmap, Task } from "@businessnjgovnavigator/shared/types";
+import type { Roadmap, Task } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Heading } from "@/components/njwds-extended/Heading";
 import { PrimaryButton } from "@/components/njwds-extended/PrimaryButton";

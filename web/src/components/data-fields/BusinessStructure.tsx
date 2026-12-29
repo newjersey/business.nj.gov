@@ -1,5 +1,5 @@
-import { hasCompletedFormation } from "@businessnjgovnavigator/shared";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import { hasCompletedFormation } from "@businessnjgov/shared";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import { type ReactElement, useContext, useEffect, useMemo, useState } from "react";
 import { FieldLabelProfile } from "@/components/field-labels/FieldLabelProfile";
 import { ProfileDataContext } from "@/contexts/profileDataContext";

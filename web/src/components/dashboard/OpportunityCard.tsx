@@ -1,4 +1,4 @@
-import type { Opportunity } from "@businessnjgovnavigator/shared/types";
+import type { Opportunity } from "@businessnjgov/shared/types";
 import { truncate } from "lodash";
 import { useRouter } from "next/compat/router";
 import type { ReactElement } from "react";

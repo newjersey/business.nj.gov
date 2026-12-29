@@ -1,7 +1,7 @@
-import { randomElementFromArray } from "@businessnjgovnavigator/shared/arrayHelpers";
-import { randomInt, randomIntFromInterval } from "@businessnjgovnavigator/shared/intHelpers";
-import { createSeededRandom } from "@businessnjgovnavigator/shared/test/createSeededRandom";
-import { generateMunicipality } from "@businessnjgovnavigator/shared/test/formationFactories";
+import { randomElementFromArray } from "@businessnjgov/shared/arrayHelpers";
+import { randomInt, randomIntFromInterval } from "@businessnjgov/shared/intHelpers";
+import { createSeededRandom } from "@businessnjgov/shared/test/createSeededRandom";
+import { generateMunicipality } from "@businessnjgov/shared/test/formationFactories";
 
 const generateRandomValues = () => ({
   integer: randomInt(),

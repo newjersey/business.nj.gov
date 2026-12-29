@@ -1,7 +1,7 @@
-import { generateUser, OperatingPhaseId, OperatingPhases } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { ForeignBusinessTypeId } from "@businessnjgovnavigator/shared/profileData";
-import { generateBusiness, generateProfileData } from "@businessnjgovnavigator/shared/test";
+import { generateUser, OperatingPhaseId, OperatingPhases } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { ForeignBusinessTypeId } from "@businessnjgov/shared/profileData";
+import { generateBusiness, generateProfileData } from "@businessnjgov/shared/test";
 import type * as materialUi from "@mui/material";
 import { useMediaQuery } from "@mui/material";
 import { render, screen } from "@testing-library/react";

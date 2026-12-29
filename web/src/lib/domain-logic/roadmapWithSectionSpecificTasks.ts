@@ -1,5 +1,5 @@
-import type { Roadmap } from "@businessnjgovnavigator/shared/types";
-import type { SectionType } from "@businessnjgovnavigator/shared/userData";
+import type { Roadmap } from "@businessnjgov/shared/types";
+import type { SectionType } from "@businessnjgov/shared/userData";
 import { cloneDeep } from "lodash";
 
 export const roadmapWithSectionSpecificTasks = (

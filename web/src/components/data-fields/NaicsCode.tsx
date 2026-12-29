@@ -1,5 +1,5 @@
-import { OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import { OperatingPhaseId } from "@businessnjgov/shared/";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import { type ReactElement, useContext, useMemo } from "react";
 import { ArrowTooltip } from "@/components/ArrowTooltip";
 import { FieldLabelProfile } from "@/components/field-labels/FieldLabelProfile";

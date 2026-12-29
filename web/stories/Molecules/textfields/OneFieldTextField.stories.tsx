@@ -1,8 +1,5 @@
-import { ConfigContext, type ConfigType, getMergedConfig } from "@businessnjgovnavigator/shared";
-import {
-  createEmptyProfileData,
-  type ProfileData,
-} from "@businessnjgovnavigator/shared/profileData";
+import { ConfigContext, type ConfigType, getMergedConfig } from "@businessnjgov/shared";
+import { createEmptyProfileData, type ProfileData } from "@businessnjgov/shared/profileData";
 import type { Meta, StoryObj } from "@storybook/nextjs";
 import { useState } from "react";
 import { GenericTextField } from "@/components/GenericTextField";

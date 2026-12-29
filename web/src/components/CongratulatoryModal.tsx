@@ -1,4 +1,4 @@
-import type { SectionType } from "@businessnjgovnavigator/shared";
+import type { SectionType } from "@businessnjgov/shared";
 import { Dialog, DialogContent, IconButton } from "@mui/material";
 import { useRouter } from "next/compat/router";
 import type { ReactElement } from "react";

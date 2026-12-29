@@ -1,6 +1,6 @@
 /** @jest-config-loader ts-node */
 
-import sharedConfig from "../jest.shared";
+import sharedConfig from "../../jest.shared";
 
 process.env = Object.assign(process.env, {
   SHOW_DISABLED_INDUSTRIES: "false",

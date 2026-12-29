@@ -2,7 +2,7 @@ import type {
   FormationFields,
   FormationIncorporator,
   FormationMember,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import { Checkbox } from "@mui/material";
 import type React from "react";
 import { type ChangeEvent, Fragment, type ReactElement, type ReactNode, useState } from "react";

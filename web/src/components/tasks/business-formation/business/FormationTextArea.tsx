@@ -1,4 +1,4 @@
-import type { FormationTextField } from "@businessnjgovnavigator/shared/formationData";
+import type { FormationTextField } from "@businessnjgov/shared/formationData";
 import { type ReactElement, useContext } from "react";
 import { ScrollableFormFieldWrapper } from "@/components/data-fields/ScrollableFormFieldWrapper";
 import { BusinessFormationTextField } from "@/components/tasks/business-formation/BusinessFormationTextField";

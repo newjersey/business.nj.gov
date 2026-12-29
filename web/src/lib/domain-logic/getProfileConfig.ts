@@ -1,6 +1,6 @@
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
-import type { BusinessPersona } from "@businessnjgovnavigator/shared/profileData";
-import type { profileFieldsFromConfig } from "@businessnjgovnavigator/shared/types";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
+import type { BusinessPersona } from "@businessnjgov/shared/profileData";
+import type { profileFieldsFromConfig } from "@businessnjgov/shared/types";
 import { merge } from "lodash";
 
 type ProfileFieldText = string | Readonly<Record<string, string>>;

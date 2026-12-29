@@ -1,4 +1,4 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateBusinessNameAvailability,
@@ -6,7 +6,7 @@ import {
   generateProfileData,
   generateUserData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import type { ReactElement } from "react";
 import { NavBarDesktop } from "@/components/navbar/desktop/NavBarDesktop";
 import { NavBarMobile } from "@/components/navbar/mobile/NavBarMobile";

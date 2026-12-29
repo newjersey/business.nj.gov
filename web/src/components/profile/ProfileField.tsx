@@ -1,4 +1,4 @@
-import type { ProfileContentField } from "@businessnjgovnavigator/shared/types";
+import type { ProfileContentField } from "@businessnjgov/shared/types";
 import type { ReactElement, ReactNode } from "react";
 import { ScrollableFormFieldWrapper } from "@/components/data-fields/ScrollableFormFieldWrapper";
 import { FieldLabelProfile } from "@/components/field-labels/FieldLabelProfile";

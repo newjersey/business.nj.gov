@@ -1,7 +1,7 @@
-import { generatePreferences } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { generateBusiness, generateUserDataForBusiness } from "@businessnjgovnavigator/shared/test";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import { generatePreferences } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateBusiness, generateUserDataForBusiness } from "@businessnjgov/shared/test";
+import type { Business } from "@businessnjgov/shared/userData";
 import { act, render, screen } from "@testing-library/react";
 import { DashboardAlerts } from "@/components/dashboard/DashboardAlerts";
 import { QUERIES } from "@/lib/domain-logic/routes";

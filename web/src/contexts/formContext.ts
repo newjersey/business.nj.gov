@@ -2,7 +2,7 @@ import type {
   FieldErrorType,
   FormContextType,
   ReducedFieldStates,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { type Context, createContext } from "react";
 
 export const createReducedFieldStates = <

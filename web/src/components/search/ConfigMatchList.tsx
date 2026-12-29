@@ -1,5 +1,5 @@
-import { getCollectionInfo } from "@businessnjgovnavigator/shared/lib/search/searchConfig";
-import type { ConfigMatch } from "@businessnjgovnavigator/shared/lib/search/typesForSearch";
+import { getCollectionInfo } from "@businessnjgov/shared/lib/search/searchConfig";
+import type { ConfigMatch } from "@businessnjgov/shared/lib/search/typesForSearch";
 import { type ReactElement, useEffect, useState } from "react";
 import { UnStyledButton } from "@/components/njwds-extended/UnStyledButton";
 

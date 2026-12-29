@@ -1,9 +1,9 @@
 import {
   type CigaretteLicenseData,
   emptyCigaretteLicenseData,
-} from "@businessnjgovnavigator/shared/cigaretteLicense";
-import { formatUTCDate } from "@businessnjgovnavigator/shared/dateHelpers";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/cigaretteLicense";
+import { formatUTCDate } from "@businessnjgov/shared/dateHelpers";
+import type { Business } from "@businessnjgov/shared/userData";
 import { type ReactElement, useEffect, useRef, useState } from "react";
 import { Content } from "@/components/Content";
 import { Alert } from "@/components/njwds-extended/Alert";

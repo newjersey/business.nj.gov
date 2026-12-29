@@ -3,8 +3,8 @@ import {
   isNexusBusiness,
   LookupOperatingPhaseById,
   type ProfileData,
-} from "@businessnjgovnavigator/shared";
-import { nexusLocationInNewJersey } from "@businessnjgovnavigator/shared/domain-logic/nexusLocationInNewJersey";
+} from "@businessnjgov/shared";
+import { nexusLocationInNewJersey } from "@businessnjgov/shared/domain-logic/nexusLocationInNewJersey";
 import { isHomeBasedBusinessApplicable } from "@/lib/domain-logic/isHomeBasedBusinessApplicable";
 
 export const displayHomedBaseBusinessQuestion = (

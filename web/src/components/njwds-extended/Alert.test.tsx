@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { render, screen } from "@testing-library/react";
 import { Alert } from "@/components/njwds-extended/Alert";
 import { templateEval } from "@/lib/utils/helpers";

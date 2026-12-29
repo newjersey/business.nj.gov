@@ -1,7 +1,4 @@
-import {
-  createEmptyProfileData,
-  type ProfileData,
-} from "@businessnjgovnavigator/shared/profileData";
+import { createEmptyProfileData, type ProfileData } from "@businessnjgov/shared/profileData";
 import { type ReactElement, type ReactNode, useEffect, useState } from "react";
 import { SecondaryButton } from "@/components/njwds-extended/SecondaryButton";
 import {

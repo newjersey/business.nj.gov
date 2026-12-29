@@ -8,7 +8,7 @@ export default {
   projects: [
     "<rootDir>/api",
     "<rootDir>/packages/infrastructure",
-    "<rootDir>/shared",
+    "<rootDir>/packages/shared",
     "<rootDir>/web",
   ],
   reporters: [

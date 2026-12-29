@@ -1,5 +1,5 @@
-import type { OperatingPhaseId } from "@businessnjgovnavigator/shared/operatingPhase";
-import type { BusinessPersona } from "@businessnjgovnavigator/shared/profileData";
+import type { OperatingPhaseId } from "@businessnjgov/shared/operatingPhase";
+import type { BusinessPersona } from "@businessnjgov/shared/profileData";
 import { createContext } from "react";
 
 export interface IntercomContextType {

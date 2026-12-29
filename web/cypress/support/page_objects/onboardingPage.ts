@@ -8,7 +8,7 @@ import {
   LookupSectorTypeById,
   type PropertyLeaseType,
   type ResidentialConstructionType,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import { random } from "lodash";
 
 export class OnboardingPage {

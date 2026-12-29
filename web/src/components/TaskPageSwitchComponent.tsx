@@ -1,11 +1,11 @@
-import { formationTaskId } from "@businessnjgovnavigator/shared/domain-logic/taskIds";
+import { formationTaskId } from "@businessnjgov/shared/domain-logic/taskIds";
 import type {
   FormationDbaDisplayContent,
   Roadmap,
   Task,
   TaskWithLicenseTaskId,
-} from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import type { ReactElement } from "react";
 import { CrtkPage } from "@/components/crtk/CrtkPage";
 import { TaskBody } from "@/components/TaskBody";

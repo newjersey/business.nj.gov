@@ -13,13 +13,10 @@ import {
   type PublicFilingLegalType,
   randomElementFromArray,
   randomPublicFilingLegalType,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import {
-  corpLegalStructures,
-  publicFilingLegalTypes,
-} from "@businessnjgovnavigator/shared/formationData";
-import { defaultDisplayDateFormat } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { corpLegalStructures, publicFilingLegalTypes } from "@businessnjgov/shared/formationData";
+import { defaultDisplayDateFormat } from "@businessnjgov/shared/types";
 import type * as materialUi from "@mui/material";
 import { fireEvent, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

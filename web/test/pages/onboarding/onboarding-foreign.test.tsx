@@ -3,10 +3,10 @@ import {
   generateProfileData,
   OperatingPhaseId,
   type ProfileData,
-} from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { generateBusiness, generateUserDataForBusiness } from "@businessnjgovnavigator/shared/test";
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateBusiness, generateUserDataForBusiness } from "@businessnjgov/shared/test";
+import type { UserData } from "@businessnjgov/shared/userData";
 import { fireEvent, screen, waitFor, within } from "@testing-library/react";
 import { ROUTES } from "@/lib/domain-logic/routes";
 import { randomHomeBasedIndustry } from "@/test/factories";

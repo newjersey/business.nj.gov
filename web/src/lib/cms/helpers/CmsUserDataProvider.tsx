@@ -1,4 +1,4 @@
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+import type { UserData } from "@businessnjgov/shared/userData";
 import { type ReactElement, type ReactNode, useMemo } from "react";
 import { UserDataContext, type UseUserDataResponse } from "@/contexts/userDataContext";
 import { type UpdateQueue, UpdateQueueFactory } from "@/lib/UpdateQueue";

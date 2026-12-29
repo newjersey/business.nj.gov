@@ -1,4 +1,4 @@
-import type { OnboardingStatus } from "@businessnjgovnavigator/shared/types";
+import type { OnboardingStatus } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { SnackbarAlert } from "@/components/njwds-extended/SnackbarAlert";
 import { useConfig } from "@/lib/data-hooks/useConfig";

@@ -1,5 +1,5 @@
-import type { Business } from "@businessnjgovnavigator/shared";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import type { Business } from "@businessnjgov/shared";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import { type ReactElement, useContext, useMemo } from "react";
 import { Content } from "@/components/Content";
 import { ProfileDataContext } from "@/contexts/profileDataContext";

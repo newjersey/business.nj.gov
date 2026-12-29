@@ -1,7 +1,7 @@
 import {
   emptyTaxClearanceCertificateData,
   type TaxClearanceCertificateData,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import { createContext } from "react";
 import { createFormContext, createReducedFieldStates } from "@/contexts/formContext";
 

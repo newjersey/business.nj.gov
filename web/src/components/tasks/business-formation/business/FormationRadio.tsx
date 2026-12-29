@@ -1,4 +1,4 @@
-import type { FormationFields, InFormInBylaws } from "@businessnjgovnavigator/shared/formationData";
+import type { FormationFields, InFormInBylaws } from "@businessnjgov/shared/formationData";
 import { FormControl, FormControlLabel, FormHelperText, Radio, RadioGroup } from "@mui/material";
 import { type ChangeEvent, type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";

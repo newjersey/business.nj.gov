@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import { Accordion, AccordionDetails, AccordionSummary } from "@mui/material";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";

@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { MediaArea, Questionnaire } from "@businessnjgovnavigator/shared/environment";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { MediaArea, Questionnaire } from "@businessnjgov/shared/environment";
 import { type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";
 import { ResultsSectionAccordion } from "@/components/ResultsSectionAccordion";

@@ -1,17 +1,14 @@
-import { generateOwningProfileData, OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import { SIDEBAR_CARDS } from "@businessnjgovnavigator/shared/domain-logic/sidebarCards";
+import { generateOwningProfileData, OperatingPhaseId } from "@businessnjgov/shared/";
+import { SIDEBAR_CARDS } from "@businessnjgov/shared/domain-logic/sidebarCards";
 import {
   generateBusiness,
   generatePreferences,
   generateProfileData,
   generateUser,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type {
-  RoadmapDisplayContent,
-  SidebarCardContent,
-} from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { RoadmapDisplayContent, SidebarCardContent } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import type * as materialUi from "@mui/material";
 import { createTheme, ThemeProvider, useMediaQuery } from "@mui/material";
 import { render, screen, waitFor } from "@testing-library/react";

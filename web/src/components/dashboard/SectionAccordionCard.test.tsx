@@ -1,10 +1,10 @@
-import type { SectionType } from "@businessnjgovnavigator/shared/";
+import type { SectionType } from "@businessnjgov/shared/";
 import {
   generateBusiness,
   generatePreferences,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { Business } from "@businessnjgov/shared/userData";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { SectionAccordionCard } from "@/components/dashboard/SectionAccordionCard";
 import { useMockRoadmap } from "@/test/mock/mockUseRoadmap";

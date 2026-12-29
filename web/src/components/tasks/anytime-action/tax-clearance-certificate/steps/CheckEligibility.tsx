@@ -1,4 +1,4 @@
-import { hasCompletedFormation } from "@businessnjgovnavigator/shared";
+import { hasCompletedFormation } from "@businessnjgov/shared";
 import { type ReactElement, useContext, useState } from "react";
 import { UnitedStatesAddress } from "@/components/data-fields/address/UnitedStatesAddress";
 import { BusinessName } from "@/components/data-fields/BusinessName";

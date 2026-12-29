@@ -1,4 +1,4 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import type { ReactElement } from "react";
 import { LargeCallout } from "@/components/njwds-extended/callout/LargeCallout";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

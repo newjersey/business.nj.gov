@@ -2,7 +2,7 @@ import type {
   AdditionalUsageLocations,
   LinkWithDescription,
   Match,
-} from "@businessnjgovnavigator/shared/lib/search/typesForSearch";
+} from "@businessnjgov/shared/lib/search/typesForSearch";
 import { type ReactElement, useState } from "react";
 import { UnStyledButton } from "@/components/njwds-extended/UnStyledButton";
 

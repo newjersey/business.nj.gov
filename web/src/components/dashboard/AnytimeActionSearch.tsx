@@ -2,7 +2,7 @@ import type {
   AnytimeActionCategory,
   AnytimeActionLicenseReinstatement,
   AnytimeActionTask,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { Autocomplete, TextField, useMediaQuery } from "@mui/material";
 import { orderBy } from "lodash";
 import { useRouter } from "next/compat/router";

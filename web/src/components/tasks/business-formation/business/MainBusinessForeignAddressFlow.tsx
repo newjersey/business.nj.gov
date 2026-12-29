@@ -2,7 +2,7 @@ import {
   createEmptyFormationAddress,
   type FormationAddress,
   type FormationBusinessLocationType,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import { FormControl, FormControlLabel, Radio, RadioGroup } from "@mui/material";
 import { type ReactElement, useContext } from "react";
 import { CannabisLocationAlert } from "@/components/CannabisLocationAlert";

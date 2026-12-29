@@ -1,4 +1,4 @@
-import type { ProfileContentField } from "@businessnjgovnavigator/shared/types";
+import type { ProfileContentField } from "@businessnjgov/shared/types";
 import { type ReactElement, useContext } from "react";
 import { ArrowTooltip } from "@/components/ArrowTooltip";
 import { Content } from "@/components/Content";

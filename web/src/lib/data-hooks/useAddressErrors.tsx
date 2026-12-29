@@ -1,7 +1,4 @@
-import type {
-  AddressFields,
-  FieldsForAddressErrorHandling,
-} from "@businessnjgovnavigator/shared/types";
+import type { AddressFields, FieldsForAddressErrorHandling } from "@businessnjgov/shared/types";
 import { useContext } from "react";
 import { getErrorStateForAddressField } from "@/components/profile/getErrorStateForAddressField";
 import { AddressContext } from "@/contexts/addressContext";

@@ -13,16 +13,12 @@ import {
   type Municipality,
   naicsCodeTaskId,
   type ProfileData,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { formatDate } from "@businessnjgovnavigator/shared/dateHelpers";
-import { isStartingBusiness } from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
-import { loadAllMunicipalities } from "@businessnjgovnavigator/shared/static";
-import {
-  type OnboardingStatus,
-  type ProfileTabs,
-  profileTabs,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { formatDate } from "@businessnjgov/shared/dateHelpers";
+import { isStartingBusiness } from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
+import { loadAllMunicipalities } from "@businessnjgov/shared/static";
+import { type OnboardingStatus, type ProfileTabs, profileTabs } from "@businessnjgov/shared/types";
 import deepEqual from "fast-deep-equal/es6/react";
 import type { GetStaticPropsResult } from "next";
 import { useRouter } from "next/compat/router";

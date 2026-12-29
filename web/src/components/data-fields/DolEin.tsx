@@ -1,4 +1,4 @@
-import { DOL_EIN_CHARACTERS } from "@businessnjgovnavigator/shared";
+import { DOL_EIN_CHARACTERS } from "@businessnjgov/shared";
 import { InputAdornment } from "@mui/material";
 import { type ReactElement, useContext, useState } from "react";
 import { Content } from "@/components/Content";

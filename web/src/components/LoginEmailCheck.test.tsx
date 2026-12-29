@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { fireEvent, screen, waitFor } from "@testing-library/react";
 import { LoginEmailCheck } from "@/components/LoginEmailCheck";
 import * as api from "@/lib/api-client/apiClient";

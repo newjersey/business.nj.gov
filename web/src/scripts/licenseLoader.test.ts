@@ -1,5 +1,5 @@
 import fs from "node:fs";
-import { randomInt } from "@businessnjgovnavigator/shared";
+import { randomInt } from "@businessnjgov/shared";
 import matter from "gray-matter";
 import {
   type LicenseData,

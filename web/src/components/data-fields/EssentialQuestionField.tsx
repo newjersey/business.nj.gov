@@ -1,11 +1,5 @@
-import {
-  type IndustrySpecificData,
-  industrySpecificDataChoices,
-} from "@businessnjgovnavigator/shared";
-import type {
-  FormContextFieldProps,
-  ProfileContentField,
-} from "@businessnjgovnavigator/shared/types";
+import { type IndustrySpecificData, industrySpecificDataChoices } from "@businessnjgov/shared";
+import type { FormContextFieldProps, ProfileContentField } from "@businessnjgov/shared/types";
 import { type ReactElement, useContext } from "react";
 import { RadioQuestion } from "@/components/data-fields/RadioQuestion";
 import { FieldLabelOnboarding } from "@/components/field-labels/FieldLabelOnboarding";

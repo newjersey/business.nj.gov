@@ -1,5 +1,5 @@
-import { SIDEBAR_CARDS } from "@businessnjgovnavigator/shared/domain-logic/sidebarCards";
-import type { SidebarCardContent } from "@businessnjgovnavigator/shared/types";
+import { SIDEBAR_CARDS } from "@businessnjgov/shared/domain-logic/sidebarCards";
+import type { SidebarCardContent } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { SidebarCardFormationNudge } from "@/components/dashboard/SidebarCardFormationNudge";
 import { SidebarCardFundingNudge } from "@/components/dashboard/SidebarCardFundingNudge";

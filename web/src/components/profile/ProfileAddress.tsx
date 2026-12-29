@@ -1,6 +1,6 @@
-import type { FormationBusinessLocationType } from "@businessnjgovnavigator/shared";
-import { emptyFormationAddressData } from "@businessnjgovnavigator/shared/formationData";
-import type { StateObject } from "@businessnjgovnavigator/shared/states";
+import type { FormationBusinessLocationType } from "@businessnjgov/shared";
+import { emptyFormationAddressData } from "@businessnjgov/shared/formationData";
+import type { StateObject } from "@businessnjgov/shared/states";
 import { FormControl, FormControlLabel, Radio, RadioGroup } from "@mui/material";
 import { type ReactElement, useContext } from "react";
 import { IntlAddress } from "@/components/data-fields/address/IntlAddress";

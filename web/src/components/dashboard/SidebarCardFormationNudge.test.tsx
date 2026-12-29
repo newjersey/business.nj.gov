@@ -1,9 +1,9 @@
-import { formationTaskId, generateProfileData } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { SIDEBAR_CARDS } from "@businessnjgovnavigator/shared/domain-logic/sidebarCards";
-import { generatePreferences, generateUserData } from "@businessnjgovnavigator/shared/test";
-import type { SidebarCardContent } from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import { formationTaskId, generateProfileData } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { SIDEBAR_CARDS } from "@businessnjgov/shared/domain-logic/sidebarCards";
+import { generatePreferences, generateUserData } from "@businessnjgov/shared/test";
+import type { SidebarCardContent } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { SidebarCardFormationNudge } from "@/components/dashboard/SidebarCardFormationNudge";
 import * as buildUserRoadmap from "@/lib/roadmap/buildUserRoadmap";

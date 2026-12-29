@@ -1,10 +1,10 @@
-import { toProperCase } from "@businessnjgovnavigator/shared";
-import { parseDate } from "@businessnjgovnavigator/shared/dateHelpers";
+import { toProperCase } from "@businessnjgov/shared";
+import { parseDate } from "@businessnjgov/shared/dateHelpers";
 import type {
   ElevatorSafetyAddress,
   ElevatorSafetyRegistrationSummary,
-} from "@businessnjgovnavigator/shared/elevatorSafety";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/elevatorSafety";
+import type { Task } from "@businessnjgov/shared/types";
 import { Box } from "@mui/material";
 import type { ReactElement } from "react";
 import { HorizontalLine } from "@/components/HorizontalLine";

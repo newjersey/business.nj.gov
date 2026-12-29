@@ -1,4 +1,4 @@
-import { type StateObject, arrayOfStateObjects as states } from "@businessnjgovnavigator/shared/";
+import { type StateObject, arrayOfStateObjects as states } from "@businessnjgov/shared/";
 import { Autocomplete, createFilterOptions, TextField } from "@mui/material";
 import {
   type ChangeEvent,

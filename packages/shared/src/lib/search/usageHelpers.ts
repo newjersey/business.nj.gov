@@ -1,4 +1,4 @@
-import TaskDependencies from "../../../../packages/content/src/roadmaps/task-dependencies.json";
+import TaskDependencies from "../../../../content/src/roadmaps/task-dependencies.json";
 import type { Industry } from "../../industry";
 import type { Match } from "../../lib/search/typesForSearch";
 import type { IndustryRoadmap } from "../../types";

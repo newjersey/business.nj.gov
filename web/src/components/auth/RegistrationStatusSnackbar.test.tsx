@@ -1,5 +1,5 @@
-import type { RegistrationStatus } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import type { RegistrationStatus } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { render, screen } from "@testing-library/react";
 import { RegistrationStatusSnackbar } from "@/components/auth/RegistrationStatusSnackbar";
 import { type ActiveUser, IsAuthenticated } from "@/lib/auth/AuthContext";

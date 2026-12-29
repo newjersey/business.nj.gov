@@ -1,10 +1,7 @@
-import {
-  createEmptyUser,
-  type RegistrationStatus,
-} from "@businessnjgovnavigator/shared/businessUser";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { generateUser, generateUserData } from "@businessnjgovnavigator/shared/test";
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+import { createEmptyUser, type RegistrationStatus } from "@businessnjgov/shared/businessUser";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateUser, generateUserData } from "@businessnjgov/shared/test";
+import type { UserData } from "@businessnjgov/shared/userData";
 import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import * as api from "@/lib/api-client/apiClient";
 import { type ActiveUser, IsAuthenticated } from "@/lib/auth/AuthContext";

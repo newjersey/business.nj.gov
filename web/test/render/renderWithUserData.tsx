@@ -1,4 +1,4 @@
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+import type { UserData } from "@businessnjgov/shared/userData";
 import { type RenderResult, render } from "@testing-library/react";
 import type { ReactElement } from "react";
 import { UserDataContext, type UseUserDataResponse } from "@/contexts/userDataContext";

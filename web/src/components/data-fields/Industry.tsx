@@ -1,5 +1,5 @@
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
-import type { FormContextFieldProps } from "@businessnjgovnavigator/shared/types";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
+import type { FormContextFieldProps } from "@businessnjgov/shared/types";
 import { type ReactElement, type ReactNode, useContext } from "react";
 import { EmploymentAgency } from "@/components/data-fields/EmploymentAgency";
 import { EssentialQuestionField } from "@/components/data-fields/EssentialQuestionField";

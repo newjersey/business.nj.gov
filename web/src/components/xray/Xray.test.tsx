@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { getCurrentDate } from "@businessnjgovnavigator/shared/dateHelpers";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { getCurrentDate } from "@businessnjgov/shared/dateHelpers";
 import {
   generateBusiness,
   generateFormationData,
@@ -7,10 +7,10 @@ import {
   generateProfileData,
   generateUserDataForBusiness,
   generateXrayRegistrationData,
-} from "@businessnjgovnavigator/shared/test";
-import type { Task, XrayRenewalCalendarEventType } from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
-import type { XrayData, XrayRegistrationStatusResponse } from "@businessnjgovnavigator/shared/xray";
+} from "@businessnjgov/shared/test";
+import type { Task, XrayRenewalCalendarEventType } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
+import type { XrayData, XrayRegistrationStatusResponse } from "@businessnjgov/shared/xray";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { Xray } from "@/components/xray/Xray";
 import * as api from "@/lib/api-client/apiClient";

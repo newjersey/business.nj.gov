@@ -2,7 +2,7 @@ import {
   LookupLegalStructureById,
   LookupOperatingPhaseById,
   type OperatingPhaseId,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 
 export const isMunicipalityRequired = (params: {
   legalStructureId: string | undefined;

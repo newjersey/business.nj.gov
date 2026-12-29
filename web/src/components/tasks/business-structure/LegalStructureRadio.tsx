@@ -1,6 +1,6 @@
-import { type LegalStructure, LegalStructures } from "@businessnjgovnavigator/shared";
-import { OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import { type LegalStructure, LegalStructures } from "@businessnjgov/shared";
+import { OperatingPhaseId } from "@businessnjgov/shared/";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import {
   Accordion,
   AccordionDetails,

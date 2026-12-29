@@ -1,5 +1,5 @@
-import { generateBusiness, generateProfileData } from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { generateBusiness, generateProfileData } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { render, screen } from "@testing-library/react";
 import { Roadmap } from "@/components/dashboard/Roadmap";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

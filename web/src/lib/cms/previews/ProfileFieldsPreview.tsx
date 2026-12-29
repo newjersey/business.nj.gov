@@ -1,10 +1,10 @@
-import { businessStructureTaskId } from "@businessnjgovnavigator/shared/";
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { businessStructureTaskId } from "@businessnjgov/shared/";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import {
   type IndustrySpecificData,
   industrySpecificDataChoices,
-} from "@businessnjgovnavigator/shared/profileData";
-import type { ProfileContentField } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/profileData";
+import type { ProfileContentField } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { BusinessName } from "@/components/data-fields/BusinessName";
 import { BusinessPersonaQuestion } from "@/components/data-fields/BusinessPersonaQuestion";

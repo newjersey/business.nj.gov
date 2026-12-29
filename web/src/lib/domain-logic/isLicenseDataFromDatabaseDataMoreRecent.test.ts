@@ -1,8 +1,4 @@
-import {
-  generateBusiness,
-  generateLicenseData,
-  getCurrentDate,
-} from "@businessnjgovnavigator/shared/";
+import { generateBusiness, generateLicenseData, getCurrentDate } from "@businessnjgov/shared/";
 import { isLicenseDataFromDatabaseDataMoreRecent } from "@/lib/domain-logic/isLicenseDataFromDatabaseDataMoreRecent";
 
 const currentDate = getCurrentDate();

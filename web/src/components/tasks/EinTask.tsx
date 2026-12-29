@@ -1,5 +1,5 @@
-import { emptyProfileData } from "@businessnjgovnavigator/shared/profileData";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import { emptyProfileData } from "@businessnjgov/shared/profileData";
+import type { Task } from "@businessnjgov/shared/types";
 import { type ReactElement, useContext, useState } from "react";
 import { Content } from "@/components/Content";
 import { HorizontalLine } from "@/components/HorizontalLine";

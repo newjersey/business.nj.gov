@@ -1,8 +1,8 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { FormationFormData } from "@businessnjgovnavigator/shared/formationData";
-import type { Municipality } from "@businessnjgovnavigator/shared/municipality";
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import { generateBusiness, generateFormationFormData } from "@businessnjgovnavigator/shared/test";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { FormationFormData } from "@businessnjgov/shared/formationData";
+import type { Municipality } from "@businessnjgov/shared/municipality";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
+import { generateBusiness, generateFormationFormData } from "@businessnjgov/shared/test";
 import type * as materialUi from "@mui/material";
 import { screen } from "@testing-library/react";
 import { displayContent } from "@/components/tasks/business-formation/contacts/testHelpers";

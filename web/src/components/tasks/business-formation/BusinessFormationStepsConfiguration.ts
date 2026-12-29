@@ -1,4 +1,4 @@
-import type { FormationStepNames } from "@businessnjgovnavigator/shared/types";
+import type { FormationStepNames } from "@businessnjgov/shared/types";
 
 export const BusinessFormationStepsConfiguration: {
   name: FormationStepNames;

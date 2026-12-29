@@ -5,7 +5,7 @@ import {
   type FormContextReducer,
   type FormContextType,
   type ReducedFieldStates,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { type FormEvent, useCallback, useEffect, useReducer, useState } from "react";
 
 export const useFormContextHelper = <

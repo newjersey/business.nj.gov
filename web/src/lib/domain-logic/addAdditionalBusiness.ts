@@ -1,4 +1,4 @@
-import { createEmptyBusiness, type UserData } from "@businessnjgovnavigator/shared/userData";
+import { createEmptyBusiness, type UserData } from "@businessnjgov/shared/userData";
 
 export const addAdditionalBusiness = (userData: UserData): UserData => {
   const additionalBusiness = createEmptyBusiness({

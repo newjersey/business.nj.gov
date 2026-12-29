@@ -1,5 +1,5 @@
-import { isFormationTask, type TaskProgress } from "@businessnjgovnavigator/shared";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import { isFormationTask, type TaskProgress } from "@businessnjgov/shared";
+import type { Task } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";
 import { TaskProgressCheckbox } from "@/components/TaskProgressCheckbox";

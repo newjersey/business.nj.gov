@@ -1,4 +1,4 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import type { ReactElement } from "react";
 import { FormBusiness } from "@/components/learn/FormBusiness";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

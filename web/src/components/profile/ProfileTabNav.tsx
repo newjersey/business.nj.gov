@@ -2,11 +2,11 @@ import {
   isNexusBusiness,
   isOwningBusiness,
   isStartingBusiness,
-} from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
-import { LookupLegalStructureById } from "@businessnjgovnavigator/shared/legalStructure";
-import type { BusinessPersona } from "@businessnjgovnavigator/shared/profileData";
-import type { ProfileTabs } from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
+import { LookupLegalStructureById } from "@businessnjgov/shared/legalStructure";
+import type { BusinessPersona } from "@businessnjgov/shared/profileData";
+import type { ProfileTabs } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import { type ReactElement, useContext, useRef } from "react";
 import { ProfileTab } from "@/components/profile/ProfileTab";
 import { ProfileDataContext } from "@/contexts/profileDataContext";

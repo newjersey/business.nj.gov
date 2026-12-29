@@ -1,5 +1,5 @@
-import type { TaxClearanceCertificateResponseErrorType } from "@businessnjgovnavigator/shared";
-import type { StepperStep } from "@businessnjgovnavigator/shared/types";
+import type { TaxClearanceCertificateResponseErrorType } from "@businessnjgov/shared";
+import type { StepperStep } from "@businessnjgov/shared/types";
 import { type ReactElement, useContext, useEffect, useState } from "react";
 import { HorizontalStepper } from "@/components/njwds-extended/HorizontalStepper";
 import { AnytimeActionTaxClearanceCertificateAlert } from "@/components/tasks/anytime-action/tax-clearance-certificate/AnytimeActionTaxClearanceCertificateAlert";

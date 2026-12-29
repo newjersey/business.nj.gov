@@ -1,6 +1,6 @@
-import { LookupTaskAgencyById } from "@businessnjgovnavigator/shared";
-import type { StepperStep, Task } from "@businessnjgovnavigator/shared/types";
-import type { TaskProgress } from "@businessnjgovnavigator/shared/userData";
+import { LookupTaskAgencyById } from "@businessnjgov/shared";
+import type { StepperStep, Task } from "@businessnjgov/shared/types";
+import type { TaskProgress } from "@businessnjgov/shared/userData";
 import { type ReactElement, type ReactNode, useEffect, useRef, useState } from "react";
 import { Content } from "@/components/Content";
 import { HorizontalLine } from "@/components/HorizontalLine";

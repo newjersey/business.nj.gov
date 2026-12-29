@@ -23,7 +23,7 @@ Check these locations first; they likely already have what you need:
   flags (`ssmUtils.ts`), SNS (`awsSns.ts`), Express setup (`express.ts`)
 - **`src/client/`** - HTTP clients for external services (formation, tax,
   cigarette license, GovDelivery, Dynamics, DEP, etc.)
-- **`@businessnjgovnavigator/shared`** - domain types and cross-cutting helpers
+- **`@businessnjgov/shared`** - domain types and cross-cutting helpers
 
 ## Migration System
 
@@ -32,7 +32,7 @@ type tree for that version.
 
 **To add a new migration**, use the script at the repo root. It handles the
 boilerplate (copies the previous migration, bumps version numbers, wires up
-imports in `migrations.ts`, updates `CURRENT_VERSION` in `shared/src/userData.ts`,
+imports in `migrations.ts`, updates `CURRENT_VERSION` in `packages/shared/src/userData.ts`,
 updates the Zod schema files, and regenerates the cached user schema):
 
 ```bash

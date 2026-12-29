@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared";
+import { getMergedConfig } from "@businessnjgov/shared";
 
 const Config = getMergedConfig();
 

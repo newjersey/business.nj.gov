@@ -1,11 +1,11 @@
-import type { BusinessUser } from "@businessnjgovnavigator/shared/businessUser";
-import type { BusinessPersona } from "@businessnjgovnavigator/shared/profileData";
+import type { BusinessUser } from "@businessnjgov/shared/businessUser";
+import type { BusinessPersona } from "@businessnjgov/shared/profileData";
 import {
   generateBusiness,
   generateProfileData,
   generateUser,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";
 import {
   type IntentFlowUserState,

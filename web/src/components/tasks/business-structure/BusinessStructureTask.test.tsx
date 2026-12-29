@@ -1,13 +1,13 @@
-import { OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { OperatingPhaseId } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateFormationData,
   generateProfileData,
   generateUserDataForBusiness,
   randomLegalStructure,
-} from "@businessnjgovnavigator/shared/test";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { Business } from "@businessnjgov/shared/userData";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { renderToStaticMarkup } from "react-dom/server.node";

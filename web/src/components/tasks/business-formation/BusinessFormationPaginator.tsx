@@ -1,9 +1,5 @@
-import {
-  type Business,
-  type FormationFormData,
-  getCurrentBusiness,
-} from "@businessnjgovnavigator/shared";
-import type { FormationStepNames, StepperStep } from "@businessnjgovnavigator/shared/types";
+import { type Business, type FormationFormData, getCurrentBusiness } from "@businessnjgov/shared";
+import type { FormationStepNames, StepperStep } from "@businessnjgov/shared/types";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, type ReactNode, useContext, useEffect, useRef, useState } from "react";
 import { AutosaveSpinner } from "@/components/AutosaveSpinner";

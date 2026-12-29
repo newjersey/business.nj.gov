@@ -1,9 +1,9 @@
-import { LookupOperatingPhaseById } from "@businessnjgovnavigator/shared/";
+import { LookupOperatingPhaseById } from "@businessnjgov/shared/";
 import {
   isDomesticEmployerBusiness,
   isNexusBusiness,
   isStartingBusiness,
-} from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
+} from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
 import type {
   AnytimeActionLicenseReinstatement,
   AnytimeActionTask,
@@ -13,7 +13,7 @@ import type {
   OperateReference,
   RoadmapDisplayContent,
   XrayRenewalCalendarEventType,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import type { ReactElement } from "react";
 import { AnytimeActionContainer } from "@/components/dashboard/AnytimeActionContainer";

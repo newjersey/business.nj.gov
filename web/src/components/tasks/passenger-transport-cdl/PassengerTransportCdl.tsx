@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import { isBoolean } from "lodash";
 import React, { type ReactElement } from "react";
 import { Content } from "@/components/Content";

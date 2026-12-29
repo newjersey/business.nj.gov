@@ -21,7 +21,7 @@ pnpm exec kill-port ${WIREMOCK_PORT}
 set -e
 
 echo "🚀 build shared library"
-pnpm --filter @businessnjgovnavigator/shared run build
+pnpm --filter @businessnjgov/shared run build
 
 echo "🚀 starting wiremock"
 pnpm --filter @businessnjgovnavigator/api run start:wiremock:with-port --port ${WIREMOCK_PORT} &

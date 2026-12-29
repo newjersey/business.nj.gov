@@ -1,9 +1,9 @@
-import { generateUser, generateUserData, type UserData } from "@businessnjgovnavigator/shared";
+import { generateUser, generateUserData, type UserData } from "@businessnjgov/shared";
 import {
   generateBusiness,
   generatePreferences,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { waitFor } from "@testing-library/react";
 import * as api from "@/lib/api-client/apiClient";
 import type { AuthAction } from "@/lib/auth/AuthContext";

@@ -160,7 +160,7 @@ export default {
     },
     {
       from: {},
-      to: { path: "../shared" },
+      to: { path: "../packages/shared" },
     },
     {
       from: { path: "src/db" },
@@ -199,31 +199,31 @@ export default {
       to: { path: "src/" },
     },
     {
-      from: { path: "../shared" },
+      from: { path: "../packages/shared" },
       to: { path: "content" },
     },
     {
-      from: { path: "../shared" },
+      from: { path: "../packages/shared" },
       to: { path: "uuid" },
     },
     {
-      from: { path: "../shared" },
+      from: { path: "../packages/shared" },
       to: { path: "fs" },
     },
     {
-      from: { path: "../shared" },
+      from: { path: "../packages/shared" },
       to: { path: "path" },
     },
     {
-      from: { path: "../shared" },
+      from: { path: "../packages/shared" },
       to: { path: "js-yaml" },
     },
     {
-      from: { path: "../shared" },
+      from: { path: "../packages/shared" },
       to: { path: "gray-matter" },
     },
     {
-      from: { path: "../shared" },
+      from: { path: "../packages/shared" },
       to: { path: "react" },
     },
     {

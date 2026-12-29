@@ -1,4 +1,4 @@
-import type { SearchBusinessNameError } from "@businessnjgovnavigator/shared/types";
+import type { SearchBusinessNameError } from "@businessnjgov/shared/types";
 import { TextField, useMediaQuery } from "@mui/material";
 import {
   type FocusEvent,

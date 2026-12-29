@@ -1,17 +1,17 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   createEmptyFormationFormData,
   emptyAddressData,
   emptyFormationAddressData,
-} from "@businessnjgovnavigator/shared/formationData";
-import type { Municipality } from "@businessnjgovnavigator/shared/municipality";
+} from "@businessnjgov/shared/formationData";
+import type { Municipality } from "@businessnjgov/shared/municipality";
 import {
   generateBusiness,
   generateFormationData,
   generateFormationFormData,
   generateMunicipality,
   generateProfileData,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import type * as materialUi from "@mui/material";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, within } from "@testing-library/react";

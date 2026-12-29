@@ -1,4 +1,4 @@
-import type { ProfileContentField } from "@businessnjgovnavigator/shared/types";
+import type { ProfileContentField } from "@businessnjgov/shared/types";
 import type { ReactElement, RefObject } from "react";
 import { Alert } from "@/components/njwds-extended/Alert";
 import { getProfileErrorAlertText } from "@/components/profile/getProfileErrorAlertText";

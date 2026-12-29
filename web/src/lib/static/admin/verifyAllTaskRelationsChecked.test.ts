@@ -1,6 +1,6 @@
 // We should try not to do this; if you do need to disable typescript please include a comment justifying why.
 
-import { loadYamlFiles } from "@businessnjgovnavigator/shared/static";
+import { loadYamlFiles } from "@businessnjgov/shared/static";
 
 function countKeyValuePair(data: unknown, searchKey: string, searchValue: unknown): number {
   let count = 0;

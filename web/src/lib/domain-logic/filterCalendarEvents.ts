@@ -4,7 +4,7 @@ import {
   getCurrentDate,
   getJanOfYear,
   parseDateWithFormat,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 
 export const sortCalendarEventsEarliestToLatest = <T extends CalendarEvent>(
   calendarEvents: T[],

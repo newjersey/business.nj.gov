@@ -1,4 +1,4 @@
-import type { PaymentType } from "@businessnjgovnavigator/shared/";
+import type { PaymentType } from "@businessnjgov/shared/";
 import { FormHelperText, Radio } from "@mui/material";
 import type React from "react";
 import { type ReactElement, useContext, useEffect, useState } from "react";

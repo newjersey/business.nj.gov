@@ -1,4 +1,4 @@
-import { generateProfileData } from "@businessnjgovnavigator/shared/test";
+import { generateProfileData } from "@businessnjgov/shared/test";
 import { getAnytimeActionsFromNonEssentialQuestions } from "@/components/dashboard/anytimeActionsBuilder";
 import { generateAnytimeActionTask } from "@/test/factories";
 

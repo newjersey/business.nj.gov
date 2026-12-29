@@ -8,16 +8,16 @@ import {
   getCurrentDateISOString,
   OperatingPhases,
   type UserData,
-} from "@businessnjgovnavigator/shared";
-import { OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { OperatingPhaseId } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateFormationData,
   generateGetFilingResponse,
   generateProfileData,
   generateTaxFilingData,
   randomLegalStructure,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { act } from "react";

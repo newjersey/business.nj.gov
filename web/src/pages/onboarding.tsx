@@ -13,14 +13,9 @@ import {
   OperatingPhaseId,
   type ProfileData,
   type UserData,
-} from "@businessnjgovnavigator/shared";
-import { loadAllMunicipalities } from "@businessnjgovnavigator/shared/static";
-import type {
-  FlowType,
-  OnboardingErrors,
-  Page,
-  ProfileError,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { loadAllMunicipalities } from "@businessnjgov/shared/static";
+import type { FlowType, OnboardingErrors, Page, ProfileError } from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import type { GetStaticPropsResult } from "next";
 import { useRouter } from "next/compat/router";

@@ -1,6 +1,6 @@
-import { generateUserData } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import { generateUserData } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { Task } from "@businessnjgov/shared/types";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { CannabisPriorityStatusTask } from "@/components/tasks/cannabis/CannabisPriorityStatusTask";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

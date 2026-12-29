@@ -12,14 +12,14 @@ import {
   OperatingPhaseId,
   type ProfileData,
   type TaxFilingData,
-} from "@businessnjgovnavigator/shared";
-import { generateOwningProfileData } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { generateOwningProfileData } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateFormationData,
   generateTaxFilingData,
   randomLegalStructure,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { fireEvent, screen, waitFor, within } from "@testing-library/react";
 import { ROUTES } from "@/lib/domain-logic/routes";
 import { allLegalStructuresOfType, randomHomeBasedIndustry } from "@/test/factories";

@@ -1,4 +1,4 @@
-import type { UserDataError } from "@businessnjgovnavigator/shared/types";
+import type { UserDataError } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Alert } from "@/components/njwds-extended/Alert";
 import { useConfig } from "@/lib/data-hooks/useConfig";

@@ -1,4 +1,4 @@
-import type { Municipality } from "@businessnjgovnavigator/shared";
+import type { Municipality } from "@businessnjgov/shared";
 import { Autocomplete, createFilterOptions, TextField } from "@mui/material";
 import {
   type ChangeEvent,

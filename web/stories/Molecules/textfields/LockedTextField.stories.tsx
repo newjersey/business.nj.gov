@@ -1,10 +1,6 @@
-import { generateProfileData } from "@businessnjgovnavigator/shared";
-import {
-  ConfigContext,
-  type ConfigType,
-  getMergedConfig,
-} from "@businessnjgovnavigator/shared/contexts";
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
+import { generateProfileData } from "@businessnjgov/shared";
+import { ConfigContext, type ConfigType, getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
 import type { Meta, StoryObj } from "@storybook/nextjs";
 import { useState } from "react";
 import { ExpandCollapseString } from "@/components/ExpandCollapseString";

@@ -4,8 +4,8 @@ import {
   type FormationLegalType,
   getCurrentDateInNewJersey,
   parseDateWithFormat,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import type dayjs from "dayjs";
 
 export const isDateValid = (value?: string): boolean => {

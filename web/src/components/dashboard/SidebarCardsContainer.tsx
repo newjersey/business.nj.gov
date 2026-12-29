@@ -1,10 +1,6 @@
-import { LookupOperatingPhaseById } from "@businessnjgovnavigator/shared/";
-import { isRemoteWorkerOrSellerBusiness } from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
-import type {
-  Certification,
-  Funding,
-  SidebarCardContent,
-} from "@businessnjgovnavigator/shared/types";
+import { LookupOperatingPhaseById } from "@businessnjgov/shared/";
+import { isRemoteWorkerOrSellerBusiness } from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
+import type { Certification, Funding, SidebarCardContent } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { SidebarCardsList } from "@/components/dashboard/SidebarCardsList";
 import { useUserData } from "@/lib/data-hooks/useUserData";

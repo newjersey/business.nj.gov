@@ -1,4 +1,4 @@
-import type { AnytimeActionTask } from "@businessnjgovnavigator/shared/types";
+import type { AnytimeActionTask } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { EmergencyTripPermitWithValidation } from "@/components/tasks/abc-emergency-trip-permit/EmergencyTripPermitWithValidation";
 import { AnytimeActionElement } from "@/components/tasks/anytime-action/AnytimeActionElement";

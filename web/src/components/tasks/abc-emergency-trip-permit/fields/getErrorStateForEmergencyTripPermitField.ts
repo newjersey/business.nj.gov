@@ -1,9 +1,9 @@
 import type {
   EmergencyTripPermitApplicationInfo,
   EmergencyTripPermitFieldNames,
-} from "@businessnjgovnavigator/shared";
-import { validateEmail } from "@businessnjgovnavigator/shared/stringHelpers";
-import type { EmergencyTripPermitFieldErrorState } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { validateEmail } from "@businessnjgov/shared/stringHelpers";
+import type { EmergencyTripPermitFieldErrorState } from "@businessnjgov/shared/types";
 import dayjs from "dayjs";
 import timezone from "dayjs/plugin/timezone";
 

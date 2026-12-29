@@ -1,5 +1,5 @@
 import { orderBy } from "lodash";
-import taxClearanceCertificateAgenciesJSON from "../../packages/content/src/mappings/taxClearanceCertificateIssuingAgencies.json";
+import taxClearanceCertificateAgenciesJSON from "../../content/src/mappings/taxClearanceCertificateIssuingAgencies.json";
 import type { StateObject } from "./states";
 
 export const taxClearanceCertificateAgencies: TaxClearanceCertificateAgency[] =

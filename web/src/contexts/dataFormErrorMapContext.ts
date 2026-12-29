@@ -11,15 +11,12 @@ import {
   type ProfileData,
   type RoadmapTaskData,
   type TaxClearanceCertificateData,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import {
   type CigaretteLicenseData,
   emptyCigaretteLicenseData,
-} from "@businessnjgovnavigator/shared/cigaretteLicense";
-import {
-  profileFieldsFromConfig,
-  type ReducedFieldStates,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/cigaretteLicense";
+import { profileFieldsFromConfig, type ReducedFieldStates } from "@businessnjgov/shared/types";
 import { createFormContext, createReducedFieldStates } from "@/contexts/formContext";
 
 export type DataFormErrorMapFields =

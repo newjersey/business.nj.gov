@@ -1,11 +1,11 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { Industry } from "@businessnjgovnavigator/shared/industry";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { Industry } from "@businessnjgov/shared/industry";
 import {
   filterRandomIndustry,
   generateBusiness,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { render, screen } from "@testing-library/react";
 import { CannabisLocationAlert } from "@/components/CannabisLocationAlert";
 import { WithStatefulUserData } from "@/test/mock/withStatefulUserData";

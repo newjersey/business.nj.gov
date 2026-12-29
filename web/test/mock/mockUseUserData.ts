@@ -3,10 +3,10 @@ import {
   generateUserData,
   generateUserDataForBusiness,
   type ProfileData,
-} from "@businessnjgovnavigator/shared/";
-import { generateBusiness } from "@businessnjgovnavigator/shared/test";
-import type { UserDataError } from "@businessnjgovnavigator/shared/types";
-import type { Business, UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/";
+import { generateBusiness } from "@businessnjgov/shared/test";
+import type { UserDataError } from "@businessnjgov/shared/types";
+import type { Business, UserData } from "@businessnjgov/shared/userData";
 import type { UseUserDataResponse } from "@/lib/data-hooks/useUserData";
 import * as useUserModule from "@/lib/data-hooks/useUserData";
 import { UpdateQueueFactory } from "@/lib/UpdateQueue";

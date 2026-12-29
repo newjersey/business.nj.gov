@@ -31,8 +31,8 @@ import { fetchAuthSession, signIn, signOut } from "aws-amplify/auth";
 import { cognitoUserPoolsTokenProvider } from "aws-amplify/auth/cognito";
 
 import "cypress-wait-until";
-import { getCurrentBusiness } from "../../../shared/src/domain-logic/getCurrentBusiness";
-import { createEmptyUserData } from "../../../shared/src/userData";
+import { getCurrentBusiness } from "../../../packages/shared/src/domain-logic/getCurrentBusiness";
+import { createEmptyUserData } from "../../../packages/shared/src/userData";
 
 Amplify.configure(
   {

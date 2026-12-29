@@ -1,9 +1,9 @@
 import {
   type RegistrationStatus,
   registrationStatusList,
-} from "@businessnjgovnavigator/shared/businessUser";
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
-import type { OnboardingErrors } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/businessUser";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
+import type { OnboardingErrors } from "@businessnjgov/shared/types";
 import { type ReactElement, useState } from "react";
 import { NeedsAccountModal } from "@/components/auth/NeedsAccountModal";
 import { RegistrationStatusSnackbar } from "@/components/auth/RegistrationStatusSnackbar";

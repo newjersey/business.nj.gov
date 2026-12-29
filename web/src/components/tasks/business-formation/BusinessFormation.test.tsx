@@ -10,17 +10,17 @@ import {
   getCurrentDate,
   getCurrentDateInNewJerseyFormatted,
   type UserData,
-} from "@businessnjgovnavigator/shared";
-import { generateStartingProfileData } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { generateStartingProfileData } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateFormationData,
   generateFormationSubmitResponse,
   generateGetFilingResponse,
   generateProfileData,
   generateUserData,
-} from "@businessnjgovnavigator/shared/test/";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/test/";
+import type { Task } from "@businessnjgov/shared/types";
 import type * as materialUi from "@mui/material";
 import { act, fireEvent, screen, waitFor, within } from "@testing-library/react";
 import { renderToStaticMarkup } from "react-dom/server.node";

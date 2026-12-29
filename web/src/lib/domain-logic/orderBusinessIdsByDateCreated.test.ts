@@ -1,4 +1,4 @@
-import { generateBusiness, generateUserData } from "@businessnjgovnavigator/shared/test";
+import { generateBusiness, generateUserData } from "@businessnjgov/shared/test";
 import { orderBusinessIdsByDateCreated } from "@/lib/domain-logic/orderBusinessIdsByDateCreated";
 
 describe("orderBusinessIdsByDateCreated", () => {

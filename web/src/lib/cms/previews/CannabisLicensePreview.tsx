@@ -1,5 +1,5 @@
-import { generateBusiness, generateProfileData } from "@businessnjgovnavigator/shared";
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { generateBusiness, generateProfileData } from "@businessnjgov/shared";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";
 import { Heading } from "@/components/njwds-extended/Heading";

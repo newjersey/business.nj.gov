@@ -1,4 +1,4 @@
-import { formatDate } from "@businessnjgovnavigator/shared/dateHelpers";
+import { formatDate } from "@businessnjgov/shared/dateHelpers";
 import { Accordion, AccordionDetails, AccordionSummary, Avatar } from "@mui/material";
 import { type ReactElement, type RefObject, useContext } from "react";
 import { Content } from "@/components/Content";

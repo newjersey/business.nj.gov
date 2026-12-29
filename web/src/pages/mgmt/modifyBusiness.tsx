@@ -1,4 +1,4 @@
-import { LicenseNameTaskIdMapping } from "@businessnjgovnavigator/shared/";
+import { LicenseNameTaskIdMapping } from "@businessnjgov/shared/";
 import {
   generateLicenseDetails,
   getCurrentDate,
@@ -6,7 +6,7 @@ import {
   type LicenseTaskId,
   licenseStatuses,
   type TaskProgress,
-} from "@businessnjgovnavigator/shared/index";
+} from "@businessnjgov/shared/index";
 import { FormControl, InputLabel, MenuItem, Select } from "@mui/material";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useEffect, useState } from "react";

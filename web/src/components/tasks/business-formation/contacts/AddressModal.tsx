@@ -1,9 +1,5 @@
-import type {
-  FormationIncorporator,
-  FormationMember,
-  StateObject,
-} from "@businessnjgovnavigator/shared";
-import { isStartingBusiness } from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
+import type { FormationIncorporator, FormationMember, StateObject } from "@businessnjgov/shared";
+import { isStartingBusiness } from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
 import { Checkbox, FormControlLabel, FormGroup } from "@mui/material";
 import { type ReactElement, useEffect, useState } from "react";
 import { Content } from "@/components/Content";

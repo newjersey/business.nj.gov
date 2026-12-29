@@ -1,4 +1,4 @@
-import { validateEmail } from "@businessnjgovnavigator/shared/stringHelpers";
+import { validateEmail } from "@businessnjgov/shared/stringHelpers";
 import { type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";
 import { GenericTextField } from "@/components/GenericTextField";

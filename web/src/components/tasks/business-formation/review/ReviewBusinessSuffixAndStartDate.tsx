@@ -1,6 +1,6 @@
-import { defaultDateFormat } from "@businessnjgovnavigator/shared";
-import { parseDateWithFormat } from "@businessnjgovnavigator/shared/dateHelpers";
-import { defaultDisplayDateFormat } from "@businessnjgovnavigator/shared/types";
+import { defaultDateFormat } from "@businessnjgov/shared";
+import { parseDateWithFormat } from "@businessnjgov/shared/dateHelpers";
+import { defaultDisplayDateFormat } from "@businessnjgov/shared/types";
 import { type ReactElement, useContext } from "react";
 import { ReviewLineItem } from "@/components/tasks/review-screen-components/ReviewLineItem";
 import { BusinessFormationContext } from "@/contexts/businessFormationContext";

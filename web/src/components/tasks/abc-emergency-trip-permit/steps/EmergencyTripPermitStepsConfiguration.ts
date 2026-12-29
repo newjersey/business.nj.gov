@@ -1,5 +1,5 @@
-import type { EmergencyTripPermitFieldNames } from "@businessnjgovnavigator/shared";
-import type { EmergencyTripPermitStepNames } from "@businessnjgovnavigator/shared/types";
+import type { EmergencyTripPermitFieldNames } from "@businessnjgov/shared";
+import type { EmergencyTripPermitStepNames } from "@businessnjgov/shared/types";
 
 export const EmergencyTripPermitStepsConfiguration: {
   name: EmergencyTripPermitStepNames;

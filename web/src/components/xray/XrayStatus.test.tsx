@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateFormationData,
@@ -6,8 +6,8 @@ import {
   generateFormationSubmitResponse,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { Business } from "@businessnjgov/shared/userData";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { XrayStatus } from "@/components/xray/XrayStatus";
 import { generateEmptyFormationData } from "@/test/factories";

@@ -1,9 +1,9 @@
-import type { LicenseEventSubtype } from "@businessnjgovnavigator/shared/";
-import { parseDate, parseDateWithFormat } from "@businessnjgovnavigator/shared/dateHelpers";
-import { defaultDateFormat } from "@businessnjgovnavigator/shared/defaultConstants";
-import { type LicenseName, licenseSearchDateFormat } from "@businessnjgovnavigator/shared/license";
-import type { LicenseEventType } from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import type { LicenseEventSubtype } from "@businessnjgov/shared/";
+import { parseDate, parseDateWithFormat } from "@businessnjgov/shared/dateHelpers";
+import { defaultDateFormat } from "@businessnjgov/shared/defaultConstants";
+import { type LicenseName, licenseSearchDateFormat } from "@businessnjgov/shared/license";
+import type { LicenseEventType } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";
 import { HorizontalLine } from "@/components/HorizontalLine";

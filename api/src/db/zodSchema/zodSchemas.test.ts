@@ -1,4 +1,4 @@
-import type { UserData } from "@businessnjgovnavigator/shared";
+import type { UserData } from "@businessnjgov/shared";
 import {
   generatev195Business,
   generatev195BusinessUser,

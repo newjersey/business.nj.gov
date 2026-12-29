@@ -1,5 +1,3 @@
-import { onBusinessStructurePage } from "@businessnjgovnavigator/cypress/support/page_objects/businessStructurePage";
-import { onOnboardingPageStartingBusiness } from "@businessnjgovnavigator/cypress/support/page_objects/onboardingPageNew";
 import {
   allFormationLegalTypes,
   type EmploymentPlacementType,
@@ -8,7 +6,9 @@ import {
   type Industry,
   LegalStructures,
   randomInt,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
+import { onBusinessStructurePage } from "@businessnjgovnavigator/cypress/support/page_objects/businessStructurePage";
+import { onOnboardingPageStartingBusiness } from "@businessnjgovnavigator/cypress/support/page_objects/onboardingPageNew";
 import type { LighthouseConfig, Pa11yThresholds } from "../types";
 
 const Config = getMergedConfig();

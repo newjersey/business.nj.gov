@@ -9,7 +9,7 @@ import type {
   UnlinkTaxIdResponse,
   XrayRegistrationEntry,
   XrayRegistrationStatusResponse,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import type {
   REMINDER_EMAIL_CONFIG_SET_BASE,
   WELCOME_EMAIL_CONFIG_SET_BASE,

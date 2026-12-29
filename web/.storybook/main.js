@@ -36,7 +36,7 @@ export default {
       "@/styles": resolve(__dirname, "../src/styles"),
       "@/pages": resolve(__dirname, "../src/pages"),
       "@businessnjgov/content": resolve(__dirname, "../../packages/content/src"),
-      "@businessnjgovnavigator/shared": resolve(__dirname, "../../shared/lib/shared/src"),
+      "@businessnjgov/shared": resolve(__dirname, "../../packages/shared/lib/shared/src"),
       "@/test": resolve(__dirname, "../test"),
     };
     config.plugins = [

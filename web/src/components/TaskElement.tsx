@@ -1,6 +1,6 @@
-import { LookupTaskAgencyById } from "@businessnjgovnavigator/shared";
-import type { Task } from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import { LookupTaskAgencyById } from "@businessnjgov/shared";
+import type { Task } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import type { ReactElement, ReactNode } from "react";
 import { Content } from "@/components/Content";
 import { DeferredLocationQuestion } from "@/components/DeferredLocationQuestion";

@@ -1,4 +1,4 @@
-import { defaultDateFormat, parseDateWithFormat } from "@businessnjgovnavigator/shared";
+import { defaultDateFormat, parseDateWithFormat } from "@businessnjgov/shared";
 import type { Meta, StoryObj } from "@storybook/nextjs";
 import { CalendarEventItem } from "@/components/filings-calendar/CalendarEventItem";
 

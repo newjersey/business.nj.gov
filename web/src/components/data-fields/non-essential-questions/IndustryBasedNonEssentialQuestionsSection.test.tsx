@@ -1,5 +1,5 @@
-import type { ProfileData } from "@businessnjgovnavigator/shared";
-import { generateProfileData } from "@businessnjgovnavigator/shared/test";
+import type { ProfileData } from "@businessnjgov/shared";
+import { generateProfileData } from "@businessnjgov/shared/test";
 import { screen } from "@testing-library/react";
 import { IndustryBasedNonEssentialQuestionsSection } from "@/components/data-fields/non-essential-questions/IndustryBasedNonEssentialQuestionsSection";
 import * as GetNonEssentialQuestionTextModule from "@/lib/domain-logic/getNonEssentialQuestionText";
@@ -7,9 +7,9 @@ import { useMockIntersectionObserver } from "@/test/mock/MockIntersectionObserve
 import { WithStatefulProfileData } from "@/test/mock/withStatefulProfileData";
 import { renderWithUserData } from "@/test/render/renderWithUserData";
 
-jest.mock("../../../../../shared/lib/packages/content/lib/industry.json", () => ({
+jest.mock("../../../../../packages/shared/lib/content/lib/industry.json", () => ({
   industries: [
-    ...jest.requireActual("../../../../../shared/lib/packages/content/lib/industry.json")
+    ...jest.requireActual("../../../../../packages/shared/lib/content/lib/industry.json")
       .industries,
     {
       id: "test-industry-with-non-essential-questions",
@@ -69,8 +69,8 @@ const mockArrayOfSectors = [
   },
 ];
 
-jest.mock("@businessnjgovnavigator/shared/sector", () => ({
-  ...jest.requireActual("@businessnjgovnavigator/shared/sector"),
+jest.mock("@businessnjgov/shared/sector", () => ({
+  ...jest.requireActual("@businessnjgov/shared/sector"),
   LookupSectorTypeById: jest.fn((id) => {
     return (
       mockArrayOfSectors.find((sector) => {

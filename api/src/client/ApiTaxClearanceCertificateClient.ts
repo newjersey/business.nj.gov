@@ -2,7 +2,7 @@ import type {
   TaxClearanceCertificateResponse,
   TaxClearanceCertificateResponseErrorType,
   UnlinkTaxIdResponse,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import type {
   CryptoClient,
   DatabaseClient,

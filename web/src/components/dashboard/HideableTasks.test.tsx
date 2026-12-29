@@ -1,10 +1,10 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generatePreferences,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { Business } from "@businessnjgov/shared/userData";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { HideableTasks } from "@/components/dashboard/HideableTasks";
 import { templateEval } from "@/lib/utils/helpers";

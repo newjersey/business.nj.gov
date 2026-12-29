@@ -1,4 +1,4 @@
-import type { StepperStep } from "@businessnjgovnavigator/shared/types";
+import type { StepperStep } from "@businessnjgov/shared/types";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useEffect, useRef, useState } from "react";
 import { useConfig } from "@/lib/data-hooks/useConfig";

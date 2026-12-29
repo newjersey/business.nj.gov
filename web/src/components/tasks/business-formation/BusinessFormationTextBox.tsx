@@ -1,4 +1,4 @@
-import type { FormationTextField } from "@businessnjgovnavigator/shared/formationData";
+import type { FormationTextField } from "@businessnjgov/shared/formationData";
 import { type ReactElement, useContext, useState } from "react";
 import { Content } from "@/components/Content";
 import { Heading } from "@/components/njwds-extended/Heading";

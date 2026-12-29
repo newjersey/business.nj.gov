@@ -3,14 +3,14 @@ import {
   generateBusiness,
   generateTaxFilingCalendarEvent,
   randomElementFromArray,
-} from "@businessnjgovnavigator/shared";
-import { OperatingPhaseId, taskIdLicenseNameMapping } from "@businessnjgovnavigator/shared/";
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { OperatingPhaseId, taskIdLicenseNameMapping } from "@businessnjgov/shared/";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import {
   generatePreferences,
   generateProfileData,
   generateTaxFilingData,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { createTheme, ThemeProvider } from "@mui/material";
 import dayjs from "dayjs";
 import type { ReactElement } from "react";

@@ -1,7 +1,7 @@
-# shared/
+# packages/shared/
 
 Types and utilities used by both `web` and `api`. Published internally as
-`@businessnjgovnavigator/shared`.
+`@businessnjgov/shared`.
 
 If something is only used in one package, keep it there; don't add it here.
 
@@ -31,7 +31,7 @@ operating phases, personas, and more
 
 Changes to types here affect **both `web` and `api`**. After any change:
 
-1. Run `pnpm --filter @businessnjgovnavigator/shared run build`; downstream
+1. Run `pnpm --filter @businessnjgov/shared run build`; downstream
    packages won't pick up changes until this completes
 2. Run `pnpm run typecheck` from the **repo root** to catch breakage across all packages
 3. If you changed user data types, also run

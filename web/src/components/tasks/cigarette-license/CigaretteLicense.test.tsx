@@ -1,13 +1,13 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { createEmptyFormationFormData } from "@businessnjgovnavigator/shared/formationData";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { createEmptyFormationFormData } from "@businessnjgov/shared/formationData";
 import {
   generateBusiness,
   generateCigaretteLicenseData,
   generateFormationData,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { Business } from "@businessnjgov/shared/userData";
 import { act, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { CigaretteLicense } from "@/components/tasks/cigarette-license/CigaretteLicense";

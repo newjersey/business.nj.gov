@@ -1,4 +1,4 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import { type ReactElement, useState } from "react";
 import { FormationDateDeletionModal } from "@/components/FormationDateDeletionModal";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

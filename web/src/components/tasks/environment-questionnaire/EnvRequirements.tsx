@@ -2,8 +2,8 @@ import {
   generateEmptyEnvironmentQuestionnaireData,
   type MediaArea,
   type Questionnaire,
-} from "@businessnjgovnavigator/shared/environment";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/environment";
+import type { Task } from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import { type ReactElement, useEffect, useState } from "react";
 import { TaskHeader } from "@/components/TaskHeader";

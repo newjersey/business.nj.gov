@@ -1,4 +1,4 @@
-import type { Filing } from "@businessnjgovnavigator/shared/types";
+import type { Filing } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";
 import { usePageData } from "@/lib/cms/helpers/usePageData";

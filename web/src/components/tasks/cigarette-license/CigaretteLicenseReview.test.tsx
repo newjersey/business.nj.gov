@@ -1,11 +1,11 @@
-import { emptyCigaretteLicenseData } from "@businessnjgovnavigator/shared/cigaretteLicense";
-import { emptyFormationAddressData } from "@businessnjgovnavigator/shared/formationData";
+import { emptyCigaretteLicenseData } from "@businessnjgov/shared/cigaretteLicense";
+import { emptyFormationAddressData } from "@businessnjgov/shared/formationData";
 import {
   generateBusiness,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type { Business, UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { Business, UserData } from "@businessnjgov/shared/userData";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { type ReactElement, useState } from "react";

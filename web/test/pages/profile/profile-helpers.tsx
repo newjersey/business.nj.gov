@@ -8,12 +8,12 @@ import {
   OperatingPhases,
   type ProfileData,
   type TaskProgress,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { LookupLegalStructureById } from "@businessnjgovnavigator/shared/legalStructure";
-import type { Municipality } from "@businessnjgovnavigator/shared/municipality";
-import type { ProfileTabs } from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { LookupLegalStructureById } from "@businessnjgov/shared/legalStructure";
+import type { Municipality } from "@businessnjgov/shared/municipality";
+import type { ProfileTabs } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

@@ -1,4 +1,4 @@
-import { type ConfigType, getMergedConfig } from "@businessnjgovnavigator/shared";
+import { type ConfigType, getMergedConfig } from "@businessnjgov/shared";
 import type { GetStaticPaths, GetStaticProps } from "next";
 import Link from "next/link";
 import { useRouter } from "next/router";

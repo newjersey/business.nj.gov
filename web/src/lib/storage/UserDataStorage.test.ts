@@ -5,7 +5,7 @@ import {
   generateUserData,
   generateUserDataForBusiness,
   type UserData,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import type { BrowserStorage } from "@/lib/storage/BrowserStorage";
 import { UserDataStorageFactory, userDataPrefix } from "@/lib/storage/UserDataStorage";
 

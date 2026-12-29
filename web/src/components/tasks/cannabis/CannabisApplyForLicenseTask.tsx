@@ -1,5 +1,5 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import type { Task } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import { type ReactElement, useState } from "react";
 import { Content } from "@/components/Content";
 import { TaskHeader } from "@/components/TaskHeader";

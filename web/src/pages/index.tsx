@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { useMediaQuery } from "@mui/material";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext, useEffect, useRef, useState } from "react";

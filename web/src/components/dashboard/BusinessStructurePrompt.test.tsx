@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { businessStructureTaskId } from "@businessnjgovnavigator/shared/domain-logic/taskIds";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { businessStructureTaskId } from "@businessnjgov/shared/domain-logic/taskIds";
 import { fireEvent, screen } from "@testing-library/react";
 import { BusinessStructurePrompt } from "@/components/dashboard/BusinessStructurePrompt";
 import { generateTask } from "@/test/factories";

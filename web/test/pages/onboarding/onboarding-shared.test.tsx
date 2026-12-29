@@ -1,15 +1,15 @@
-import { arrayOfSectors as sectors, type UserData } from "@businessnjgovnavigator/shared";
+import { arrayOfSectors as sectors, type UserData } from "@businessnjgov/shared";
 import {
   createEmptyProfileData,
   generateProfileData,
   OperatingPhaseId,
-} from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateUser,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { fireEvent, screen, waitFor } from "@testing-library/react";
 import { onboardingFlows } from "@/components/onboarding/OnboardingFlows";
 import { QUERIES, ROUTES } from "@/lib/domain-logic/routes";

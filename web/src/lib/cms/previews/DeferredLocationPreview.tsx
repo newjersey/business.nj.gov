@@ -1,9 +1,5 @@
-import {
-  generateBusiness,
-  generateMunicipality,
-  generateProfileData,
-} from "@businessnjgovnavigator/shared";
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { generateBusiness, generateMunicipality, generateProfileData } from "@businessnjgov/shared";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import type { ReactElement } from "react";
 import { DeferredLocationQuestion } from "@/components/DeferredLocationQuestion";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

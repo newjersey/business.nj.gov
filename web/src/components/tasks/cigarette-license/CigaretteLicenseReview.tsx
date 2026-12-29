@@ -1,5 +1,5 @@
-import type { SubmissionError } from "@businessnjgovnavigator/shared/cigaretteLicense";
-import { formatUTCDate } from "@businessnjgovnavigator/shared/dateHelpers";
+import type { SubmissionError } from "@businessnjgov/shared/cigaretteLicense";
+import { formatUTCDate } from "@businessnjgov/shared/dateHelpers";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext, useState } from "react";
 import { Content } from "@/components/Content";

@@ -7,9 +7,9 @@ import {
   LookupIndustryById,
   type OperatingPhaseId,
   type TaxFilingState,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { NaicsCodeObject, Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { NaicsCodeObject, Task } from "@businessnjgov/shared/types";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { NaicsCodeTask } from "@/components/tasks/NaicsCodeTask";
@@ -33,7 +33,7 @@ jest.mock("@/lib/data-hooks/useRoadmap", () => ({ useRoadmap: jest.fn() }));
 jest.mock("@/lib/static/records/naics2022.json", () => {
   const industryId = "auto-body-repair";
   const { generateNaicsObject } = jest.requireActual("@/test/factories");
-  const { LookupIndustryById } = jest.requireActual("@businessnjgovnavigator/shared");
+  const { LookupIndustryById } = jest.requireActual("@businessnjgov/shared");
   const naicsCodes = LookupIndustryById(industryId).naicsCodes?.split(",");
   const thing = generateNaicsObject({ SixDigitDescription: "test1234" }, naicsCodes[0]);
   return [thing];

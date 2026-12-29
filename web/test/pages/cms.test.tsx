@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { flattenObject } from "@/lib/utils/helpers";
 
 describe("cms", () => {

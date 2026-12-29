@@ -1,5 +1,5 @@
-import type { Roadmap, Task } from "@businessnjgovnavigator/shared/types";
-import { type SectionType, sectionNames } from "@businessnjgovnavigator/shared/userData";
+import type { Roadmap, Task } from "@businessnjgov/shared/types";
+import { type SectionType, sectionNames } from "@businessnjgov/shared/userData";
 import type { CurrentAndNextSection } from "@/lib/data-hooks/useRoadmap";
 import * as useRoadmapModule from "@/lib/data-hooks/useRoadmap";
 import { generateRoadmap, generateStep, generateTask } from "@/test/factories";

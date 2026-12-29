@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import type { GetServerSidePropsResult } from "next";
 import { type ReactElement, useState } from "react";
 import { MgmtAuth } from "@/components/auth/MgmtAuth";

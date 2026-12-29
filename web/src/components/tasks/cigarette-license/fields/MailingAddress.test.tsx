@@ -1,9 +1,9 @@
 import {
   type CigaretteLicenseData,
   emptyCigaretteLicenseData,
-} from "@businessnjgovnavigator/shared/cigaretteLicense";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { generateBusiness } from "@businessnjgovnavigator/shared/test/factories";
+} from "@businessnjgov/shared/cigaretteLicense";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateBusiness } from "@businessnjgov/shared/test/factories";
 import { screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { type ReactElement, useState } from "react";

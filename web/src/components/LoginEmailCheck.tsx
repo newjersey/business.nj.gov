@@ -1,4 +1,4 @@
-import { validateEmail } from "@businessnjgovnavigator/shared/stringHelpers";
+import { validateEmail } from "@businessnjgov/shared/stringHelpers";
 import { InputLabel } from "@mui/material";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext, useState } from "react";

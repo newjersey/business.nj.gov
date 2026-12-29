@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { generateProfileData } from "@businessnjgovnavigator/shared/test";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateProfileData } from "@businessnjgov/shared/test";
 import { render, screen } from "@testing-library/react";
 import type React from "react";
 import { ContactTabPanel } from "@/components/profile/ContactTabPanel";

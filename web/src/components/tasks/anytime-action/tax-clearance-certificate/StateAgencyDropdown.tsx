@@ -1,7 +1,7 @@
 import {
   getTaxClearanceCertificateAgencies,
   LookupTaxClearanceCertificateAgenciesById,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import {
   FormControl,
   FormHelperText,

@@ -1,4 +1,4 @@
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import type { Business } from "@businessnjgov/shared/userData";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext } from "react";
 import { Icon } from "@/components/njwds/Icon";

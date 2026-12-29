@@ -1,4 +1,4 @@
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import { InputAdornment, useMediaQuery } from "@mui/material";
 import { type ReactElement, useContext, useState } from "react";
 import { NumericField } from "@/components/data-fields/NumericField";

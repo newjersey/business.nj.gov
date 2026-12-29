@@ -33,15 +33,15 @@ import type { License } from "@businessnjgov/content-types";
 import {
   loadAllLicenses,
   type WebflowLicenseCard,
-} from "@businessnjgovnavigator/shared/static/loadAllLicenses";
-import { loadAllAnytimeActionLicenseReinstatements } from "@businessnjgovnavigator/shared/static/loadAnytimeActionLicenseReinstatements";
-import { loadAllAnytimeActionTasks } from "@businessnjgovnavigator/shared/static/loadAnytimeActionTasks";
-import { loadAllCertifications } from "@businessnjgovnavigator/shared/static/loadCertifications";
-import { loadAllFilings } from "@businessnjgovnavigator/shared/static/loadFilings";
-import { loadAllFundings } from "@businessnjgovnavigator/shared/static/loadFundings";
-import { loadAllLicenseCalendarEvents } from "@businessnjgovnavigator/shared/static/loadLicenseCalendarEvents";
-import { loadAllTasks } from "@businessnjgovnavigator/shared/static/loadTasks";
-import { LookupTaskAgencyById } from "@businessnjgovnavigator/shared/taskAgency";
+} from "@businessnjgov/shared/static/loadAllLicenses";
+import { loadAllAnytimeActionLicenseReinstatements } from "@businessnjgov/shared/static/loadAnytimeActionLicenseReinstatements";
+import { loadAllAnytimeActionTasks } from "@businessnjgov/shared/static/loadAnytimeActionTasks";
+import { loadAllCertifications } from "@businessnjgov/shared/static/loadCertifications";
+import { loadAllFilings } from "@businessnjgov/shared/static/loadFilings";
+import { loadAllFundings } from "@businessnjgov/shared/static/loadFundings";
+import { loadAllLicenseCalendarEvents } from "@businessnjgov/shared/static/loadLicenseCalendarEvents";
+import { loadAllTasks } from "@businessnjgov/shared/static/loadTasks";
+import { LookupTaskAgencyById } from "@businessnjgov/shared/taskAgency";
 import { validateNoDateObjectsInFrontmatter } from "./validateFrontmatterDates";
 
 // ============================================================================
@@ -150,7 +150,7 @@ export const applyAgencyWebsiteFallback = (
  * Converts a raw WebflowLicenseCard (from shared loader) to a display-ready License card.
  * Resolves agencyId → agency name and industryId → industry name, falling back to webflowIndustry.
  *
- * Takes industryNamesById rather than importing @businessnjgovnavigator/shared/industry directly:
+ * Takes industryNamesById rather than importing @businessnjgov/shared/industry directly:
  * that module reads content's own build output (content/lib/industry.json), which does not exist
  * yet on a cold build when content builds itself. Industries are built earlier in the same
  * process (see executeBuild), so its in-memory result is passed in here instead.
@@ -318,7 +318,7 @@ interface IndustryData {
 /**
  * Builds an industryId → name lookup from the in-memory industries built earlier in the
  * same process. Used by the licenses loader below instead of importing
- * @businessnjgovnavigator/shared/industry, which reads content's own build output.
+ * @businessnjgov/shared/industry, which reads content's own build output.
  */
 export const toIndustryNamesById = (industries: unknown[]): Map<string, string> =>
   new Map((industries as IndustryData[]).map((industry) => [industry.id, industry.name]));
@@ -631,7 +631,7 @@ export const buildAndWriteSectors = (
  * // 4. Store count in result.tasksCount
  */
 export interface ContentOutput<T> {
-  /** Function that loads the content from source (from @businessnjgovnavigator/shared) */
+  /** Function that loads the content from source (from @businessnjgov/shared) */
   readonly loader: () => T[];
   /** Base filename for output (without .json extension). Example: "tasks" produces tasks.json */
   readonly outputFileName: string;
@@ -651,7 +651,7 @@ export interface ContentConfig extends ContentOutput<unknown> {
  * Each entry defines how to build a specific content type (tasks, actions, etc.).
  *
  * To add a new content type:
- * 1. Add a loader function to @businessnjgovnavigator/shared
+ * 1. Add a loader function to @businessnjgov/shared
  * 2. Add a count property to BuildResult interface
  * 3. Add a new entry to this array
  * 4. No other code changes needed!
@@ -730,7 +730,7 @@ export const getContentConfigs = (
  * 2. Sectors (special case - enriches sectors with child industries)
  * 3. All other content types (loop through contentConfigs array)
  *    - Tasks, actions, certifications, filings, fundings, license events, reinstatements
- *    - Each uses a loader function from @businessnjgovnavigator/shared
+ *    - Each uses a loader function from @businessnjgov/shared
  *    - Loaders handle markdown parsing with content-type-specific converters
  *
  * @param fileSystem - File system operations (injected for testability)

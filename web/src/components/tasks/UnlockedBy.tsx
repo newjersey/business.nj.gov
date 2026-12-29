@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { UnlockingAlert } from "@/components/tasks/UnlockingAlert";
 import { UnlockingAlertDakotaFormation } from "@/components/tasks/UnlockingAlertDakotaFormation";

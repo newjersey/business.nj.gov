@@ -1,9 +1,5 @@
-import {
-  type Business,
-  LookupIndustryById,
-  LookupSectorTypeById,
-} from "@businessnjgovnavigator/shared";
-import type { FlowType, Page } from "@businessnjgovnavigator/shared/types";
+import { type Business, LookupIndustryById, LookupSectorTypeById } from "@businessnjgov/shared";
+import type { FlowType, Page } from "@businessnjgov/shared/types";
 import type { OnboardingFlow } from "@/components/onboarding/OnboardingFlows";
 import type { QUERY_PARAMS_VALUES } from "@/lib/domain-logic/routes";
 import { getFlow } from "./helpers";

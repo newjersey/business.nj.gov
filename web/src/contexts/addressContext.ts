@@ -1,4 +1,4 @@
-import { emptyFormationAddressData, type FormationAddress } from "@businessnjgovnavigator/shared/";
+import { emptyFormationAddressData, type FormationAddress } from "@businessnjgov/shared/";
 import { createContext, type Dispatch, type SetStateAction } from "react";
 
 interface AddressState {

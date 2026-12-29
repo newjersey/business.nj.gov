@@ -1,4 +1,4 @@
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+import type { UserData } from "@businessnjgov/shared/userData";
 
 export const switchCurrentBusiness = (
   userData: UserData,

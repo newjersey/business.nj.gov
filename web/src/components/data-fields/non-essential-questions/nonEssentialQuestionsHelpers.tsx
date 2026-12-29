@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { ProfileContentField } from "@businessnjgovnavigator/shared/types";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { ProfileContentField } from "@businessnjgov/shared/types";
 import { type ReactElement, useEffect, useRef, useState } from "react";
 import { RadioQuestion } from "@/components/data-fields/RadioQuestion";
 import { ProfileField } from "@/components/profile/ProfileField";

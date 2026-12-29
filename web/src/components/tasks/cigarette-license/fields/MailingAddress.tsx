@@ -1,4 +1,4 @@
-import type { StateObject } from "@businessnjgovnavigator/shared/states";
+import type { StateObject } from "@businessnjgov/shared/states";
 import { Checkbox, FormControlLabel, useMediaQuery } from "@mui/material";
 import { type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";

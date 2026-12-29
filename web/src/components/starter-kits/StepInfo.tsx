@@ -1,4 +1,4 @@
-import type { Step } from "@businessnjgovnavigator/shared/types";
+import type { Step } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Heading } from "@/components/njwds-extended/Heading";
 

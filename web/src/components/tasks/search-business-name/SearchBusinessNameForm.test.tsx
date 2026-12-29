@@ -4,7 +4,7 @@ import {
   generateFormationFormData,
   type ProfileData,
   type PublicFilingLegalType,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import type * as materialUi from "@mui/material";
 import { fireEvent, screen, within } from "@testing-library/react";
 import * as api from "@/lib/api-client/apiClient";

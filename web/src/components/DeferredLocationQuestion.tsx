@@ -1,4 +1,4 @@
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import type { Business } from "@businessnjgov/shared/userData";
 import type { ReactElement, ReactNode } from "react";
 import { Content } from "@/components/Content";
 import { DeferredOnboardingQuestion } from "@/components/DeferredOnboardingQuestion";

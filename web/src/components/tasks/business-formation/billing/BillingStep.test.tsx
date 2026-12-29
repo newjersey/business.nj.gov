@@ -6,9 +6,9 @@ import {
   generateFormationFormData,
   generateUser,
   type ProfileData,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { FormationDbaDisplayContent } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { FormationDbaDisplayContent } from "@businessnjgov/shared/types";
 import type * as materialUi from "@mui/material";
 import { fireEvent, screen } from "@testing-library/react";
 import { getDollarValue } from "@/lib/utils/formatters";

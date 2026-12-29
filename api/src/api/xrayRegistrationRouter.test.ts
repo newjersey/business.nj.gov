@@ -1,8 +1,5 @@
 import { xrayRegistrationRouterFactory } from "@api/xrayRegistrationRouter";
-import type {
-  FacilityDetails,
-  XrayRegistrationStatusResponse,
-} from "@businessnjgovnavigator/shared";
+import type { FacilityDetails, XrayRegistrationStatusResponse } from "@businessnjgov/shared";
 import { setupExpress } from "@libs/express";
 import { DummyLogWriter } from "@libs/logWriter";
 import type { Express } from "express";

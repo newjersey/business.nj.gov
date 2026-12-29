@@ -1,10 +1,7 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import {
-  type OperatingPhase,
-  OperatingPhases,
-} from "@businessnjgovnavigator/shared/operatingPhase";
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import { generateProfileData } from "@businessnjgovnavigator/shared/test";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { type OperatingPhase, OperatingPhases } from "@businessnjgov/shared/operatingPhase";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
+import { generateProfileData } from "@businessnjgov/shared/test";
 import { render, screen } from "@testing-library/react";
 import { LocationBasedNonEssentialQuestions } from "@/components/data-fields/non-essential-questions/LocationBasedNonEssentialQuestions";
 import {

@@ -24,16 +24,16 @@ pnpm run cypress:run:ci # Cypress E2E tests in CI mode
 **Check these locations before writing a new helper or hook**; the utility layer
 is extensive:
 
-| Location                         | Contains                                                                                   |
-| -------------------------------- | ------------------------------------------------------------------------------------------ |
-| `src/lib/domain-logic/`          | ZIP validation, tax ID formatting, industry checks, address parsing, step completion logic |
-| `src/lib/utils/`                 | Text formatting, analytics tracking, display utilities, license status helpers             |
-| `src/lib/data-hooks/`            | Custom React hooks for data fetching and state management                                  |
-| `src/lib/auth/`                  | Authentication context, session helpers, auth-related hooks                                |
-| `src/lib/storage/`               | localStorage / sessionStorage abstractions                                                 |
-| `src/lib/roadmap/`               | Roadmap data structures and progression step fixtures                                      |
-| `src/lib/taxation/`              | Tax-related utilities                                                                      |
-| `@businessnjgovnavigator/shared` | Domain types, helpers, and cross-cutting domain logic                                      |
+| Location                | Contains                                                                                   |
+| ----------------------- | ------------------------------------------------------------------------------------------ |
+| `src/lib/domain-logic/` | ZIP validation, tax ID formatting, industry checks, address parsing, step completion logic |
+| `src/lib/utils/`        | Text formatting, analytics tracking, display utilities, license status helpers             |
+| `src/lib/data-hooks/`   | Custom React hooks for data fetching and state management                                  |
+| `src/lib/auth/`         | Authentication context, session helpers, auth-related hooks                                |
+| `src/lib/storage/`      | localStorage / sessionStorage abstractions                                                 |
+| `src/lib/roadmap/`      | Roadmap data structures and progression step fixtures                                      |
+| `src/lib/taxation/`     | Tax-related utilities                                                                      |
+| `@businessnjgov/shared` | Domain types, helpers, and cross-cutting domain logic                                      |
 
 ## `apiClient.ts` Protected Contract
 
@@ -75,7 +75,7 @@ Path aliases are configured in `tsconfig.json`. Use `@/components/...`, `@/lib/.
 
 **Tests must not hardcode user-facing copy.** When a query needs matchable text —
 `getByText`, or the `name` field inside `getByRole`/`getByLabelText`/etc. — pass the
-value from `getMergedConfig()` (`@businessnjgovnavigator/shared/contexts`), not a
+value from `getMergedConfig()` (`@businessnjgov/shared/contexts`), not a
 retyped copy of the string. Hardcoded copies silently drift from the real content
 and pass even after the copy changes. See `NavbarBusinessNjGovLogo.test.tsx` or
 `ChecklistTag.test.tsx` for the pattern.

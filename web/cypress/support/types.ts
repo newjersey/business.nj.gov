@@ -1,5 +1,5 @@
-import type { FormationFormData } from "@businessnjgovnavigator/shared/formationData";
-import type { Industry } from "@businessnjgovnavigator/shared/industry";
+import type { FormationFormData } from "@businessnjgov/shared/formationData";
+import type { Industry } from "@businessnjgov/shared/industry";
 import type {
   CannabisLicenseType,
   CarServiceType,
@@ -8,7 +8,7 @@ import type {
   EmploymentPlacementType,
   PropertyLeaseType,
   ResidentialConstructionType,
-} from "@businessnjgovnavigator/shared/profileData";
+} from "@businessnjgov/shared/profileData";
 
 export interface LighthouseThresholds {
   accessibility: number;

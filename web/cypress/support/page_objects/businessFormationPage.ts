@@ -1,4 +1,4 @@
-import type { FormationFormData } from "@businessnjgovnavigator/shared/formationData";
+import type { FormationFormData } from "@businessnjgov/shared/formationData";
 
 class BusinessFormationPage {
   getAvailableBusinessNameAlert() {

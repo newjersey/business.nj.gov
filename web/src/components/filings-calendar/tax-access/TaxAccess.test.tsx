@@ -1,13 +1,13 @@
-import { generateOwningProfileData } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { BusinessPersona } from "@businessnjgovnavigator/shared/profileData";
+import { generateOwningProfileData } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { BusinessPersona } from "@businessnjgov/shared/profileData";
 import {
   generateBusiness,
   generateProfileData,
   generateUserData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { Business } from "@businessnjgov/shared/userData";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { TaxAccess } from "@/components/filings-calendar/tax-access/TaxAccess";
 import analytics from "@/lib/utils/analytics";

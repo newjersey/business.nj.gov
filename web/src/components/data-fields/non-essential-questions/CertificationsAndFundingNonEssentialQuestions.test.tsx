@@ -1,6 +1,6 @@
-import { OperatingPhaseId } from "@businessnjgovnavigator/shared/operatingPhase";
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import { generateProfileData } from "@businessnjgovnavigator/shared/test";
+import { OperatingPhaseId } from "@businessnjgov/shared/operatingPhase";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
+import { generateProfileData } from "@businessnjgov/shared/test";
 import { render, screen } from "@testing-library/react";
 import { CertificationsAndFundingNonEssentialQuestions } from "@/components/data-fields/non-essential-questions/CertificationsAndFundingNonEssentialQuestions";
 import {

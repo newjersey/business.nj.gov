@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { WebflowLicenseCard } from "@businessnjgovnavigator/shared/static/loadAllLicenses";
-import { loadAllLicenses } from "@businessnjgovnavigator/shared/static/loadAllLicenses";
+import type { WebflowLicenseCard } from "@businessnjgov/shared/static/loadAllLicenses";
+import { loadAllLicenses } from "@businessnjgov/shared/static/loadAllLicenses";
 import matter from "gray-matter";
 import { describe, expect, it, vi } from "vitest";
 import {

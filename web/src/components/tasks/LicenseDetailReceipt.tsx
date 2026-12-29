@@ -3,7 +3,7 @@ import {
   type LicenseStatusItem,
   type LicenseTaskId,
   taskIdLicenseNameMapping,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import type { ReactElement } from "react";
 import { ChecklistTag } from "@/components/ChecklistTag";
 import { HorizontalLine } from "@/components/HorizontalLine";

@@ -1,4 +1,4 @@
-import { businessStructureTaskId } from "@businessnjgovnavigator/shared/";
+import { businessStructureTaskId } from "@businessnjgov/shared/";
 import { useMediaQuery } from "@mui/material";
 import { useRouter } from "next/compat/router";
 import type { ReactElement } from "react";

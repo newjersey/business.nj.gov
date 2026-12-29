@@ -1,4 +1,4 @@
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import type { PropsWithChildren, ReactElement } from "react";
 import { IconTextList } from "@/components/njwds-extended/callout/CalloutIcons";
 

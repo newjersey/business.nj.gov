@@ -1,16 +1,12 @@
-import { type Business, generateUser, generateUserData } from "@businessnjgovnavigator/shared";
-import { OperatingPhaseId, type ProfileData } from "@businessnjgovnavigator/shared/";
+import { type Business, generateUser, generateUserData } from "@businessnjgov/shared";
+import { OperatingPhaseId, type ProfileData } from "@businessnjgov/shared/";
 import {
   generateBusiness,
   generateMunicipality,
   generatePreferences,
   generateProfileData,
-} from "@businessnjgovnavigator/shared/test";
-import type {
-  Certification,
-  Funding,
-  SidebarCardContent,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/test";
+import type { Certification, Funding, SidebarCardContent } from "@businessnjgov/shared/types";
 import {
   filterCertifications,
   filterFundings,

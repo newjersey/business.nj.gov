@@ -6,7 +6,7 @@ import {
   type LicenseStatusResults,
   type Licenses,
   type UserData,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 
 export const getLicenseStatusResultsFromLicenses = (licenses: Licenses): LicenseStatusResults => {
   const result: LicenseStatusResults = {};

@@ -1,6 +1,6 @@
-import { generateBusinessNameAvailability } from "@businessnjgovnavigator/shared";
-import type { NameAvailability } from "@businessnjgovnavigator/shared/businessNameSearch";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { generateBusinessNameAvailability } from "@businessnjgov/shared";
+import type { NameAvailability } from "@businessnjgov/shared/businessNameSearch";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { act, fireEvent, screen } from "@testing-library/react";
 import * as api from "@/lib/api-client/apiClient";
 

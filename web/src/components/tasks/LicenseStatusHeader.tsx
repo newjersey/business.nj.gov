@@ -1,4 +1,4 @@
-import type { LicenseStatus } from "@businessnjgovnavigator/shared/license";
+import type { LicenseStatus } from "@businessnjgov/shared/license";
 import CheckCircleIcon from "@mui/icons-material/CheckCircle";
 import DangerousIcon from "@mui/icons-material/Dangerous";
 import WatchLaterIcon from "@mui/icons-material/WatchLater";

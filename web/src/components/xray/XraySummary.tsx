@@ -1,6 +1,6 @@
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
-import { getCurrentDate } from "@businessnjgovnavigator/shared/dateHelpers";
-import type { XrayData, XrayRegistrationStatus } from "@businessnjgovnavigator/shared/xray";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
+import { getCurrentDate } from "@businessnjgov/shared/dateHelpers";
+import type { XrayData, XrayRegistrationStatus } from "@businessnjgov/shared/xray";
 import dayjs from "dayjs";
 import localizedFormat from "dayjs/plugin/localizedFormat";
 import type { ReactElement } from "react";

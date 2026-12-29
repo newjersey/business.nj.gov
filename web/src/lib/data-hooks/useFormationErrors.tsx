@@ -1,11 +1,5 @@
-import type {
-  FieldsForErrorHandling,
-  FormationFields,
-} from "@businessnjgovnavigator/shared/formationData";
-import type {
-  FormationFieldErrorState,
-  FormationStepNames,
-} from "@businessnjgovnavigator/shared/types";
+import type { FieldsForErrorHandling, FormationFields } from "@businessnjgov/shared/formationData";
+import type { FormationFieldErrorState, FormationStepNames } from "@businessnjgov/shared/types";
 import { useContext, useMemo } from "react";
 import { getErrorStateForFormationField } from "@/components/tasks/business-formation/getErrorStateForFormationField";
 import { getApiField } from "@/components/tasks/business-formation/getFieldForApiField";

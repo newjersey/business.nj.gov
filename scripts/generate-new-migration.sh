@@ -57,7 +57,7 @@ sedi "s|@db/migrations/[^\"]*\";|@db/migrations/$MOST_RECENT_FILENAME_NO_EXT\";|
 
 # Update CURRENT_VERSION in userData.ts. Targets the assignment rather than the
 # bare number, which would also rewrite any other literal containing it.
-sedi "s/CURRENT_VERSION = $MOST_RECENT_VERSION_NUMBER;/CURRENT_VERSION = $NEW_VERSION_NUMBER;/" "$PROJECT_ROOT/shared/src/userData.ts"
+sedi "s/CURRENT_VERSION = $MOST_RECENT_VERSION_NUMBER;/CURRENT_VERSION = $NEW_VERSION_NUMBER;/" "$PROJECT_ROOT/packages/shared/src/userData.ts"
 
 # Add new migration function to migrations.ts
 PREV_MIGRATE_LINE=$(grep -n "migrate_v${PREV_VERSION_NUMBER}_to_v${MOST_RECENT_VERSION_NUMBER}," migrations.ts | cut -d ":" -f 1)

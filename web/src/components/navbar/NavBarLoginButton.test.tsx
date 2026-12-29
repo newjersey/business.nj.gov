@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { NavBarLoginButton } from "@/components/navbar/NavBarLoginButton";
 import { ROUTES } from "@/lib/domain-logic/routes";

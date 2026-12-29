@@ -1,7 +1,7 @@
 // Update to accept crtkData prop instead of using mock data
 
-import type { CrtkData } from "@businessnjgovnavigator/shared/crtk";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { CrtkData } from "@businessnjgov/shared/crtk";
+import type { Task } from "@businessnjgov/shared/types";
 import dayjs from "dayjs";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";

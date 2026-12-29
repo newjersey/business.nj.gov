@@ -1,5 +1,5 @@
-import { generateXrayRegistrationData } from "@businessnjgovnavigator/shared/test";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import { generateXrayRegistrationData } from "@businessnjgov/shared/test";
+import type { Task } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Xray } from "@/components/xray/Xray";
 import { XrayTabOne } from "@/components/xray/XrayTabOne";

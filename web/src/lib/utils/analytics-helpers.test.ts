@@ -3,7 +3,7 @@ import {
   generateUserData,
   generateUserDataForBusiness,
   getIndustries,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import analytics from "@/lib/utils/analytics";
 import { randomElementFromArray } from "@/test/helpers/helpers-utilities";
 import { generateBusinessForProfile } from "@/test/pages/profile/profile-helpers";

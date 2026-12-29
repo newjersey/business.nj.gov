@@ -2,8 +2,8 @@ import {
   type CertificationUrlSlugParameter,
   loadAllCertificationUrlSlugs,
   loadCertificationByUrlSlug,
-} from "@businessnjgovnavigator/shared/static";
-import type { Certification } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/static";
+import type { Certification } from "@businessnjgov/shared/types";
 import type { GetStaticPathsResult, GetStaticPropsResult } from "next";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";

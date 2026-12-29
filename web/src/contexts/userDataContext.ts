@@ -1,5 +1,5 @@
-import type { UserDataError } from "@businessnjgovnavigator/shared/types";
-import type { Business, UserData } from "@businessnjgovnavigator/shared/userData";
+import type { UserDataError } from "@businessnjgov/shared/types";
+import type { Business, UserData } from "@businessnjgov/shared/userData";
 import { createContext } from "react";
 import type { UpdateQueue } from "@/lib/UpdateQueue";
 

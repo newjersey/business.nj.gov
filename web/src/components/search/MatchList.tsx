@@ -1,5 +1,5 @@
-import type { Match } from "@businessnjgovnavigator/shared/lib/search/typesForSearch";
-import type { CMSMap } from "@businessnjgovnavigator/shared/types";
+import type { Match } from "@businessnjgov/shared/lib/search/typesForSearch";
+import type { CMSMap } from "@businessnjgov/shared/types";
 import { type ReactElement, useEffect, useState } from "react";
 import { UnStyledButton } from "@/components/njwds-extended/UnStyledButton";
 import { UsagesList } from "@/components/search/UsagesList";

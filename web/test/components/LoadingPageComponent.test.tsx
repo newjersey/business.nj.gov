@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { screen } from "@testing-library/react";
 import { LoadingPageComponent } from "@/components/LoadingPageComponent";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

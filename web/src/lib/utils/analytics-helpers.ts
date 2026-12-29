@@ -8,7 +8,7 @@ import {
   OperatingPhaseId,
   type ProfileData,
   type UserData,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import { getEssentialQuestion } from "@/lib/domain-logic/essentialQuestions";
 import analytics, { type DimensionQueueFactory, type Questions } from "@/lib/utils/analytics";
 import { camelCaseToSnakeCase } from "@/lib/utils/cases-helpers";

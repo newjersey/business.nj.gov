@@ -1,8 +1,5 @@
-import type { Industry } from "@businessnjgovnavigator/shared/industry";
-import {
-  createEmptyProfileData,
-  type ProfileData,
-} from "@businessnjgovnavigator/shared/profileData";
+import type { Industry } from "@businessnjgov/shared/industry";
+import { createEmptyProfileData, type ProfileData } from "@businessnjgov/shared/profileData";
 import { getEssentialQuestion, hasEssentialQuestion } from "@/lib/domain-logic/essentialQuestions";
 import { modifyContent } from "@/lib/domain-logic/modifyContent";
 

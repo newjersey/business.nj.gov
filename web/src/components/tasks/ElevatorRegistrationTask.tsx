@@ -1,8 +1,8 @@
 import type {
   ElevatorSafetyAddress,
   ElevatorSafetyRegistrationSummary,
-} from "@businessnjgovnavigator/shared/elevatorSafety";
-import type { ElevatorRegistrationSearchError, Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/elevatorSafety";
+import type { ElevatorRegistrationSearchError, Task } from "@businessnjgov/shared/types";
 import { Box, Tab, Tabs } from "@mui/material";
 import type React from "react";
 import { type ReactElement, useContext, useState } from "react";

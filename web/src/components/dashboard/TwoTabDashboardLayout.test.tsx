@@ -1,8 +1,8 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { SIDEBAR_CARDS } from "@businessnjgovnavigator/shared/domain-logic/sidebarCards";
-import { OperatingPhases } from "@businessnjgovnavigator/shared/operatingPhase";
-import { generatePreferences } from "@businessnjgovnavigator/shared/test";
-import type { Certification, Funding } from "@businessnjgovnavigator/shared/types";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { SIDEBAR_CARDS } from "@businessnjgov/shared/domain-logic/sidebarCards";
+import { OperatingPhases } from "@businessnjgov/shared/operatingPhase";
+import { generatePreferences } from "@businessnjgov/shared/test";
+import type { Certification, Funding } from "@businessnjgov/shared/types";
 import { fireEvent, render, screen } from "@testing-library/react";
 import TwoTabDashboardLayout from "@/components/dashboard/TwoTabDashboardLayout";
 import { templateEval } from "@/lib/utils/helpers";

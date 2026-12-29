@@ -1,7 +1,7 @@
-import { LookupMunicipalityByName } from "@businessnjgovnavigator/shared/municipality";
-import type { StateObject } from "@businessnjgovnavigator/shared/states";
-import type { TaxClearanceCertificateData } from "@businessnjgovnavigator/shared/taxClearanceCertificate";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import { LookupMunicipalityByName } from "@businessnjgov/shared/municipality";
+import type { StateObject } from "@businessnjgov/shared/states";
+import type { TaxClearanceCertificateData } from "@businessnjgov/shared/taxClearanceCertificate";
+import type { Business } from "@businessnjgov/shared/userData";
 
 export const getInitialTaxId = (business: Business | undefined): string => {
   return business?.taxClearanceCertificateData?.taxId || business?.profileData.taxId || "";

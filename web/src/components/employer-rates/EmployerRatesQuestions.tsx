@@ -2,8 +2,8 @@ import {
   DOL_EIN_CHARACTERS,
   type EmployerRatesRequest,
   type EmployerRatesResponse,
-} from "@businessnjgovnavigator/shared";
-import { getCurrentDate } from "@businessnjgovnavigator/shared/dateHelpers";
+} from "@businessnjgov/shared";
+import { getCurrentDate } from "@businessnjgov/shared/dateHelpers";
 import { FormControl, FormControlLabel, Radio, RadioGroup } from "@mui/material";
 import { isUndefined } from "lodash";
 import type { Dispatch, MouseEvent, SetStateAction } from "react";

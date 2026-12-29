@@ -1,8 +1,4 @@
-import {
-  createEmptyUser,
-  getCurrentBusiness,
-  type UserData,
-} from "@businessnjgovnavigator/shared/";
+import { createEmptyUser, getCurrentBusiness, type UserData } from "@businessnjgov/shared/";
 import type { Dispatch } from "react";
 import type { NeedsAccountContextType } from "@/contexts/needsAccountContext";
 import * as api from "@/lib/api-client/apiClient";

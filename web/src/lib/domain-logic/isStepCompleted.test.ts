@@ -1,4 +1,4 @@
-import { generateBusiness } from "@businessnjgovnavigator/shared";
+import { generateBusiness } from "@businessnjgov/shared";
 import { isStepCompleted } from "@/lib/domain-logic/isStepCompleted";
 import { generateRoadmap, generateStep, generateTask } from "@/test/factories";
 

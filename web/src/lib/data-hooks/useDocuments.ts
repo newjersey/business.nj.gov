@@ -1,4 +1,4 @@
-import type { ProfileDocuments } from "@businessnjgovnavigator/shared/";
+import type { ProfileDocuments } from "@businessnjgov/shared/";
 import { useState } from "react";
 import { getSignedS3Link } from "@/lib/auth/sessionHelper";
 import { useUserData } from "@/lib/data-hooks/useUserData";

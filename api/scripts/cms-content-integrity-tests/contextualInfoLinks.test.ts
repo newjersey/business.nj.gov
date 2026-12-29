@@ -15,7 +15,7 @@ const EXISTS_CONTEXTUAL_INFO_FILE = "EXISTS_CONTEXTUAL_INFO_FILE";
 const DOES_NOT_EXISTS_CONTEXTUAL_INFO_FILE = "DOES_NOT_EXISTS_CONTEXTUAL_INFO_FILE";
 
 const composeErrorMessage = (numberOfExpectedCollections: number): string => {
-  return `We expected ${numberOfExpectedCollections} number of collections in our CMS. You have likely added a new collection to the CMS and now must add to the Contextual Info Search tool to make sure any contextual info links that may ever be used in that new collection can be caught. Look at contextualInfoLinks.ts and the files in shared/lib/search for more details`;
+  return `We expected ${numberOfExpectedCollections} number of collections in our CMS. You have likely added a new collection to the CMS and now must add to the Contextual Info Search tool to make sure any contextual info links that may ever be used in that new collection can be caught. Look at contextualInfoLinks.ts and the files in packages/shared/src/lib/search for more details`;
 };
 
 const expectedNumberofCollections = 14;

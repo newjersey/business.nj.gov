@@ -1,7 +1,7 @@
-import type { CigaretteLicenseData } from "@businessnjgovnavigator/shared/cigaretteLicense";
-import { LookupMunicipalityByName } from "@businessnjgovnavigator/shared/municipality";
-import type { StateObject } from "@businessnjgovnavigator/shared/states";
-import type { Business, UserData } from "@businessnjgovnavigator/shared/userData";
+import type { CigaretteLicenseData } from "@businessnjgov/shared/cigaretteLicense";
+import { LookupMunicipalityByName } from "@businessnjgov/shared/municipality";
+import type { StateObject } from "@businessnjgov/shared/states";
+import type { Business, UserData } from "@businessnjgov/shared/userData";
 import { isTradeNameLegalStructureApplicable } from "@/lib/domain-logic/isTradeNameLegalStructureApplicable";
 
 export const getInitialTaxId = (business: Business | undefined): string => {

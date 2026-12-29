@@ -1,4 +1,4 @@
-import { createEmptyProfileData } from "@businessnjgovnavigator/shared/profileData";
+import { createEmptyProfileData } from "@businessnjgov/shared/profileData";
 import { render, screen } from "@testing-library/react";
 import { Ownership } from "@/components/data-fields/Ownership";
 import { selectDropdownByValue } from "@/test/helpers/helpers-testing-library-selectors";

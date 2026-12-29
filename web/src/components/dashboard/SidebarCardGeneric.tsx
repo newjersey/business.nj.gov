@@ -1,4 +1,4 @@
-import type { SidebarCardContent } from "@businessnjgovnavigator/shared/types";
+import type { SidebarCardContent } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";
 import { ModifiedContent } from "@/components/ModifiedContent";

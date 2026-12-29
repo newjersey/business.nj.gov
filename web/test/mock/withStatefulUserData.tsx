@@ -1,5 +1,5 @@
-import type { UserData } from "@businessnjgovnavigator/shared/";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import type { UserData } from "@businessnjgov/shared/";
+import type { Business } from "@businessnjgov/shared/userData";
 import { fireEvent, screen } from "@testing-library/react";
 import { type ReactElement, type ReactNode, useContext } from "react";
 import { UpdateQueueContext } from "@/contexts/updateQueueContext";

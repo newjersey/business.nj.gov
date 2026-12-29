@@ -7,14 +7,14 @@ import {
   LookupIndustryById,
   type ProfileData,
   type UserData,
-} from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { emptyIndustrySpecificData } from "@businessnjgovnavigator/shared/profileData";
+} from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { emptyIndustrySpecificData } from "@businessnjgov/shared/profileData";
 import {
   generateBusiness,
   generateUser,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { act, screen, waitFor, within } from "@testing-library/react";
 import { onboardingFlows } from "@/components/onboarding/OnboardingFlows";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

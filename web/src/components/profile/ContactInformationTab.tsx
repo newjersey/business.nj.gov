@@ -1,5 +1,5 @@
-import type { BusinessUser } from "@businessnjgovnavigator/shared/businessUser";
-import { validateEmail } from "@businessnjgovnavigator/shared/stringHelpers";
+import type { BusinessUser } from "@businessnjgov/shared/businessUser";
+import { validateEmail } from "@businessnjgov/shared/stringHelpers";
 import { Checkbox, FormControlLabel, FormGroup } from "@mui/material";
 import { type ReactElement, useEffect, useRef, useState } from "react";
 import { Content } from "@/components/Content";

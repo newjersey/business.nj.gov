@@ -1,5 +1,5 @@
-import { getCurrentDate } from "@businessnjgovnavigator/shared/dateHelpers";
-import { generateXrayRegistrationData } from "@businessnjgovnavigator/shared/test";
+import { getCurrentDate } from "@businessnjgov/shared/dateHelpers";
+import { generateXrayRegistrationData } from "@businessnjgov/shared/test";
 import { getXrayRenewalEvent } from "@/lib/domain-logic/getXrayRenewalEvent";
 
 describe("getXrayRenewalEvent", () => {

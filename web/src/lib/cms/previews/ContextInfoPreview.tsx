@@ -1,4 +1,4 @@
-import type { ContextualInfo } from "@businessnjgovnavigator/shared/types";
+import type { ContextualInfo } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { ContextInfoElement } from "@/components/ContextInfoElement";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

@@ -1,14 +1,14 @@
-import { emptyTaxClearanceCertificateData } from "@businessnjgovnavigator/shared";
+import { emptyTaxClearanceCertificateData } from "@businessnjgov/shared";
 import {
   emptyFormationAddressData,
   type FormationAddress,
-} from "@businessnjgovnavigator/shared/formationData";
-import { emptyProfileData, type ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import type { TaxClearanceCertificateData } from "@businessnjgovnavigator/shared/taxClearanceCertificate";
+} from "@businessnjgov/shared/formationData";
+import { emptyProfileData, type ProfileData } from "@businessnjgov/shared/profileData";
+import type { TaxClearanceCertificateData } from "@businessnjgov/shared/taxClearanceCertificate";
 import type {
   AnytimeActionLicenseReinstatement,
   AnytimeActionTask,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { type Dispatch, type ReactElement, type SetStateAction, useState } from "react";
 import { Heading } from "@/components/njwds-extended/Heading";
 import { getInitialData } from "@/components/tasks/anytime-action/tax-clearance-certificate/helpers";

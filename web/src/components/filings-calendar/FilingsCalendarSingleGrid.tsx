@@ -7,12 +7,12 @@ import {
   parseDateWithFormat,
   type TaxFilingCalendarEvent,
   type XrayRegistrationCalendarEvent,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import type {
   LicenseEventType,
   OperateReference,
   XrayRenewalCalendarEventType,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { type ReactElement, type ReactNode, useState } from "react";
 import { CalendarEventItem } from "@/components/filings-calendar/CalendarEventItem";
 import { LicenseEvent } from "@/components/filings-calendar/LicenseEvent";

@@ -1,5 +1,5 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
-import type { TaskWithLicenseTaskId } from "@businessnjgovnavigator/shared/types";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
+import type { TaskWithLicenseTaskId } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { PassengerTransportCdl } from "@/components/tasks/passenger-transport-cdl/PassengerTransportCdl";
 import { getPreviewSlug, type PreviewProps } from "@/lib/cms/helpers/previewHelpers";

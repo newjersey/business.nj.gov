@@ -1,5 +1,5 @@
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
-import type { ActionTile } from "@businessnjgovnavigator/shared/types";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
+import type { ActionTile } from "@businessnjgov/shared/types";
 import { useRouter } from "next/compat/router";
 import type { ReactElement } from "react";
 import { LandingPageActionTile } from "@/components/LandingPageActionTile";

@@ -1,8 +1,5 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
-import {
-  generateBusiness,
-  generateCigaretteLicenseData,
-} from "@businessnjgovnavigator/shared/test";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
+import { generateBusiness, generateCigaretteLicenseData } from "@businessnjgov/shared/test";
 import type { ReactElement } from "react";
 import { ConfirmationPage } from "@/components/tasks/cigarette-license/Confirmation";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

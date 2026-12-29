@@ -1,5 +1,5 @@
-import { randomInt } from "@businessnjgovnavigator/shared/intHelpers";
-import { generateProfileData } from "@businessnjgovnavigator/shared/test";
+import { randomInt } from "@businessnjgov/shared/intHelpers";
+import { generateProfileData } from "@businessnjgov/shared/test";
 import { fireEvent, screen, within } from "@testing-library/react";
 import { IndustryDropdown } from "@/components/data-fields/IndustryDropdown";
 import { WithStatefulProfileData } from "@/test/mock/withStatefulProfileData";

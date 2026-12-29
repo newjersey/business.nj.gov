@@ -1,4 +1,4 @@
-import type { ProfileData } from "@businessnjgovnavigator/shared/";
+import type { ProfileData } from "@businessnjgov/shared/";
 import { type ReactElement, type ReactNode, useEffect, useState } from "react";
 import {
   createDataFormErrorMap,

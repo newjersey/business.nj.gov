@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { render, screen } from "@testing-library/react";
 import { applyTheme } from "@/lib/cms/helpers/applyTheme";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

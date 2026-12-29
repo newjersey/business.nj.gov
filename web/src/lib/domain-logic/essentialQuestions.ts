@@ -3,8 +3,8 @@ import {
   type Industry,
   type IndustrySpecificData,
   LookupIndustryById,
-} from "@businessnjgovnavigator/shared";
-import type { ProfileContentField } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import type { ProfileContentField } from "@businessnjgov/shared/types";
 
 export const getResetIndustrySpecificData = (
   industryId: string | undefined,
