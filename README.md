@@ -276,10 +276,10 @@ job and deploy to the development environment for commits to the main branch.
 
 ## My Account frontend deep-dive
 
-The frontend code lives in `./web`.
+The frontend code lives in `packages/navigator-frontend/`.
 
 When running locally, `packages/navigator-frontend/scripts/start-web.sh` executes `pnpm run dev` for
-local hot-refreshing of Next.js. The `web` production build runs `next build`
+local hot-refreshing of Next.js. The frontend production build runs `next build`
 and generates a sitemap. Next.js is configured for standalone output, which is
 packaged into the My Account Docker image.
 
