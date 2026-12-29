@@ -1,6 +1,8 @@
 ---
 notesMd: https://docs.google.com/document/d/1nQqUnYjcXEgTAM_V99lvujz4hP4QxOGnyb8qagP5W8M/edit
-filename: cosmetology-reinstatement-reactivation
+id: cosmetology-reinstatement-reactivation
+category:
+  - reactivate-my-expired-permit-license-or-registration
 name: Reinstate or Reactivate Your Cosmetology License
 industryIds: []
 sectorIds: []
