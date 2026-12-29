@@ -1,6 +1,6 @@
 ## CDK Infrastructure Overview
 
-The CDK project for the backend lives in `api/cdk`. It defines application-level AWS infrastructure including:
+The CDK project lives in `packages/infrastructure`. It defines application-level AWS infrastructure for the backend and public site, including:
 
 - Lambda functions
 - API Gateway

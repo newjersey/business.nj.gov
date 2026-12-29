@@ -1,9 +1,9 @@
 packages:
   - api
-  - api/cdk
   - content
   - packages/content-types
   - packages/email-templates
+  - packages/infrastructure
   - packages/static-site
   - shared
   - web

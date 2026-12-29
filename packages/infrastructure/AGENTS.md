@@ -1,4 +1,4 @@
-# api/cdk/
+# packages/infrastructure/
 
 AWS CDK infrastructure for the backend. This workspace defines application-level
 AWS resources, including Lambda, API Gateway, DynamoDB wiring, IAM, storage, and
@@ -17,13 +17,13 @@ pnpm run cdk diff
 From the repo root, use the workspace name:
 
 ```bash
-pnpm --filter @businessnjgovnavigator/api-cdk run cdk synth
-pnpm --filter @businessnjgovnavigator/api-cdk run cdk diff
+pnpm --filter @businessnjgov/infrastructure run cdk synth
+pnpm --filter @businessnjgov/infrastructure run cdk diff
 ```
 
 ## Boundaries
 
-- CDK lives in `api/cdk`; backend Lambda implementation lives in `api/src`.
+- CDK lives in `packages/infrastructure`; backend Lambda implementation lives in `api/src`.
 - Some foundational infrastructure remains in Terraform. Do not move existing
   production DynamoDB tables, shared CloudWatch resources, DNS, Cognito,
   Amplify, KMS, or selected SSM ownership into CDK without an explicit

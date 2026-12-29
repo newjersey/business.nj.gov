@@ -5,7 +5,12 @@ import sharedConfig from "./jest.shared";
 /** @type {import('jest').Config} */
 export default {
   ...sharedConfig,
-  projects: ["<rootDir>/api", "<rootDir>/api/cdk", "<rootDir>/shared", "<rootDir>/web"],
+  projects: [
+    "<rootDir>/api",
+    "<rootDir>/packages/infrastructure",
+    "<rootDir>/shared",
+    "<rootDir>/web",
+  ],
   reporters: [
     "default",
     [

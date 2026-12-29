@@ -15,9 +15,9 @@ Default `Innov-Prod` to `prod`. Require `--stage` for `content` and `testing`.
 
 ## Repository discovery
 
-- API monitoring definitions: `api/cdk/lib/monitoringStack.ts`
-- Static-site monitoring definitions: `api/cdk/lib/staticSiteMonitoring.ts`
-- CDK stacks and resource names: `api/cdk/lib/`
+- API monitoring definitions: `packages/infrastructure/lib/monitoringStack.ts`
+- Static-site monitoring definitions: `packages/infrastructure/lib/staticSiteMonitoring.ts`
+- CDK stacks and resource names: `packages/infrastructure/lib/`
 - API handlers, clients, and log emitters: `api/src/`
 - Static-site application and logging: `packages/static-site/`
 - Frontend request behavior: `web/src/`

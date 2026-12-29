@@ -1,3 +1,4 @@
+import path from "node:path";
 import * as cdk from "aws-cdk-lib";
 import * as dotenv from "dotenv";
 import { ApiPrivateEndpointStack } from "../lib/apiPrivateEndpointStack";
@@ -27,7 +28,7 @@ import { StaticSiteRepositoryStack } from "../lib/staticSiteRepositoryStack";
 import { StaticSiteServiceStack } from "../lib/staticSiteServiceStack";
 import { StorageStack } from "../lib/storageStack";
 
-dotenv.config({ path: "../.env" });
+dotenv.config({ path: path.join(__dirname, "../../../api/.env") });
 
 const app = new cdk.App();
 const region = "us-east-1";

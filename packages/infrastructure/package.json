@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "name": "@businessnjgovnavigator/api-cdk",
+  "name": "@businessnjgov/infrastructure",
   "private": true,
   "license": "MIT",
   "scripts": {
@@ -27,6 +27,8 @@
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "dependencies": {
-    "constructs": "10.8.1"
+    "@businessnjgovnavigator/api": "workspace:*",
+    "constructs": "10.8.1",
+    "dotenv": "18.0.10"
   }
 }

@@ -4,7 +4,7 @@ Add a new API feature flag to all relevant configuration files.
 
 Edits:
   api/.env-template
-  api/cdk/lib/lambdaStack.ts          (Lambda runtime env vars)
+  packages/infrastructure/lib/lambdaStack.ts (Lambda runtime env vars)
   .github/workflows/build-and-test.yml
   .github/workflows/deploy-dev-environment.yml
   .github/workflows/deploy-staging-environment.yml
@@ -98,7 +98,7 @@ def transform_api_env_template(flag: str, content: str) -> str:
 
 def transform_lambda_stack(flag: str, content: str) -> str:
     """
-    Add two entries to api/cdk/lib/lambdaStack.ts:
+    Add two entries to packages/infrastructure/lib/lambdaStack.ts:
       1. A const that reads the env var:  const featureX = process.env.FEATURE_X || "";
       2. An environment object entry:     FEATURE_X: featureX,
 
@@ -132,7 +132,7 @@ def build_api_edits(flag: str, ci_value: str) -> list[FileEdit]:
             transform=partial(transform_api_env_template, flag),
         ),
         FileEdit(
-            path=ROOT / "api" / "cdk" / "lib" / "lambdaStack.ts",
+            path=ROOT / "packages" / "infrastructure" / "lib" / "lambdaStack.ts",
             transform=partial(transform_lambda_stack, flag),
         ),
         *build_workflow_edits(flag, ci_value),

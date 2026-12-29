@@ -957,46 +957,6 @@ importers:
         specifier: 3.13.3
         version: 3.13.3
 
-  api/cdk:
-    dependencies:
-      constructs:
-        specifier: 10.8.1
-        version: 10.8.1
-    devDependencies:
-      '@jest/globals':
-        specifier: 30.5.2
-        version: 30.5.2(supports-color@11.0.0)
-      '@types/jest':
-        specifier: 30.0.0
-        version: 30.0.0
-      '@types/node':
-        specifier: 26.6.12
-        version: 26.6.12
-      '@typescript/native':
-        specifier: npm:typescript@7.1.2
-        version: typescript@7.1.2
-      aws-cdk:
-        specifier: 2.1152.0
-        version: 2.1152.0
-      aws-cdk-lib:
-        specifier: 2.279.0
-        version: 2.279.0(constructs@10.8.1)
-      esbuild:
-        specifier: 0.28.2
-        version: 0.28.2
-      jest:
-        specifier: 30.5.2
-        version: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@11.0.0)(ts-node@10.9.2(@swc/core@1.16.32(@swc/helpers@0.5.24))(@types/node@26.6.12)(@typescript/typescript6@6.0.2))
-      ts-node:
-        specifier: 10.9.2
-        version: 10.9.2(@swc/core@1.16.32(@swc/helpers@0.5.24))(@types/node@26.6.12)(@typescript/typescript6@6.0.2)
-      tsx:
-        specifier: 4.23.16
-        version: 4.23.16
-      typescript:
-        specifier: npm:@typescript/typescript6@6.0.2
-        version: '@typescript/typescript6@6.0.2'
-
   content:
     dependencies:
       gray-matter:
@@ -1069,6 +1029,52 @@ importers:
       tsx:
         specifier: 4.23.16
         version: 4.23.16
+
+  packages/infrastructure:
+    dependencies:
+      '@businessnjgovnavigator/api':
+        specifier: workspace:*
+        version: link:../../api
+      constructs:
+        specifier: 10.8.1
+        version: 10.8.1
+      dotenv:
+        specifier: 18.0.10
+        version: 18.0.10
+    devDependencies:
+      '@jest/globals':
+        specifier: 30.5.2
+        version: 30.5.2(supports-color@11.0.0)
+      '@types/jest':
+        specifier: 30.0.0
+        version: 30.0.0
+      '@types/node':
+        specifier: 26.6.12
+        version: 26.6.12
+      '@typescript/native':
+        specifier: npm:typescript@7.1.2
+        version: typescript@7.1.2
+      aws-cdk:
+        specifier: 2.1152.0
+        version: 2.1152.0
+      aws-cdk-lib:
+        specifier: 2.279.0
+        version: 2.279.0(constructs@10.8.1)
+      esbuild:
+        specifier: 0.28.2
+        version: 0.28.2
+      jest:
+        specifier: 30.5.2
+        version: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@11.0.0)(ts-node@10.9.2(@swc/core@1.16.32(@swc/helpers@0.5.24))(@types/node@26.6.12)(@typescript/typescript6@6.0.2))
+      ts-node:
+        specifier: 10.9.2
+        version: 10.9.2(@swc/core@1.16.32(@swc/helpers@0.5.24))(@types/node@26.6.12)(@typescript/typescript6@6.0.2)
+      tsx:
+        specifier: 4.23.16
+        version: 4.23.16
+      typescript:
+        specifier: npm:@typescript/typescript6@6.0.2
+        version: '@typescript/typescript6@6.0.2'
 
   packages/static-site:
     dependencies:
