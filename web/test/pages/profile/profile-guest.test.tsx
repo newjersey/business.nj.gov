@@ -8,8 +8,8 @@ import {
   getMergedConfig,
   type Municipality,
   OperatingPhaseId,
-} from "@businessnjgovnavigator/shared";
-import { generateOwningProfileData } from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared";
+import { generateOwningProfileData } from "@businessnjgov/shared/";
 import { fireEvent, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

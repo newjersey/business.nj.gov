@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import { useRouter } from "next/compat/router";
 import type React from "react";
 import { type ReactElement, useContext, useMemo } from "react";

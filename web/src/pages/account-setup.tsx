@@ -1,5 +1,5 @@
-import { type BusinessUser, createEmptyUser } from "@businessnjgovnavigator/shared/businessUser";
-import type { OnboardingErrors } from "@businessnjgovnavigator/shared/types";
+import { type BusinessUser, createEmptyUser } from "@businessnjgov/shared/businessUser";
+import type { OnboardingErrors } from "@businessnjgov/shared/types";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext, useEffect, useRef, useState } from "react";
 import { Content } from "@/components/Content";

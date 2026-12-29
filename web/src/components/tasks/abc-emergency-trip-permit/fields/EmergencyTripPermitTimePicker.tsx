@@ -1,4 +1,4 @@
-import type { EmergencyTripPermitUserEnteredFieldNames } from "@businessnjgovnavigator/shared";
+import type { EmergencyTripPermitUserEnteredFieldNames } from "@businessnjgov/shared";
 import { Autocomplete, FormHelperText, TextField } from "@mui/material";
 import dayjs from "dayjs";
 import timezone from "dayjs/plugin/timezone";

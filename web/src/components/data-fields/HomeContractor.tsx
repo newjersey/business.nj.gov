@@ -1,4 +1,4 @@
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import { type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";
 import { ProfileDataContext } from "@/contexts/profileDataContext";

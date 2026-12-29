@@ -2,8 +2,8 @@ import {
   emptyFormationAddressData,
   type FormationAddress,
   type Municipality,
-} from "@businessnjgovnavigator/shared/";
-import { generateMunicipality } from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/";
+import { generateMunicipality } from "@businessnjgov/shared/test";
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { AddressMunicipalityDropdown } from "@/components/data-fields/address/AddressMunicipalityDropdown";
 import { generateAddress } from "@/test/factories";

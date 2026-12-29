@@ -3,9 +3,9 @@ import {
   createEmptyUserData,
   OperatingPhaseId,
   type ProfileData,
-} from "@businessnjgovnavigator/shared";
-import { loadAllFundings } from "@businessnjgovnavigator/shared/static";
-import type { Funding } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { loadAllFundings } from "@businessnjgov/shared/static";
+import type { Funding } from "@businessnjgov/shared/types";
 import { FormControl, FormControlLabel, Radio, RadioGroup } from "@mui/material";
 import type { GetStaticPropsResult } from "next";
 import { useRouter } from "next/compat/router";

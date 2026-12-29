@@ -2,16 +2,16 @@ import {
   type Business,
   generateBusiness,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared";
-import { OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { generatePreferences, generateProfileData } from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared";
+import { OperatingPhaseId } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generatePreferences, generateProfileData } from "@businessnjgov/shared/test";
 import type {
   Certification,
   Funding,
   RoadmapDisplayContent,
   SidebarCardContent,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { SidebarCardsContainer } from "@/components/dashboard/SidebarCardsContainer";

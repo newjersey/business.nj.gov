@@ -1,4 +1,4 @@
-import { LookupLegalStructureById } from "@businessnjgovnavigator/shared/legalStructure";
+import { LookupLegalStructureById } from "@businessnjgov/shared/legalStructure";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";
 import { useConfig } from "@/lib/data-hooks/useConfig";

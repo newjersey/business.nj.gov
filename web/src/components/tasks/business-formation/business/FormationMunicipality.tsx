@@ -1,4 +1,4 @@
-import type { Municipality } from "@businessnjgovnavigator/shared/";
+import type { Municipality } from "@businessnjgov/shared/";
 import { type ReactElement, useContext } from "react";
 import { MunicipalityDropdown } from "@/components/data-fields/MunicipalityDropdown";
 import { BusinessFormationContext } from "@/contexts/businessFormationContext";

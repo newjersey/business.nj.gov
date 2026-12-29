@@ -1,4 +1,4 @@
-import { generateProfileData } from "@businessnjgovnavigator/shared";
+import { generateProfileData } from "@businessnjgov/shared";
 import { render } from "@testing-library/react";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";
 import { ROUTES } from "@/lib/domain-logic/routes";

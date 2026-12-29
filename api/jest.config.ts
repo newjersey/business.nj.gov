@@ -16,12 +16,12 @@ export default {
   setupFiles: ["<rootDir>/test/setupFile.ts"],
   setupFilesAfterEnv: [
     "<rootDir>/test/setupJestDynalite.ts",
-    "<rootDir>/../shared/src/test/setupRandomSeed.ts",
+    "<rootDir>/../packages/shared/src/test/setupRandomSeed.ts",
   ],
 
   moduleNameMapper: {
     "\\.(html|txt)$": "<rootDir>/test/jestRawLoader.js",
-    "@shared/(.*)": "<rootDir>/../shared/src/$1",
+    "@shared/(.*)": "<rootDir>/../packages/shared/src/$1",
     "@domain/(.*)": "<rootDir>/src/domain/$1",
     "@db/(.*)": "<rootDir>/src/db/$1",
     "@client/(.*)": "<rootDir>/src/client/$1",

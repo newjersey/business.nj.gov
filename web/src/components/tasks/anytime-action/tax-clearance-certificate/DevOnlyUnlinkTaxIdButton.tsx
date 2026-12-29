@@ -1,7 +1,7 @@
 import type {
   TaxClearanceCertificateResponseErrorType,
   UnlinkTaxIdResponse,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import type { ReactElement } from "react";
 import { PrimaryButton } from "@/components/njwds-extended/PrimaryButton";
 import * as api from "@/lib/api-client/apiClient";

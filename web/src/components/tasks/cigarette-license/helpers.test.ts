@@ -4,7 +4,7 @@ import {
   generateProfileData,
   generateUser,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import {
   getInitialData,
   isAnyRequiredFieldEmpty,

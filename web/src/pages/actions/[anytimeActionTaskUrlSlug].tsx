@@ -2,8 +2,8 @@ import {
   type AnytimeActionTaskUrlSlugParameter,
   loadAllAnytimeActionTaskUrlSlugs,
   loadAnytimeActionTaskByUrlSlug,
-} from "@businessnjgovnavigator/shared/static";
-import type { AnytimeActionTask } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/static";
+import type { AnytimeActionTask } from "@businessnjgov/shared/types";
 import type { GetStaticPathsResult, GetStaticPropsResult } from "next";
 import type { ReactElement } from "react";
 import { PageSkeleton } from "@/components/njwds-layout/PageSkeleton";

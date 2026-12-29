@@ -1,6 +1,6 @@
-import type { Municipality } from "@businessnjgovnavigator/shared";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
-import type { FormContextFieldProps } from "@businessnjgovnavigator/shared/types";
+import type { Municipality } from "@businessnjgov/shared";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
+import type { FormContextFieldProps } from "@businessnjgov/shared/types";
 import { type FocusEvent, type ReactElement, useContext } from "react";
 import { MunicipalityDropdown } from "@/components/data-fields/MunicipalityDropdown";
 import { DataFormErrorMapContext } from "@/contexts/dataFormErrorMapContext";

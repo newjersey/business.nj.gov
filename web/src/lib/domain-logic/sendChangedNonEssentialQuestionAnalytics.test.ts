@@ -1,5 +1,5 @@
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import { generateProfileData } from "@businessnjgovnavigator/shared/test/factories";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
+import { generateProfileData } from "@businessnjgov/shared/test/factories";
 import { getNonEssentialQuestionText } from "@/lib/domain-logic/getNonEssentialQuestionText";
 import { sendChangedNonEssentialQuestionAnalytics } from "@/lib/domain-logic/sendChangedNonEssentialQuestionAnalytics";
 import analytics from "@/lib/utils/analytics";

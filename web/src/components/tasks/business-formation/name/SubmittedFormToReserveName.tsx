@@ -1,4 +1,4 @@
-import type { HowToProceedOptions } from "@businessnjgovnavigator/shared/formationData";
+import type { HowToProceedOptions } from "@businessnjgov/shared/formationData";
 import { FormControl, FormControlLabel, Radio, RadioGroup } from "@mui/material";
 import { type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";

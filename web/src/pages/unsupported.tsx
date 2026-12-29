@@ -1,4 +1,4 @@
-import { getBusinessById } from "@businessnjgovnavigator/shared/domain-logic/getBusinessById";
+import { getBusinessById } from "@businessnjgov/shared/domain-logic/getBusinessById";
 import { useRouter } from "next/compat/router";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";

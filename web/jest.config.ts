@@ -61,7 +61,7 @@ export default {
   setupFilesAfterEnv: [
     "<rootDir>/test/setupJestDom.ts",
     "./setupTests.js",
-    "<rootDir>/../shared/src/test/setupRandomSeed.ts",
+    "<rootDir>/../packages/shared/src/test/setupRandomSeed.ts",
   ],
   testEnvironment: "<rootDir>/test/customJsdomEnvironment.ts",
   modulePathIgnorePatterns: ["<rootDir>/.next/"],
@@ -77,7 +77,7 @@ export default {
     "@/test/(.*)": "<rootDir>/test/$1",
     "@/pages/(.*)": "<rootDir>/src/pages/$1",
     "@/styles/(.*)": "<rootDir>/src/styles/$1",
-    "@businessnjgovnavigator/shared/(.*)": "<rootDir>/../shared/lib/shared/src/$1",
+    "@businessnjgov/shared/(.*)": "<rootDir>/../packages/shared/lib/shared/src/$1",
     "@businessnjgov/content/(.*)": "<rootDir>/../packages/content/src/$1",
   },
   transformIgnorePatterns: [`/node_modules/(?!(${esmModulePattern}))`],

@@ -1,7 +1,7 @@
 import {
   type EmergencyTripPermitApplicationInfo,
   generateNewEmergencyTripPermitData,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import type React from "react";
 import { createContext, type FormEvent } from "react";
 

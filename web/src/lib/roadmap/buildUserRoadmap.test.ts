@@ -6,14 +6,14 @@ import {
   getIndustries,
   LegalStructures,
   randomElementFromArray,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import * as fetchMunicipalityById from "@businessnjgovnavigator/shared/domain-logic/fetchMunicipalityById";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import * as fetchMunicipalityById from "@businessnjgov/shared/domain-logic/fetchMunicipalityById";
 import {
   createEmptyProfileData,
   emptyIndustrySpecificData,
   type ProfileData,
-} from "@businessnjgovnavigator/shared/profileData";
+} from "@businessnjgov/shared/profileData";
 import * as getNonEssentialAddOnModule from "@/lib/domain-logic/getNonEssentialQuestionAddOn";
 import { buildUserRoadmap } from "@/lib/roadmap/buildUserRoadmap";
 import * as roadmapBuilderModule from "@/lib/roadmap/roadmapBuilder";
@@ -33,9 +33,9 @@ const mockGetNonEssentialQuestionAddOnWhenNo = (
   getNonEssentialAddOnModule as jest.Mocked<typeof getNonEssentialAddOnModule>
 ).getNonEssentialQuestionAddOnWhenNo;
 
-jest.mock("../../../../shared/lib/packages/content/lib/industry.json", () => ({
+jest.mock("../../../../packages/shared/lib/content/lib/industry.json", () => ({
   industries: [
-    ...jest.requireActual("../../../../shared/lib/packages/content/lib/industry.json").industries,
+    ...jest.requireActual("../../../../packages/shared/lib/content/lib/industry.json").industries,
     {
       id: "non-essential-question-industry",
       name: "Non Essential Question Industry",
@@ -51,7 +51,7 @@ jest.mock("../../../../shared/lib/packages/content/lib/industry.json", () => ({
 }));
 
 jest.mock("@/lib/roadmap/roadmapBuilder", () => ({ buildRoadmap: jest.fn() }));
-jest.mock("@businessnjgovnavigator/shared/domain-logic/fetchMunicipalityById", () => ({
+jest.mock("@businessnjgov/shared/domain-logic/fetchMunicipalityById", () => ({
   fetchMunicipalityById: jest.fn(),
 }));
 

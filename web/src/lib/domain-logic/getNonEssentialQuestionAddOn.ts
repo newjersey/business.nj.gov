@@ -1,5 +1,5 @@
 import NonEssentialQuestions from "@businessnjgov/content/roadmaps/nonEssentialQuestions.json";
-import type { NonEssentialQuestion } from "@businessnjgovnavigator/shared/types";
+import type { NonEssentialQuestion } from "@businessnjgov/shared/types";
 
 const getNonEssentialQuestion = (essentialQuestionId: string): NonEssentialQuestion | undefined => {
   return NonEssentialQuestions.nonEssentialQuestionsArray.find(

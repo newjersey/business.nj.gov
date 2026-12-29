@@ -5,9 +5,9 @@ import {
   generateTaxFilingData,
   generateUserDataForBusiness,
   randomInt,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { Task } from "@businessnjgov/shared/types";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import type { ReactElement, ReactNode } from "react";

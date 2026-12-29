@@ -22,7 +22,7 @@ COPY packages/email-templates/package.json ./packages/email-templates/
 COPY packages/content/package.json ./packages/content/
 COPY packages/content-types/package.json ./packages/content-types/
 COPY packages/static-site/package.json ./packages/static-site/
-COPY shared/package.json ./shared/
+COPY packages/shared/package.json ./packages/shared/
 COPY web/package.json ./web/
 
 RUN pnpm --filter @businessnjgovnavigator/api... install --frozen-lockfile --network-concurrency=4 --child-concurrency=2

@@ -1,5 +1,5 @@
-import type { Business } from "@businessnjgovnavigator/shared/";
-import type { Roadmap, Task } from "@businessnjgovnavigator/shared/types";
+import type { Business } from "@businessnjgov/shared/";
+import type { Roadmap, Task } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { TaskElement } from "@/components/TaskElement";
 import { UnlockedBy } from "@/components/tasks/UnlockedBy";

@@ -1,4 +1,4 @@
-import type { EmergencyTripPermitUserEnteredFieldNames } from "@businessnjgovnavigator/shared";
+import type { EmergencyTripPermitUserEnteredFieldNames } from "@businessnjgov/shared";
 import { type ReactElement, useContext } from "react";
 import { GenericTextField, type GenericTextFieldProps } from "@/components/GenericTextField";
 import { ModifiedContent } from "@/components/ModifiedContent";

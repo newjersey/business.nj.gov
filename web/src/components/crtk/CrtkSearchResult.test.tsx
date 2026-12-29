@@ -1,8 +1,4 @@
-import {
-  ConfigContext,
-  type ConfigType,
-  getMergedConfig,
-} from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext, type ConfigType, getMergedConfig } from "@businessnjgov/shared/contexts";
 import { screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { CrtkSearchResult } from "@/components/crtk/CrtkSearchResult";

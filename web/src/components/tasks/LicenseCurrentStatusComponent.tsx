@@ -1,11 +1,11 @@
-import { parseDateWithFormat } from "@businessnjgovnavigator/shared/dateHelpers";
-import { defaultDateFormat } from "@businessnjgovnavigator/shared/defaultConstants";
+import { parseDateWithFormat } from "@businessnjgov/shared/dateHelpers";
+import { defaultDateFormat } from "@businessnjgov/shared/defaultConstants";
 import {
   type LicenseData,
   type LicenseName,
   type LicenseStatusItem,
   licenseSearchDateFormat,
-} from "@businessnjgovnavigator/shared/license";
+} from "@businessnjgov/shared/license";
 import { Accordion, AccordionDetails, AccordionSummary } from "@mui/material";
 import type { ReactElement } from "react";
 import { ChecklistTag } from "@/components/ChecklistTag";

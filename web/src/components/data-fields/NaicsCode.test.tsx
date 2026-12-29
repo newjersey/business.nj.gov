@@ -5,9 +5,9 @@ import {
   generateTaxFilingData,
   generateUserDataForBusiness,
   type TaxFilingState,
-} from "@businessnjgovnavigator/shared";
-import { generateOwningProfileData, OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { generateOwningProfileData, OperatingPhaseId } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { render, screen } from "@testing-library/react";
 import { NaicsCode } from "@/components/data-fields/NaicsCode";

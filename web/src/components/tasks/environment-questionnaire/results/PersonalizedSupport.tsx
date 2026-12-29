@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { validateEmail } from "@businessnjgovnavigator/shared/stringHelpers";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { validateEmail } from "@businessnjgov/shared/stringHelpers";
 import { InputLabel } from "@mui/material";
 import { type ReactElement, useContext, useState } from "react";
 import { GenericTextField } from "@/components/GenericTextField";

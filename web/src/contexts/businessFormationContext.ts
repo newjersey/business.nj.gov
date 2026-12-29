@@ -4,11 +4,11 @@ import {
   type FormationFormData,
   type InputFile,
   type NameAvailability,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import {
   createEmptyDbaDisplayContent,
   type FormationDbaContent,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { createContext } from "react";
 
 interface BusinessFormationState {

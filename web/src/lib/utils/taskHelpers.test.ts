@@ -3,7 +3,7 @@ import {
   generateFormationData,
   generateFormationFormData,
   generateProfileData,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { shouldLockBusinessAddress } from "@/lib/utils/taskHelpers";
 
 describe("shouldLockBusinessAddress", () => {

@@ -1,4 +1,4 @@
-import type { EmployerRatesResponse } from "@businessnjgovnavigator/shared/employerRates";
+import type { EmployerRatesResponse } from "@businessnjgov/shared/employerRates";
 import { type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";
 import { DolEin } from "@/components/data-fields/DolEin";

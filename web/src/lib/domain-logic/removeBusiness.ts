@@ -1,4 +1,4 @@
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+import type { UserData } from "@businessnjgov/shared/userData";
 
 const removeKey = (key: string, { [key]: _, ...rest }) => rest;
 

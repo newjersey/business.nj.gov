@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { MediaArea } from "@businessnjgovnavigator/shared/environment";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { MediaArea } from "@businessnjgov/shared/environment";
 import { type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";
 import { LargeCallout } from "@/components/njwds-extended/callout/LargeCallout";

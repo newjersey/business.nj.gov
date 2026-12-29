@@ -1,8 +1,8 @@
-import { generateUserData } from "@businessnjgovnavigator/shared";
+import { generateUserData } from "@businessnjgov/shared";
 import {
   generateElevatorSafetyRegistration,
   generateElevatorSafetyRegistrationSummary,
-} from "@businessnjgovnavigator/shared/elevatorSafety";
+} from "@businessnjgov/shared/elevatorSafety";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { ElevatorRegistrationTask } from "@/components/tasks/ElevatorRegistrationTask";

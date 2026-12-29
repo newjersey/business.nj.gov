@@ -1,5 +1,5 @@
-import type { TaxClearanceCertificateResponseErrorType } from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import type { TaxClearanceCertificateResponseErrorType } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { fireEvent, screen } from "@testing-library/react";
 import { AnytimeActionTaxClearanceCertificateAlert } from "@/components/tasks/anytime-action/tax-clearance-certificate/AnytimeActionTaxClearanceCertificateAlert";
 import analytics from "@/lib/utils/analytics";

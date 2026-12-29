@@ -2,13 +2,13 @@ import {
   type CigaretteLicenseData,
   emptyCigaretteLicenseData,
   type SubmissionError,
-} from "@businessnjgovnavigator/shared/cigaretteLicense";
+} from "@businessnjgov/shared/cigaretteLicense";
 import {
   emptyFormationAddressData,
   type FormationAddress,
-} from "@businessnjgovnavigator/shared/formationData";
-import { emptyProfileData, type ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import type { StepperStep, Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/formationData";
+import { emptyProfileData, type ProfileData } from "@businessnjgov/shared/profileData";
+import type { StepperStep, Task } from "@businessnjgov/shared/types";
 import { useRouter } from "next/compat/router";
 import {
   type Dispatch,

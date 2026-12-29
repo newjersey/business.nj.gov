@@ -26,7 +26,7 @@ COPY packages/email-templates/package.json packages/email-templates/package.json
 COPY packages/content/package.json packages/content/package.json
 COPY packages/content-types/package.json packages/content-types/package.json
 COPY packages/static-site/package.json packages/static-site/package.json
-COPY shared/package.json shared/package.json
+COPY packages/shared/package.json packages/shared/package.json
 COPY web/package.json web/package.json
 COPY packages/content-types packages/content-types
 COPY packages/static-site packages/static-site

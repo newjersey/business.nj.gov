@@ -1,3 +1,4 @@
+import { type FormationFormData, randomElementFromArray, randomInt } from "@businessnjgov/shared/";
 import {
   generateFormationMember,
   generateFormationSigner,
@@ -6,11 +7,6 @@ import {
 import { completeBusinessStructureTask } from "@businessnjgovnavigator/cypress/support/helpers/helpers";
 import { completeNewBusinessOnboarding } from "@businessnjgovnavigator/cypress/support/helpers/helpers-onboarding";
 import type { AdditionalFormation } from "@businessnjgovnavigator/cypress/support/types";
-import {
-  type FormationFormData,
-  randomElementFromArray,
-  randomInt,
-} from "@businessnjgovnavigator/shared/";
 import { onAddressModal } from "cypress/support/page_objects/addressModal";
 import { onBusinessFormationPage } from "cypress/support/page_objects/businessFormationPage";
 import { onDashboardPage } from "cypress/support/page_objects/dashboardPage";

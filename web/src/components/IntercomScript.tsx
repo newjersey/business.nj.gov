@@ -1,6 +1,6 @@
-import type { BusinessUser } from "@businessnjgovnavigator/shared/businessUser";
-import type { OperatingPhaseId } from "@businessnjgovnavigator/shared/operatingPhase";
-import type { BusinessPersona } from "@businessnjgovnavigator/shared/profileData";
+import type { BusinessUser } from "@businessnjgov/shared/businessUser";
+import type { OperatingPhaseId } from "@businessnjgov/shared/operatingPhase";
+import type { BusinessPersona } from "@businessnjgov/shared/profileData";
 
 import Script from "next/script";
 import { type ReactElement, useEffect } from "react";

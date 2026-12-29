@@ -1,8 +1,5 @@
-import { cmsCollections } from "@businessnjgovnavigator/shared/lib/search/cmsCollections";
-import type {
-  GroupedConfigMatch,
-  Match,
-} from "@businessnjgovnavigator/shared/lib/search/typesForSearch";
+import { cmsCollections } from "@businessnjgov/shared/lib/search/cmsCollections";
+import type { GroupedConfigMatch, Match } from "@businessnjgov/shared/lib/search/typesForSearch";
 import { Accordion, AccordionDetails, AccordionSummary } from "@mui/material";
 import { type ReactElement, useEffect, useState } from "react";
 import { Icon } from "@/components/njwds/Icon";

@@ -1,4 +1,4 @@
-import { getCurrentDate, parseDate } from "@businessnjgovnavigator/shared";
+import { getCurrentDate, parseDate } from "@businessnjgov/shared";
 import { type ReactElement, useContext, useState } from "react";
 import { Content } from "@/components/Content";
 import { TaxAccess } from "@/components/filings-calendar/tax-access/TaxAccess";

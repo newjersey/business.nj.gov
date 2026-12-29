@@ -1,4 +1,4 @@
-import { FieldStateActionKind } from "@businessnjgovnavigator/shared/types";
+import { FieldStateActionKind } from "@businessnjgov/shared/types";
 import { render, screen } from "@testing-library/react";
 import { type ReactElement, useState } from "react";
 import {

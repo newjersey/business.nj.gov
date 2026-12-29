@@ -1,9 +1,9 @@
-import { RemoteWorkerBusinessTypeIds } from "@businessnjgovnavigator/shared";
+import { RemoteWorkerBusinessTypeIds } from "@businessnjgov/shared";
 import {
   type EmployerRatesResponse,
   getCurrentDate,
   LookupOperatingPhaseById,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import { intersection } from "lodash";
 import { type ReactElement, useContext, useState } from "react";
 import { Content } from "@/components/Content";

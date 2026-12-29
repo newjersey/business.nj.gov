@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@businessnjgov/content-types": "workspace:*",
-    "@businessnjgovnavigator/shared": "workspace:*",
+    "@businessnjgov/shared": "workspace:*",
     "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.1.2",
     "@vitest/coverage-v8": "5.1.2",

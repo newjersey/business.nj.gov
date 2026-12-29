@@ -13,9 +13,9 @@ import {
   type ProfileData,
   type PublicFilingLegalType,
   randomInt,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { getCurrentDate } from "@businessnjgovnavigator/shared/dateHelpers";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { getCurrentDate } from "@businessnjgov/shared/dateHelpers";
 import type * as materialUi from "@mui/material";
 import { fireEvent, screen, within } from "@testing-library/react";
 import { generateFormationDbaContent } from "@/test/factories";

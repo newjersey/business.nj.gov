@@ -3,9 +3,9 @@ import {
   generateBusiness,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { Task } from "@businessnjgov/shared/types";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { EinTask } from "@/components/tasks/EinTask";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

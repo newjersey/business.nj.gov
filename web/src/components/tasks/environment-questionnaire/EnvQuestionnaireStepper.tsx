@@ -4,7 +4,7 @@ import type {
   QuestionnaireConfig,
   QuestionnaireData,
   QuestionnaireFieldIds,
-} from "@businessnjgovnavigator/shared/environment";
+} from "@businessnjgov/shared/environment";
 import {
   Checkbox,
   FormControl,

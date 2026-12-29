@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import { useMemo } from "react";
 import { useRoadmap } from "@/lib/data-hooks/useRoadmap";
 import { getTaskFromRoadmap } from "@/lib/utils/roadmap-helpers";

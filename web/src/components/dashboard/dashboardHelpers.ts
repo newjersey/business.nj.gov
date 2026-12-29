@@ -1,13 +1,13 @@
-import type { Business } from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import type { Business } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   isDomesticEmployerBusiness,
   isNexusBusiness,
   isRemoteWorkerOrSellerBusiness,
   isStartingBusiness,
-} from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
-import { hasCompletedBusinessStructure } from "@businessnjgovnavigator/shared/domain-logic/hasCompletedBusinessStructure";
-import type { ProfileTabs } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
+import { hasCompletedBusinessStructure } from "@businessnjgov/shared/domain-logic/hasCompletedBusinessStructure";
+import type { ProfileTabs } from "@businessnjgov/shared/types";
 
 export const getRoadmapHeadingText = (industryId?: string): string => {
   const Config = getMergedConfig();

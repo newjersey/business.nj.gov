@@ -2,7 +2,7 @@ import {
   type RegistrationStatus,
   registrationStatusList,
   type UserData,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import { type BrowserStorage, BrowserStorageFactory } from "@/lib/storage/BrowserStorage";
 
 export interface UserDataStorage {

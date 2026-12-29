@@ -1,4 +1,4 @@
-import { modifyCurrentBusiness, type UserData } from "@businessnjgovnavigator/shared/";
+import { modifyCurrentBusiness, type UserData } from "@businessnjgov/shared/";
 import {
   type ReactElement,
   type ReactNode,

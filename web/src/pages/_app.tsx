@@ -1,12 +1,8 @@
 // organize-imports-ignore
 
-import type {
-  BusinessPersona,
-  OperatingPhaseId,
-  RegistrationStatus,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { ContextualInfo, Roadmap, UserDataError } from "@businessnjgovnavigator/shared/types";
+import type { BusinessPersona, OperatingPhaseId, RegistrationStatus } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { ContextualInfo, Roadmap, UserDataError } from "@businessnjgov/shared/types";
 import { StyledEngineProvider, ThemeProvider } from "@mui/material";
 import { NeedsAccountModal } from "@/components/auth/NeedsAccountModal";
 import { RegistrationStatusSnackbar } from "@/components/auth/RegistrationStatusSnackbar";

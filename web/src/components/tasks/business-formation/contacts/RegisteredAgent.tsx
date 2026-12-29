@@ -1,4 +1,4 @@
-import type { FormationFields } from "@businessnjgovnavigator/shared/formationData";
+import type { FormationFields } from "@businessnjgov/shared/formationData";
 import { Checkbox, FormControl, FormControlLabel, Radio, RadioGroup } from "@mui/material";
 import type React from "react";
 import { type ReactElement, useContext } from "react";

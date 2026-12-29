@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { render, screen } from "@testing-library/react";
 import { NavBar } from "@/components/navbar/NavBar";
 import { NavBarVariant } from "@/components/navbar/NavBarTypes";

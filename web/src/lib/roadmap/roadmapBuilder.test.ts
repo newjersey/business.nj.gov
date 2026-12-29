@@ -1,5 +1,5 @@
 import { EOL } from "node:os";
-import type { Roadmap } from "@businessnjgovnavigator/shared/types";
+import type { Roadmap } from "@businessnjgov/shared/types";
 import { buildRoadmap } from "@/lib/roadmap/roadmapBuilder";
 
 describe("roadmapBuilder", () => {

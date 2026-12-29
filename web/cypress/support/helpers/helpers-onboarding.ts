@@ -1,3 +1,6 @@
+import { LookupIndustryById } from "@businessnjgov/shared/";
+import { getIndustries, type Industry } from "@businessnjgov/shared/lib/shared/src/industry";
+import { arrayOfSectors, LookupSectorTypeById } from "@businessnjgov/shared/lib/shared/src/sector";
 import { randomElementFromArray } from "@businessnjgovnavigator/cypress/support/helpers/helpers";
 import { updateNewBusinessProfilePage } from "@businessnjgovnavigator/cypress/support/helpers/helpers-profile";
 import { onOnboardingPage } from "@businessnjgovnavigator/cypress/support/page_objects/onboardingPage";
@@ -8,15 +11,6 @@ import type {
   Registration,
   StartingOnboardingData,
 } from "@businessnjgovnavigator/cypress/support/types";
-import { LookupIndustryById } from "@businessnjgovnavigator/shared/";
-import {
-  getIndustries,
-  type Industry,
-} from "@businessnjgovnavigator/shared/lib/shared/src/industry";
-import {
-  arrayOfSectors,
-  LookupSectorTypeById,
-} from "@businessnjgovnavigator/shared/lib/shared/src/sector";
 
 type Props = {
   isLearningBusiness?: boolean;

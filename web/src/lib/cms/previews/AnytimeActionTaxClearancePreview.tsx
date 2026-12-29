@@ -1,5 +1,5 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
-import { emptyTaxClearanceCertificateData } from "@businessnjgovnavigator/shared/taxClearanceCertificate";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
+import { emptyTaxClearanceCertificateData } from "@businessnjgov/shared/taxClearanceCertificate";
 import type { ReactElement } from "react";
 import { Heading } from "@/components/njwds-extended/Heading";
 import { AnytimeActionTaxClearanceCertificate } from "@/components/tasks/anytime-action/tax-clearance-certificate/AnytimeActionTaxClearanceCertificate";

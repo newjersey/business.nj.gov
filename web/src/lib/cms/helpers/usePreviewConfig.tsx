@@ -1,4 +1,4 @@
-import { type ConfigType, getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { type ConfigType, getMergedConfig } from "@businessnjgov/shared/contexts";
 import { merge } from "lodash";
 import { useEffect, useState } from "react";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

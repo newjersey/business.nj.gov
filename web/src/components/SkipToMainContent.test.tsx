@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { SkipToMainContent } from "@/components/SkipToMainContent";
 import analytics from "@/lib/utils/analytics";

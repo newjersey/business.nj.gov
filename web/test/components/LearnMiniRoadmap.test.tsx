@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared";
+import { getMergedConfig } from "@businessnjgov/shared";
 import { screen } from "@testing-library/react";
 import { LearnMiniRoadmap } from "@/components/roadmap/LearnMiniRoadmap";
 import { renderWithUserData } from "@/test/render/renderWithUserData";

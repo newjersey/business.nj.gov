@@ -3,7 +3,7 @@ import {
   type FormationIncorporator,
   type FormationLegalType,
   type FormationSigner,
-} from "@businessnjgovnavigator/shared/formationData";
+} from "@businessnjgov/shared/formationData";
 
 export const needsSignerTypeFunc = (legalType: FormationLegalType): boolean => {
   return BusinessSignerTypeMap[legalType].length > 1;

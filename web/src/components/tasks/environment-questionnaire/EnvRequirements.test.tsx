@@ -1,13 +1,13 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { EnvironmentData } from "@businessnjgovnavigator/shared/environment";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { EnvironmentData } from "@businessnjgov/shared/environment";
 import {
   generateBusiness,
   generateEnvironmentData,
   generateEnvironmentQuestionnaireData,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test/factories";
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test/factories";
+import type { UserData } from "@businessnjgov/shared/userData";
 import type * as materialUi from "@mui/material";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { EnvRequirements } from "@/components/tasks/environment-questionnaire/EnvRequirements";

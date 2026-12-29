@@ -2,7 +2,7 @@ import NonEssentialQuestions from "@businessnjgov/content/roadmaps/nonEssentialQ
 import Steps from "@businessnjgov/content/roadmaps/steps.json";
 import DomesticEmployerSteps from "@businessnjgov/content/roadmaps/steps-domestic-employer.json";
 import ForeignSteps from "@businessnjgov/content/roadmaps/steps-foreign.json";
-import { getIndustries, type Industry } from "@businessnjgovnavigator/shared/industry";
+import { getIndustries, type Industry } from "@businessnjgov/shared/industry";
 import {
   searchAnytimeActionLicenseReinstatements,
   searchCategories,
@@ -11,26 +11,23 @@ import {
   searchPages,
   searchRecents,
   searchTropicalStormIda,
-} from "@businessnjgovnavigator/shared/lib/search";
-import { searchAnytimeActionTasks } from "@businessnjgovnavigator/shared/lib/search/searchAnytimeActionTasks";
-import { searchBusinessFormation } from "@businessnjgovnavigator/shared/lib/search/searchBusinessFormation";
-import { searchCertifications } from "@businessnjgovnavigator/shared/lib/search/searchCertifications";
-import { searchConfig } from "@businessnjgovnavigator/shared/lib/search/searchConfig";
-import { searchContextualInfo } from "@businessnjgovnavigator/shared/lib/search/searchContextualInfo";
-import { searchFundings } from "@businessnjgovnavigator/shared/lib/search/searchFundings";
-import { searchIndustries } from "@businessnjgovnavigator/shared/lib/search/searchIndustries";
-import { searchLicenseEvents } from "@businessnjgovnavigator/shared/lib/search/searchLicenseEvents";
-import { searchNonEssentialQuestions } from "@businessnjgovnavigator/shared/lib/search/searchNonEssentialQuestions";
-import { searchXrayRenewalCalendarEvent } from "@businessnjgovnavigator/shared/lib/search/searchRenewalCalendarEvents";
-import { searchSidebarCards } from "@businessnjgovnavigator/shared/lib/search/searchSidebarCards";
-import { searchSteps } from "@businessnjgovnavigator/shared/lib/search/searchSteps";
-import { searchTasks } from "@businessnjgovnavigator/shared/lib/search/searchTasks";
-import { searchTaxFilings } from "@businessnjgovnavigator/shared/lib/search/searchTaxFilings";
-import { searchWebflowLicenses } from "@businessnjgovnavigator/shared/lib/search/searchWebflowLicenses";
-import type {
-  GroupedConfigMatch,
-  Match,
-} from "@businessnjgovnavigator/shared/lib/search/typesForSearch";
+} from "@businessnjgov/shared/lib/search";
+import { searchAnytimeActionTasks } from "@businessnjgov/shared/lib/search/searchAnytimeActionTasks";
+import { searchBusinessFormation } from "@businessnjgov/shared/lib/search/searchBusinessFormation";
+import { searchCertifications } from "@businessnjgov/shared/lib/search/searchCertifications";
+import { searchConfig } from "@businessnjgov/shared/lib/search/searchConfig";
+import { searchContextualInfo } from "@businessnjgov/shared/lib/search/searchContextualInfo";
+import { searchFundings } from "@businessnjgov/shared/lib/search/searchFundings";
+import { searchIndustries } from "@businessnjgov/shared/lib/search/searchIndustries";
+import { searchLicenseEvents } from "@businessnjgov/shared/lib/search/searchLicenseEvents";
+import { searchNonEssentialQuestions } from "@businessnjgov/shared/lib/search/searchNonEssentialQuestions";
+import { searchXrayRenewalCalendarEvent } from "@businessnjgov/shared/lib/search/searchRenewalCalendarEvents";
+import { searchSidebarCards } from "@businessnjgov/shared/lib/search/searchSidebarCards";
+import { searchSteps } from "@businessnjgov/shared/lib/search/searchSteps";
+import { searchTasks } from "@businessnjgov/shared/lib/search/searchTasks";
+import { searchTaxFilings } from "@businessnjgov/shared/lib/search/searchTaxFilings";
+import { searchWebflowLicenses } from "@businessnjgov/shared/lib/search/searchWebflowLicenses";
+import type { GroupedConfigMatch, Match } from "@businessnjgov/shared/lib/search/typesForSearch";
 import {
   loadAllAddOns,
   loadAllAnytimeActionLicenseReinstatements,
@@ -59,7 +56,7 @@ import {
   loadFormationDbaContent,
   loadRoadmapSideBarDisplayContent,
   loadXrayRenewalCalendarEvent,
-} from "@businessnjgovnavigator/shared/static";
+} from "@businessnjgov/shared/static";
 import type {
   AnytimeActionLicenseReinstatement,
   AnytimeActionTask,
@@ -86,7 +83,7 @@ import type {
   TropicalStormIdaItem,
   WebflowLicense,
   XrayRenewalCalendarEventType,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { TextField } from "@mui/material";
 import type { GetStaticPropsResult } from "next";
 import { type ChangeEvent, type KeyboardEvent, type ReactElement, useState } from "react";

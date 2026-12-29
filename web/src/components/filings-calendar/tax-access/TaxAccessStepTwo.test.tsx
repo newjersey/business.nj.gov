@@ -9,15 +9,15 @@ import {
   getCurrentDateISOString,
   OperatingPhases,
   type UserData,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateFormationData,
   generateGetFilingResponse,
   generateProfileData,
   generateTaxFilingData,
   randomLegalStructure,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { TaxAccessStepTwo } from "@/components/filings-calendar/tax-access/TaxAccessStepTwo";
 import * as api from "@/lib/api-client/apiClient";

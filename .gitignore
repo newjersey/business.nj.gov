@@ -90,7 +90,7 @@ api/.dynamodb
 # IDE settings
 .vscode/launch.json
 
-shared/lib
+packages/shared/lib
 
 tsconfig.tsbuildinfo
 aws_config_file_path.json

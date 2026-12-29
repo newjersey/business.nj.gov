@@ -21,8 +21,8 @@ import {
   getCurrentDateFormatted,
   publicFilingLegalTypes,
   randomElementFromArray,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { getFormationFieldText } from "@/components/tasks/business-formation/formationFieldContent";
 import {
   getErrorStateForFormationField,

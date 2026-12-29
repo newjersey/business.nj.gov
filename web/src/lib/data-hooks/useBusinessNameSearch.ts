@@ -1,5 +1,5 @@
-import type { NameAvailability } from "@businessnjgovnavigator/shared/";
-import type { SearchBusinessNameError } from "@businessnjgovnavigator/shared/types";
+import type { NameAvailability } from "@businessnjgov/shared/";
+import type { SearchBusinessNameError } from "@businessnjgov/shared/types";
 import { type FormEvent, useContext, useState } from "react";
 import { BusinessFormationContext } from "@/contexts/businessFormationContext";
 import * as api from "@/lib/api-client/apiClient";

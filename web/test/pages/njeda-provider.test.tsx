@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { UserDataError } from "@businessnjgovnavigator/shared/types";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { UserDataError } from "@businessnjgov/shared/types";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

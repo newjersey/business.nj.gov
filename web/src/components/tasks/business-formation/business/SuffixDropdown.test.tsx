@@ -1,9 +1,6 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type {
-  FormationFormData,
-  FormationLegalType,
-} from "@businessnjgovnavigator/shared/formationData";
-import { generateBusiness, generateFormationFormData } from "@businessnjgovnavigator/shared/test";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { FormationFormData, FormationLegalType } from "@businessnjgov/shared/formationData";
+import { generateBusiness, generateFormationFormData } from "@businessnjgov/shared/test";
 import type * as materialUi from "@mui/material";
 import { screen } from "@testing-library/react";
 import { displayContent } from "@/components/tasks/business-formation/contacts/testHelpers";

@@ -1,11 +1,7 @@
-import { generateFormationFormData, generateProfileData } from "@businessnjgovnavigator/shared/";
-import {
-  ConfigContext,
-  type ConfigType,
-  getMergedConfig,
-} from "@businessnjgovnavigator/shared/contexts";
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import { createEmptyDbaDisplayContent } from "@businessnjgovnavigator/shared/types";
+import { generateFormationFormData, generateProfileData } from "@businessnjgov/shared/";
+import { ConfigContext, type ConfigType, getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
+import { createEmptyDbaDisplayContent } from "@businessnjgov/shared/types";
 import type { Meta, StoryObj } from "@storybook/nextjs";
 import { useState } from "react";
 import { BusinessStructure } from "@/components/data-fields/BusinessStructure";

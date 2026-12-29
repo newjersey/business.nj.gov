@@ -1,5 +1,5 @@
 import crypto from "node:crypto";
-import type { PreparePaymentApiSubmission } from "@businessnjgovnavigator/shared";
+import type { PreparePaymentApiSubmission } from "@businessnjgov/shared";
 import {
   type CigaretteLicenseApiConfig,
   makeEmailConfirmationBody,

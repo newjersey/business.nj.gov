@@ -1,5 +1,5 @@
-import { generateCigaretteLicenseData } from "@businessnjgovnavigator/shared";
-import { ConfigContext, getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { generateCigaretteLicenseData } from "@businessnjgov/shared";
+import { ConfigContext, getMergedConfig } from "@businessnjgov/shared/contexts";
 import { screen } from "@testing-library/react";
 import { type ReactElement, useState } from "react";
 import { CigaretteLicenseContext } from "@/contexts/cigaretteLicenseContext";

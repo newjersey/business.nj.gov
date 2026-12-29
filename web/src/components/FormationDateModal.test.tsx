@@ -7,9 +7,9 @@ import {
   generateUserDataForBusiness,
   getCurrentDate,
   randomInt,
-} from "@businessnjgovnavigator/shared";
-import type { ProfileData } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import type { ProfileData } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { FormationDateModal } from "@/components/FormationDateModal";
 import { MunicipalitiesContext } from "@/contexts/municipalitiesContext";

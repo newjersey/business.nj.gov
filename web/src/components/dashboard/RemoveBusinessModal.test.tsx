@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { useRouter } from "next/compat/router";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

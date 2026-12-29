@@ -1,12 +1,12 @@
-import { getCurrentDateISOString } from "@businessnjgovnavigator/shared/dateHelpers";
-import type { Task, XrayRenewalCalendarEventType } from "@businessnjgovnavigator/shared/types";
+import { getCurrentDateISOString } from "@businessnjgov/shared/dateHelpers";
+import type { Task, XrayRenewalCalendarEventType } from "@businessnjgov/shared/types";
 import type {
   FacilityDetails,
   XrayData,
   XrayRegistrationStatus,
   XrayRegistrationStatusResponse,
   XraySearchError,
-} from "@businessnjgovnavigator/shared/xray";
+} from "@businessnjgov/shared/xray";
 import { Box, Tab, Tabs } from "@mui/material";
 import type React from "react";
 import { type ReactElement, type ReactNode, useEffect, useState } from "react";

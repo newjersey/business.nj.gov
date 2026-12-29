@@ -1,4 +1,4 @@
-import { arrayOfSectors } from "@businessnjgovnavigator/shared";
+import { arrayOfSectors } from "@businessnjgov/shared";
 import { setMobileViewport } from "../../support/helpers/helpers";
 import { onOnboardingPageExistingBusiness } from "../../support/page_objects/onboardingPageNew";
 

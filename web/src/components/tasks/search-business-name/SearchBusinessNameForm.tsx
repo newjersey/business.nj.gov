@@ -2,8 +2,8 @@ import {
   determineIfNexusDbaNameNeeded,
   emptyProfileData,
   type NameAvailability,
-} from "@businessnjgovnavigator/shared/";
-import type { SearchBusinessNameError } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/";
+import type { SearchBusinessNameError } from "@businessnjgov/shared/types";
 import { TextField } from "@mui/material";
 import {
   type FormEvent,

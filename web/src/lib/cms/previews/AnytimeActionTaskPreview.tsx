@@ -1,4 +1,4 @@
-import type { AnytimeActionTask } from "@businessnjgovnavigator/shared/types";
+import type { AnytimeActionTask } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { AnytimeActionSwitchComponent } from "@/components/tasks/anytime-action/AnytimeActionSwitchComponent";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

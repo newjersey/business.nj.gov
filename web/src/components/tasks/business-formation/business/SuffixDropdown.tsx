@@ -9,7 +9,7 @@ import {
   type LlpBusinessSuffix,
   type LpBusinessSuffix,
   type NonprofitBusinessSuffix,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import {
   FormControl,
   FormHelperText,

@@ -1,5 +1,5 @@
-import { convertContextualInfoMd } from "@businessnjgovnavigator/shared";
-import type { ContextualInfo } from "@businessnjgovnavigator/shared/types";
+import { convertContextualInfoMd } from "@businessnjgov/shared";
+import type { ContextualInfo } from "@businessnjgov/shared/types";
 
 export const fetchContextualInfo = async (id: string): Promise<ContextualInfo> => {
   try {

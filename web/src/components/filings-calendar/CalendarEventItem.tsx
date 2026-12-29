@@ -1,5 +1,5 @@
-import { parseDateWithFormat } from "@businessnjgovnavigator/shared/dateHelpers";
-import { defaultDateFormat } from "@businessnjgovnavigator/shared/defaultConstants";
+import { parseDateWithFormat } from "@businessnjgov/shared/dateHelpers";
+import { defaultDateFormat } from "@businessnjgov/shared/defaultConstants";
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { Tag } from "@/components/njwds-extended/Tag";

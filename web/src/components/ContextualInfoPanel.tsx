@@ -1,4 +1,4 @@
-import type { ContextualInfo } from "@businessnjgovnavigator/shared/types";
+import type { ContextualInfo } from "@businessnjgov/shared/types";
 import { type ReactElement, useContext } from "react";
 import { ContextInfoElement } from "@/components/ContextInfoElement";
 import { FocusTrappedSidebar } from "@/components/FocusTrappedSidebar";

@@ -1,4 +1,4 @@
-import type { ProfileTabs } from "@businessnjgovnavigator/shared/types";
+import type { ProfileTabs } from "@businessnjgov/shared/types";
 import { forwardRef, type ReactElement } from "react";
 import { Heading } from "@/components/njwds-extended/Heading";
 import { ProfileTabSubText } from "@/components/profile/ProfileTabSubText";

@@ -1,8 +1,5 @@
-import {
-  createEmptyProfileData,
-  type ProfileData,
-} from "@businessnjgovnavigator/shared/profileData";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import { createEmptyProfileData, type ProfileData } from "@businessnjgov/shared/profileData";
+import type { Task } from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import { type ReactElement, type ReactNode, useContext, useEffect, useState } from "react";
 import { ArrowTooltip } from "@/components/ArrowTooltip";

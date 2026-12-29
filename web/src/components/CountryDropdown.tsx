@@ -1,7 +1,4 @@
-import {
-  type CountriesObject,
-  arrayOfCountriesObjects as countries,
-} from "@businessnjgovnavigator/shared/";
+import { type CountriesObject, arrayOfCountriesObjects as countries } from "@businessnjgov/shared/";
 import { Autocomplete, createFilterOptions, TextField } from "@mui/material";
 import {
   type ChangeEvent,

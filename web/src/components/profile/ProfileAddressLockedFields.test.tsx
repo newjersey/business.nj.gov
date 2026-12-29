@@ -2,12 +2,12 @@ import {
   emptyFormationAddressData,
   type FormationAddress,
   type Municipality,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import {
   generateFormationData,
   generateFormationFormData,
   generateMunicipality,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import type * as materialUi from "@mui/material";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { render, screen, within } from "@testing-library/react";

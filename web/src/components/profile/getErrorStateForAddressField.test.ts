@@ -1,8 +1,8 @@
 import {
   BUSINESS_ADDRESS_LINE_1_MAX_CHAR,
   BUSINESS_ADDRESS_LINE_2_MAX_CHAR,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { getErrorStateForAddressField } from "@/components/profile/getErrorStateForAddressField";
 import { templateEval } from "@/lib/utils/helpers";
 import { generateAddress } from "@/test/factories";

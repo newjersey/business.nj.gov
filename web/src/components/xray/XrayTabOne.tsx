@@ -1,8 +1,4 @@
-import type {
-  FacilityDetails,
-  XrayData,
-  XraySearchError,
-} from "@businessnjgovnavigator/shared/xray";
+import type { FacilityDetails, XrayData, XraySearchError } from "@businessnjgov/shared/xray";
 import type { ReactNode } from "react";
 import { XrayStatus } from "@/components/xray/XrayStatus";
 import { XraySummary } from "@/components/xray/XraySummary";

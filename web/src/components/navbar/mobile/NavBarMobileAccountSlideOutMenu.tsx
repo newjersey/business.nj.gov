@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import { MenuItem, MenuList } from "@mui/material";
 import type { ReactElement } from "react";
 import { FocusTrappedSidebar } from "@/components/FocusTrappedSidebar";

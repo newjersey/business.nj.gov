@@ -1,10 +1,10 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { CrtkData } from "@businessnjgovnavigator/shared/crtk";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { CrtkData } from "@businessnjgov/shared/crtk";
 import {
   generateBusiness,
   generateUser,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { CrtkNotFound } from "@/components/crtk/CrtkNotFound";
 import { templateEval } from "@/lib/utils/helpers";

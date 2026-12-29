@@ -1,5 +1,5 @@
-import { createEmptyProfileData, type ProfileData } from "@businessnjgovnavigator/shared/";
-import { FieldStateActionKind } from "@businessnjgovnavigator/shared/types";
+import { createEmptyProfileData, type ProfileData } from "@businessnjgov/shared/";
+import { FieldStateActionKind } from "@businessnjgov/shared/types";
 import { FormControl } from "@mui/material";
 import { type ReactElement, useState } from "react";
 import { Content } from "@/components/Content";

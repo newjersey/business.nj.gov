@@ -13,7 +13,7 @@ WORKDIR /workspace
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 
 COPY web/package.json ./web/
-COPY shared/package.json ./shared/
+COPY packages/shared/package.json ./packages/shared/
 COPY api/package.json ./api/
 COPY packages/infrastructure/package.json ./packages/infrastructure/
 COPY packages/email-templates/package.json ./packages/email-templates/

@@ -2,8 +2,8 @@ import {
   generateBusiness,
   generateLicenseDetails,
   generateProfileData,
-} from "@businessnjgovnavigator/shared/test";
-import type { AnytimeActionLicenseReinstatement } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/test";
+import type { AnytimeActionLicenseReinstatement } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { AnytimeActionLicenseReinstatementElement } from "@/components/tasks/anytime-action/AnytimeActionLicenseReinstatementElement";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

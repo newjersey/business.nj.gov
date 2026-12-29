@@ -1,4 +1,4 @@
-import { emptyProfileData, getIndustries, type ProfileData } from "@businessnjgovnavigator/shared";
+import { emptyProfileData, getIndustries, type ProfileData } from "@businessnjgov/shared";
 import { EssentialQuestions } from "@/lib/domain-logic/essentialQuestions";
 import { createStarterKitProfileData } from "@/lib/domain-logic/starterKits";
 

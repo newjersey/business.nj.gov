@@ -2,7 +2,7 @@ import {
   formationTaskId,
   type HousingMunicipality,
   type Municipality,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import {
   loadAllHousingMunicipalities,
   loadAllMunicipalities,
@@ -10,8 +10,8 @@ import {
   loadFormationDbaContent,
   loadTaskByUrlSlug,
   type TaskUrlSlugParameter,
-} from "@businessnjgovnavigator/shared/static";
-import type { FormationDbaDisplayContent, Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/static";
+import type { FormationDbaDisplayContent, Task } from "@businessnjgov/shared/types";
 import type { GetStaticPathsResult, GetStaticPropsResult } from "next";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext, useMemo } from "react";

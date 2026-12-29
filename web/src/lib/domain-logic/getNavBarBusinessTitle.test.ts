@@ -7,10 +7,10 @@ import {
   LookupIndustryById,
   LookupLegalStructureById,
   type ProfileData,
-} from "@businessnjgovnavigator/shared";
-import { generateOwningProfileData } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { generateProfileData } from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared";
+import { generateOwningProfileData } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateProfileData } from "@businessnjgov/shared/test";
 import { getNavBarBusinessTitle } from "@/lib/domain-logic/getNavBarBusinessTitle";
 
 const Config = getMergedConfig();

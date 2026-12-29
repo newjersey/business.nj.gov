@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { FormationBusinessLocationType } from "@businessnjgovnavigator/shared/formationData";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { FormationBusinessLocationType } from "@businessnjgov/shared/formationData";
 import { type ReactElement, type ReactNode, useContext } from "react";
 import { ArrowTooltip } from "@/components/ArrowTooltip";
 import { Icon } from "@/components/njwds/Icon";

@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import { type ReactElement, useContext, useState } from "react";
 import { NeedsAccountMiniCallout } from "@/components/NeedsAccountMiniCallout";
 import { TaskHeader } from "@/components/TaskHeader";

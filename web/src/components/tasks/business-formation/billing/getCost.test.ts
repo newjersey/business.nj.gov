@@ -1,8 +1,8 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   allFormationLegalTypes,
   type FormationLegalType,
-} from "@businessnjgovnavigator/shared/formationData";
+} from "@businessnjgov/shared/formationData";
 import { getCost } from "@/components/tasks/business-formation/billing/getCost";
 
 const Config = getMergedConfig();

@@ -18,9 +18,9 @@ import {
   type TaxClearanceCertificateData,
   type TaxClearanceCertificateResponse,
   type TaxClearanceCertificateResponseErrorType,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { Business, UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { Business, UserData } from "@businessnjgov/shared/userData";
 import type * as materialUi from "@mui/material";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";

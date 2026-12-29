@@ -1,10 +1,10 @@
-import { getCurrentDate } from "@businessnjgovnavigator/shared/dateHelpers";
+import { getCurrentDate } from "@businessnjgov/shared/dateHelpers";
 import type {
   LicenseEventType,
   OperateReference,
   XrayRenewalCalendarEventType,
-} from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";
 import { FilingsCalendarSingleGrid } from "@/components/filings-calendar/FilingsCalendarSingleGrid";

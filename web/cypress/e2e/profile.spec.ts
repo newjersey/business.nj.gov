@@ -1,3 +1,10 @@
+import {
+  arrayOfSectors,
+  employmentPersonnelServiceOptions,
+  type Industry,
+  randomElementFromArray,
+  randomInt,
+} from "@businessnjgov/shared/";
 import { deriveIndustrySpecificAnswers } from "@businessnjgovnavigator/cypress/support/helpers/helpers-industry-specific-questions";
 import {
   completeExistingBusinessOnboarding,
@@ -16,13 +23,6 @@ import {
   randomHomeBasedIndustry,
   randomNonHomeBasedNonDomesticEmployerIndustry,
 } from "@businessnjgovnavigator/cypress/support/helpers/helpers-select-industries";
-import {
-  arrayOfSectors,
-  employmentPersonnelServiceOptions,
-  type Industry,
-  randomElementFromArray,
-  randomInt,
-} from "@businessnjgovnavigator/shared/";
 
 describe("Profile [feature] [all] [group4]", () => {
   beforeEach(() => {

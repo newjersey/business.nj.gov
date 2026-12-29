@@ -1,4 +1,4 @@
-import type { CrtkEntry } from "@businessnjgovnavigator/shared";
+import type { CrtkEntry } from "@businessnjgov/shared";
 import type { CrtkSearch } from "@domain/types";
 import { STAGE } from "@functions/config";
 import type { LogWriterType } from "@libs/logWriter";

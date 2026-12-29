@@ -1,4 +1,4 @@
-import type { DateObject } from "@businessnjgovnavigator/shared/dateHelpers";
+import type { DateObject } from "@businessnjgov/shared/dateHelpers";
 import { DatePicker, LocalizationProvider } from "@mui/x-date-pickers";
 import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
 import dayjs from "dayjs";

@@ -2,15 +2,15 @@ import type {
   LicenseCalendarEvent,
   TaxFilingCalendarEvent,
   XrayRegistrationCalendarEvent,
-} from "@businessnjgovnavigator/shared";
-import { parseDateWithFormat } from "@businessnjgovnavigator/shared/dateHelpers";
-import { defaultDateFormat } from "@businessnjgovnavigator/shared/defaultConstants";
+} from "@businessnjgov/shared";
+import { parseDateWithFormat } from "@businessnjgov/shared/dateHelpers";
+import { defaultDateFormat } from "@businessnjgov/shared/defaultConstants";
 import type {
   LicenseEventType,
   OperateReference,
   XrayRenewalCalendarEventType,
-} from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import { type ReactElement, useEffect, useState } from "react";
 import { Content } from "@/components/Content";
 import { CalendarEventItem } from "@/components/filings-calendar/CalendarEventItem";

@@ -1,5 +1,5 @@
-import type { XrayRegistrationCalendarEvent } from "@businessnjgovnavigator/shared/calendarEvent";
-import type { XrayData } from "@businessnjgovnavigator/shared/xray";
+import type { XrayRegistrationCalendarEvent } from "@businessnjgov/shared/calendarEvent";
+import type { XrayData } from "@businessnjgov/shared/xray";
 import dayjs from "dayjs";
 
 export const getXrayRenewalEvent = (

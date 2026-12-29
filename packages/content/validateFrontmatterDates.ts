@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { getMarkdown } from "@businessnjgovnavigator/shared/markdownReader";
+import { getMarkdown } from "@businessnjgov/shared/markdownReader";
 
 export interface FrontmatterDateViolation {
   filePath: string;

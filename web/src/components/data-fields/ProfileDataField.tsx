@@ -1,4 +1,4 @@
-import type { ProfileContentField } from "@businessnjgovnavigator/shared/types";
+import type { ProfileContentField } from "@businessnjgov/shared/types";
 import type { OutlinedInputProps, TextFieldProps } from "@mui/material";
 import { type HTMLInputTypeAttribute, type ReactElement, useContext } from "react";
 import { GenericTextField, type GenericTextFieldProps } from "@/components/GenericTextField";

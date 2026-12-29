@@ -1,5 +1,5 @@
-import type { StateObject } from "@businessnjgovnavigator/shared/states";
-import type { FormContextType } from "@businessnjgovnavigator/shared/types";
+import type { StateObject } from "@businessnjgov/shared/states";
+import type { FormContextType } from "@businessnjgov/shared/types";
 import { type ReactElement, useContext } from "react";
 import { AddressLines1And2 } from "@/components/data-fields/address/AddressLines1And2";
 import { AddressTextField } from "@/components/data-fields/address/AddressTextField";

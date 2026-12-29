@@ -1,4 +1,4 @@
-import { getCurrentBusiness, type UserData } from "@businessnjgovnavigator/shared/index";
+import { getCurrentBusiness, type UserData } from "@businessnjgov/shared/index";
 import type React from "react";
 import { type ReactElement, useEffect, useRef, useState } from "react";
 import { ButtonIcon } from "@/components/ButtonIcon";

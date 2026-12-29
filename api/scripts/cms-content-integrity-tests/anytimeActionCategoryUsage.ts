@@ -1,7 +1,7 @@
 import {
   loadAllAnytimeActionTaskUrlSlugs,
   loadAnytimeActionTaskByUrlSlug,
-} from "@businessnjgovnavigator/shared/src/static";
+} from "@businessnjgov/shared/src/static";
 import { publishSnsMessage } from "@libs/awsSns";
 
 export const checkAnytimeActionCategoryUsage = async (topicArn: string): Promise<boolean> => {

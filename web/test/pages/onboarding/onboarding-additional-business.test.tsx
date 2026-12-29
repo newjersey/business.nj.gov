@@ -1,11 +1,11 @@
-import { generateProfileData } from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { generateProfileData } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateUser,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import { createEmptyBusiness, type UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import { createEmptyBusiness, type UserData } from "@businessnjgov/shared/userData";
 import { act, fireEvent, screen, waitFor } from "@testing-library/react";
 import * as api from "@/lib/api-client/apiClient";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

@@ -1,5 +1,5 @@
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
+import type { UserData } from "@businessnjgov/shared/userData";
 import { createContext, type ReactElement, type ReactNode, useEffect, useState } from "react";
 import { UpdateQueueContext } from "@/contexts/updateQueueContext";
 import { type UpdateQueue, UpdateQueueFactory } from "@/lib/UpdateQueue";

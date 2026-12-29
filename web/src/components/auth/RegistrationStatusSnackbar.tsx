@@ -1,4 +1,4 @@
-import type { RegistrationStatus } from "@businessnjgovnavigator/shared/";
+import type { RegistrationStatus } from "@businessnjgov/shared/";
 import { type ReactElement, useContext, useEffect } from "react";
 import { Content } from "@/components/Content";
 import type { AlertVariant } from "@/components/njwds-extended/Alert";

@@ -1,7 +1,7 @@
-import type { CrtkData } from "@businessnjgovnavigator/shared/crtk";
-import { getCurrentDateISOString } from "@businessnjgovnavigator/shared/dateHelpers";
-import { generateBusiness, generateUserDataForBusiness } from "@businessnjgovnavigator/shared/test";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import type { CrtkData } from "@businessnjgov/shared/crtk";
+import { getCurrentDateISOString } from "@businessnjgov/shared/dateHelpers";
+import { generateBusiness, generateUserDataForBusiness } from "@businessnjgov/shared/test";
+import type { Business } from "@businessnjgov/shared/userData";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { CrtkPage } from "@/components/crtk/CrtkPage";
 import * as api from "@/lib/api-client/apiClient";

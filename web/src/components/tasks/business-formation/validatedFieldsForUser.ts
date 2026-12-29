@@ -4,7 +4,7 @@ import {
   type FormationFields,
   type FormationFormData,
   incorporationLegalStructures,
-} from "@businessnjgovnavigator/shared/formationData";
+} from "@businessnjgov/shared/formationData";
 import { isForeignCorporation, isForeignCorporationOrNonprofit } from "@/lib/utils/helpers";
 
 export const validatedFieldsForUser = (

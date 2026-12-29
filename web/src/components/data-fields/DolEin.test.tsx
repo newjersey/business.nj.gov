@@ -1,9 +1,6 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import {
-  createEmptyProfileData,
-  type ProfileData,
-} from "@businessnjgovnavigator/shared/profileData";
-import { generateProfileData } from "@businessnjgovnavigator/shared/test/factories";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { createEmptyProfileData, type ProfileData } from "@businessnjgov/shared/profileData";
+import { generateProfileData } from "@businessnjgov/shared/test/factories";
 import { screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { DolEin } from "@/components/data-fields/DolEin";

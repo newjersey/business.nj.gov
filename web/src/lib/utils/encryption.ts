@@ -1,4 +1,4 @@
-import { maskingCharacter } from "@businessnjgovnavigator/shared";
+import { maskingCharacter } from "@businessnjgov/shared";
 import type { ShowHideStatus } from "@/components/ShowHideToggleButton";
 
 export const isEncrypted = (

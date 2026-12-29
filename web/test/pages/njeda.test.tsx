@@ -1,11 +1,11 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type { Funding } from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { Funding } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

@@ -1,4 +1,4 @@
-import type { ActionTile } from "@businessnjgovnavigator/shared/types";
+import type { ActionTile } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 
 export const LandingPageActionTile = (props: ActionTile): ReactElement => {

@@ -1,9 +1,5 @@
-import {
-  allContextualInfoFileNames,
-  contextualLinkRegexGlobal,
-} from "@businessnjgovnavigator/api/scripts/cms-content-integrity-tests/contextualInfoLinksUtil";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/src/contexts";
-import { getIndustries } from "@businessnjgovnavigator/shared/src/industry";
+import { getMergedConfig } from "@businessnjgov/shared/src/contexts";
+import { getIndustries } from "@businessnjgov/shared/src/industry";
 import {
   type ConfigMatch,
   type FileData,
@@ -23,7 +19,7 @@ import {
   getXrayRenewalCalendarEventData,
   type Match,
   searchConfig,
-} from "@businessnjgovnavigator/shared/src/lib/search";
+} from "@businessnjgov/shared/src/lib/search";
 import {
   loadAllAnytimeActionLicenseReinstatements,
   loadAllAnytimeActionTasks,
@@ -44,12 +40,16 @@ import {
   loadRoadmapSideBarDisplayContent,
   loadStepsJsonPathTestJsonForTest,
   loadXrayRenewalCalendarEvent,
-} from "@businessnjgovnavigator/shared/src/static";
+} from "@businessnjgov/shared/src/static";
 import type {
   NonEssentialQuestion,
   SidebarCardContent,
   TaskWithoutLinks,
-} from "@businessnjgovnavigator/shared/src/types";
+} from "@businessnjgov/shared/src/types";
+import {
+  allContextualInfoFileNames,
+  contextualLinkRegexGlobal,
+} from "@businessnjgovnavigator/api/scripts/cms-content-integrity-tests/contextualInfoLinksUtil";
 import { publishSnsMessage } from "@libs/awsSns";
 
 export const findMatchingContextualInfo = (

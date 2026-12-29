@@ -1,4 +1,4 @@
-import type * as shared from "@businessnjgovnavigator/shared";
+import type * as shared from "@businessnjgov/shared";
 import {
   defaultDateFormat,
   generateBusiness,
@@ -7,14 +7,11 @@ import {
   generateTaxFilingData,
   parseDateWithFormat,
   randomElementFromArray,
-} from "@businessnjgovnavigator/shared";
-import { taskIdLicenseNameMapping } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import {
-  generateLicenseData,
-  generateXrayRegistrationData,
-} from "@businessnjgovnavigator/shared/test";
-import type { OperateReference } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { taskIdLicenseNameMapping } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateLicenseData, generateXrayRegistrationData } from "@businessnjgov/shared/test";
+import type { OperateReference } from "@businessnjgov/shared/types";
 import { fireEvent, render, screen } from "@testing-library/react";
 import type { Dayjs } from "dayjs";
 import { generateLicenseEvent, generateXrayRenewalCalendarEvent } from "@/test/factories";
@@ -27,12 +24,12 @@ const month: number = Number.parseInt(fixedFebruaryDate.month().toString(), 10);
 
 function mockShared(): typeof shared {
   return {
-    ...jest.requireActual("@businessnjgovnavigator/shared"),
+    ...jest.requireActual("@businessnjgov/shared"),
     getCurrentDate: (): Dayjs => fixedFebruaryDate,
   };
 }
 
-jest.mock("@businessnjgovnavigator/shared", () => mockShared());
+jest.mock("@businessnjgov/shared", () => mockShared());
 
 const taxFilingOne = generateTaxFilingCalendarEvent({
   identifier: "tax-filing-one",

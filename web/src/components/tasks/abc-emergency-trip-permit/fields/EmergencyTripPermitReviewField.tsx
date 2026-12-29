@@ -1,4 +1,4 @@
-import type { EmergencyTripPermitUserEnteredFieldNames } from "@businessnjgovnavigator/shared";
+import type { EmergencyTripPermitUserEnteredFieldNames } from "@businessnjgov/shared";
 import { useMediaQuery } from "@mui/material";
 import { type ReactElement, useContext } from "react";
 import { getFormattedTimeFromInternalTime } from "@/components/tasks/abc-emergency-trip-permit/fields/EmergencyTripPermitTimePicker";

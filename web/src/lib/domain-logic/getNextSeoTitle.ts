@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 
 export const getNextSeoTitle = (pageName: string): string => {
   const config = getMergedConfig();

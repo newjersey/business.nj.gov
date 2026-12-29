@@ -1,6 +1,6 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { Industry } from "@businessnjgovnavigator/shared/industry";
-import type { Roadmap } from "@businessnjgovnavigator/shared/types";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { Industry } from "@businessnjgov/shared/industry";
+import type { Roadmap } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Heading } from "@/components/njwds-extended/Heading";
 import { PrimaryButton } from "@/components/njwds-extended/PrimaryButton";

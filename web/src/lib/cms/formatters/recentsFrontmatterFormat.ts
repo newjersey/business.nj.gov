@@ -1,4 +1,4 @@
-import { getMarkdown } from "@businessnjgovnavigator/shared/markdownReader";
+import { getMarkdown } from "@businessnjgov/shared/markdownReader";
 import matter from "gray-matter";
 
 /**

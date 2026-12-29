@@ -1,4 +1,4 @@
-import type { CallToActionHyperlink } from "@businessnjgovnavigator/shared/types";
+import type { CallToActionHyperlink } from "@businessnjgov/shared/types";
 import { ClickAwayListener, Grow, MenuItem, MenuList, Paper, Popper } from "@mui/material";
 import {
   type KeyboardEvent,

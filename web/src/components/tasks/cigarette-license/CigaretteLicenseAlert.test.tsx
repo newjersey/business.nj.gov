@@ -1,5 +1,5 @@
-import type { SubmissionError } from "@businessnjgovnavigator/shared/cigaretteLicense";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import type { SubmissionError } from "@businessnjgov/shared/cigaretteLicense";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { CigaretteLicenseAlert } from "@/components/tasks/cigarette-license/CigaretteLicenseAlert";

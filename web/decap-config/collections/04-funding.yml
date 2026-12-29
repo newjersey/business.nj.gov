@@ -224,7 +224,7 @@ collections:
         widget: "select"
         multiple: false
         required: false
-        # generated with scripts/merge-decap-config.ts from shared/src/static/municipalities.json
+        # generated with scripts/merge-decap-config.ts from packages/shared/src/static/municipalities.json
         options: "$generated:municipalities"
         options_length: 600
       - label: "Funding Amount"

@@ -1,5 +1,5 @@
-import { isStartingBusiness } from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
-import { LookupIndustryById } from "@businessnjgovnavigator/shared/industry";
+import { isStartingBusiness } from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
+import { LookupIndustryById } from "@businessnjgov/shared/industry";
 import { type ReactElement, useContext } from "react";
 import { Heading } from "@/components/njwds-extended/Heading";
 import { AuthContext } from "@/contexts/authContext";

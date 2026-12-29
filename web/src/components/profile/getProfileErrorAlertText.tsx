@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { templateEval } from "@/lib/utils/helpers";
 
 export const getProfileErrorAlertText = (numOfErrors: number): string => {

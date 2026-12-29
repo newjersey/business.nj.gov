@@ -1,4 +1,4 @@
-import type { InputFile } from "@businessnjgovnavigator/shared/formationData";
+import type { InputFile } from "@businessnjgov/shared/formationData";
 import type { ReactElement } from "react";
 import { ReviewNotEntered } from "@/components/tasks/review-screen-components/ReviewNotEntered";
 import { ReviewSubSection } from "@/components/tasks/review-screen-components/ReviewSubSection";

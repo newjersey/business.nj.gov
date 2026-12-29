@@ -1,5 +1,5 @@
-import { createEmptyProfileData, generateBusiness } from "@businessnjgovnavigator/shared";
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { createEmptyProfileData, generateBusiness } from "@businessnjgov/shared";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import { type ReactElement, useState } from "react";
 import { Alert } from "@/components/njwds-extended/Alert";
 import { Heading } from "@/components/njwds-extended/Heading";

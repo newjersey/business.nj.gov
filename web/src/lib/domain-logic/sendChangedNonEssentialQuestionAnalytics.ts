@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
 import analytics from "@/lib/utils/analytics";
 
 export const sendChangedNonEssentialQuestionAnalytics = (

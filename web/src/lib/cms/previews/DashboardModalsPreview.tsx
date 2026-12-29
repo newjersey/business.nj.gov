@@ -1,4 +1,4 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import { type ReactElement, useState } from "react";
 import { CongratulatoryModal } from "@/components/CongratulatoryModal";
 import { SectorModal } from "@/components/dashboard/SectorModal";

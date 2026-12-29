@@ -1,8 +1,8 @@
-import { emptyCigaretteLicenseData } from "@businessnjgovnavigator/shared/cigaretteLicense";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { emptyFormationAddressData } from "@businessnjgovnavigator/shared/formationData";
-import { generateBusiness, generateUserDataForBusiness } from "@businessnjgovnavigator/shared/test";
-import type { Business, UserData } from "@businessnjgovnavigator/shared/userData";
+import { emptyCigaretteLicenseData } from "@businessnjgov/shared/cigaretteLicense";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { emptyFormationAddressData } from "@businessnjgov/shared/formationData";
+import { generateBusiness, generateUserDataForBusiness } from "@businessnjgov/shared/test";
+import type { Business, UserData } from "@businessnjgov/shared/userData";
 import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { type ReactElement, useState } from "react";

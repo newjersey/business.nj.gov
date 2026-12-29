@@ -2,7 +2,7 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as yaml from "js-yaml";
-import { buildMunicipalityCmsOptions, Municipalities } from "../shared/src/municipality";
+import { buildMunicipalityCmsOptions, Municipalities } from "../packages/shared/src/municipality";
 
 const baseConfigPath = "web/decap-config/config-base.yml";
 const collectionsDir = "web/decap-config/collections";

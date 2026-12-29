@@ -1,4 +1,4 @@
-import type { EmergencyTripPermitStepNames } from "@businessnjgovnavigator/shared/types";
+import type { EmergencyTripPermitStepNames } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { BillingStep } from "@/components/tasks/abc-emergency-trip-permit/steps/BillingStep";
 import { EmergencyTripPermitStepsConfiguration } from "@/components/tasks/abc-emergency-trip-permit/steps/EmergencyTripPermitStepsConfiguration";

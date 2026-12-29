@@ -1,4 +1,4 @@
-import { type Municipality, OperatingPhaseId } from "@businessnjgovnavigator/shared/";
+import { type Municipality, OperatingPhaseId } from "@businessnjgov/shared/";
 import {
   loadAllAnytimeActionLicenseReinstatements,
   loadAllAnytimeActionTasks,
@@ -10,7 +10,7 @@ import {
   loadOperateReferences,
   loadRoadmapSideBarDisplayContent,
   loadXrayRenewalCalendarEvent,
-} from "@businessnjgovnavigator/shared/static";
+} from "@businessnjgov/shared/static";
 import type {
   AnytimeActionLicenseReinstatement,
   AnytimeActionTask,
@@ -20,7 +20,7 @@ import type {
   OperateReference,
   RoadmapDisplayContent,
   XrayRenewalCalendarEventType,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import type { GetStaticPropsResult } from "next";
 import { useRouter } from "next/compat/router";

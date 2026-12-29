@@ -1,5 +1,5 @@
-import type { SectionType } from "@businessnjgovnavigator/shared";
-import type { IndustryRoadmap, Roadmap } from "@businessnjgovnavigator/shared/types";
+import type { SectionType } from "@businessnjgov/shared";
+import type { IndustryRoadmap, Roadmap } from "@businessnjgov/shared/types";
 import { fetchTaskByFilename } from "@/lib/async-content-fetchers/fetchTaskByFilename";
 
 export const buildRoadmap = async ({

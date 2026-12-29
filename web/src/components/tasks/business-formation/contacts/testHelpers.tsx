@@ -6,7 +6,7 @@ import {
   generateUser,
   type ProfileData,
   type PublicFilingLegalType,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import { generateFormationDbaContent } from "@/test/factories";
 import {
   type FormationPageHelpers,

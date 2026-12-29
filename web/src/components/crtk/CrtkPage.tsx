@@ -1,5 +1,5 @@
-import type { CrtkData } from "@businessnjgovnavigator/shared/crtk";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { CrtkData } from "@businessnjgov/shared/crtk";
+import type { Task } from "@businessnjgov/shared/types";
 import { Box } from "@mui/material";
 import { type ReactElement, useEffect, useState } from "react";
 import { CrtkSearchResult } from "@/components/crtk/CrtkSearchResult";

@@ -1,4 +1,4 @@
-import { ConfigContext, getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext, getMergedConfig } from "@businessnjgov/shared/contexts";
 import { screen, waitFor } from "@testing-library/react";
 import { type ReactNode, useReducer } from "react";
 import { AuthContext, initialState } from "@/contexts/authContext";

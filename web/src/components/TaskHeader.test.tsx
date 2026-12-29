@@ -4,14 +4,14 @@ import {
   generateBusiness,
   generateUserDataForBusiness,
   type TaskProgress,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateFormationData,
   generateGetFilingResponse,
   generateUserData,
-} from "@businessnjgovnavigator/shared/test";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/test";
+import type { Task } from "@businessnjgov/shared/types";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { TaskHeader } from "@/components/TaskHeader";

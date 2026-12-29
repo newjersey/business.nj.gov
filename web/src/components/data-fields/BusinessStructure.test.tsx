@@ -3,8 +3,8 @@ import {
   generateBusiness,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { render, screen } from "@testing-library/react";
 import { BusinessStructure } from "@/components/data-fields/BusinessStructure";

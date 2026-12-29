@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { ManageBusinessVehicleResults } from "@/components/tasks/manage-business-vehicles/ManageBusinessVehicleResults";
 import { ManageBusinessVehicles } from "@/components/tasks/manage-business-vehicles/ManageBusinessVehicles";

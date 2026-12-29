@@ -5,7 +5,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { loadCmsConfig } from "@businessnjgovnavigator/shared/src/static";
+import { loadCmsConfig } from "@businessnjgov/shared/src/static";
 import { publishSnsMessage } from "@libs/awsSns";
 import matter from "gray-matter";
 

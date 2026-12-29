@@ -5,9 +5,9 @@ import {
   generateFormationFormData,
   type ProfileData,
   type PublicFilingLegalType,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { generateBusinessNameAvailability } from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateBusinessNameAvailability } from "@businessnjgov/shared/test";
 import type * as materialUi from "@mui/material";
 import { fireEvent, screen, waitFor } from "@testing-library/react";
 import analytics from "@/lib/utils/analytics";

@@ -1,7 +1,4 @@
-import type {
-  CigaretteLicenseData,
-  SubmissionError,
-} from "@businessnjgovnavigator/shared/cigaretteLicense";
+import type { CigaretteLicenseData, SubmissionError } from "@businessnjgov/shared/cigaretteLicense";
 import { forwardRef, type ReactElement } from "react";
 import { Content } from "@/components/Content";
 import { Alert } from "@/components/njwds-extended/Alert";

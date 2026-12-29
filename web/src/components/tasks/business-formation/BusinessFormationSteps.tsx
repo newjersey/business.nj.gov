@@ -1,4 +1,4 @@
-import type { FormationStepNames } from "@businessnjgovnavigator/shared/types";
+import type { FormationStepNames } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { BusinessFormationStepsConfiguration } from "@/components/tasks/business-formation/BusinessFormationStepsConfiguration";
 import { BillingStep } from "@/components/tasks/business-formation/billing/BillingStep";

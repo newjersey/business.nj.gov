@@ -1,11 +1,11 @@
-import type { Business } from "@businessnjgovnavigator/shared";
+import type { Business } from "@businessnjgov/shared";
 import {
   generateBusiness,
   generateProfileData,
   generateUser,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import { createEmptyUserData, type UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import { createEmptyUserData, type UserData } from "@businessnjgov/shared/userData";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { NavBarDashboardLink } from "@/components/navbar/NavBarDashboardLink";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

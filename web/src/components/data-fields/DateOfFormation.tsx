@@ -5,8 +5,8 @@ import {
   getCurrentDate,
   parseDate,
   parseDateWithFormat,
-} from "@businessnjgovnavigator/shared";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 import { DatePicker, DesktopDatePicker, LocalizationProvider } from "@mui/x-date-pickers";
 import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
 import React, { type InputHTMLAttributes, type ReactElement, useContext } from "react";

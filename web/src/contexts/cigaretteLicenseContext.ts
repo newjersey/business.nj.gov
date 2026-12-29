@@ -1,7 +1,7 @@
 import {
   type CigaretteLicenseData,
   emptyCigaretteLicenseData,
-} from "@businessnjgovnavigator/shared/cigaretteLicense";
+} from "@businessnjgov/shared/cigaretteLicense";
 import { createContext } from "react";
 
 interface CigaretteLicenseContextType {

@@ -4,7 +4,7 @@ import {
   defaultDateFormat,
   getCurrentDateInNewJersey,
   parseDateWithFormat,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import { DatePicker, DesktopDatePicker, LocalizationProvider } from "@mui/x-date-pickers";
 import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
 import dayjs from "dayjs";

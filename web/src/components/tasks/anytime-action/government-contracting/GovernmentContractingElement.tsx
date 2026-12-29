@@ -1,4 +1,4 @@
-import type { StepperStep } from "@businessnjgovnavigator/shared/types";
+import type { StepperStep } from "@businessnjgov/shared/types";
 import { type ReactElement, useState } from "react";
 import { Content } from "@/components/Content";
 import { CtaContainer } from "@/components/njwds-extended/cta/CtaContainer";

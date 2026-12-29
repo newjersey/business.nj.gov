@@ -4,8 +4,8 @@ import {
   type LicenseName,
   licenseSearchDateFormat,
   parseDateWithFormat,
-} from "@businessnjgovnavigator/shared/";
-import type { AnytimeActionLicenseReinstatement } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/";
+import type { AnytimeActionLicenseReinstatement } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Content } from "@/components/Content";
 import { HorizontalLine } from "@/components/HorizontalLine";

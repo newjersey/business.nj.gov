@@ -1,7 +1,7 @@
 import type {
   AnytimeActionLicenseReinstatement,
   AnytimeActionTask,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { AnytimeActionSearch } from "@/components/dashboard/AnytimeActionSearch";
 import { HorizontalLine } from "@/components/HorizontalLine";

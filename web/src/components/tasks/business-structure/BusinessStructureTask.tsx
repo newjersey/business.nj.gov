@@ -1,10 +1,7 @@
-import { type Business, hasCompletedFormation } from "@businessnjgovnavigator/shared";
-import { OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import {
-  createEmptyProfileData,
-  type ProfileData,
-} from "@businessnjgovnavigator/shared/profileData";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import { type Business, hasCompletedFormation } from "@businessnjgov/shared";
+import { OperatingPhaseId } from "@businessnjgov/shared/";
+import { createEmptyProfileData, type ProfileData } from "@businessnjgov/shared/profileData";
+import type { Task } from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import { type ReactElement, useEffect, useRef, useState } from "react";
 import { ArrowTooltip } from "@/components/ArrowTooltip";

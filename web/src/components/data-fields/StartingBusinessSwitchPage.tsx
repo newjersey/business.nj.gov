@@ -1,4 +1,4 @@
-import type { OnboardingErrors } from "@businessnjgovnavigator/shared/types";
+import type { OnboardingErrors } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Industry } from "@/components/data-fields/Industry";
 import { StartingBusinessIntent } from "@/components/data-fields/StartingBusinessIntent";

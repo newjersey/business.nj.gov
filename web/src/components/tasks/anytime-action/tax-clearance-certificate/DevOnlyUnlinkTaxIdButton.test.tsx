@@ -1,4 +1,4 @@
-import type { TaxClearanceCertificateResponseErrorType } from "@businessnjgovnavigator/shared";
+import type { TaxClearanceCertificateResponseErrorType } from "@businessnjgov/shared";
 import { screen } from "@testing-library/react";
 import { DevOnlyUnlinkTaxIdButton } from "@/components/tasks/anytime-action/tax-clearance-certificate/DevOnlyUnlinkTaxIdButton";
 import { renderWithUserData } from "@/test/render/renderWithUserData";

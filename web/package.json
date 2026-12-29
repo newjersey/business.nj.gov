@@ -37,7 +37,7 @@
     "@aws-crypto/sha256-browser": "6.0.1",
     "@aws-sdk/s3-request-presigner": "3.1197.0",
     "@aws-sdk/util-format-url": "3.972.67",
-    "@businessnjgovnavigator/shared": "workspace:*",
+    "@businessnjgov/shared": "workspace:*",
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
     "@mui/icons-material": "9.6.0",

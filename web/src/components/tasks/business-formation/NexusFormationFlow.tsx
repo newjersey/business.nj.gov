@@ -1,5 +1,5 @@
-import { determineIfNexusDbaNameNeeded } from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
-import type { FormationFormData } from "@businessnjgovnavigator/shared/formationData";
+import { determineIfNexusDbaNameNeeded } from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
+import type { FormationFormData } from "@businessnjgov/shared/formationData";
 import { type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";
 import { CtaContainer } from "@/components/njwds-extended/cta/CtaContainer";

@@ -4,7 +4,7 @@ import {
   type FormationLegalType,
   type PublicFilingLegalType,
   publicFilingLegalTypes,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 
 export const allowFormation = (
   legalStructureId: string | undefined,

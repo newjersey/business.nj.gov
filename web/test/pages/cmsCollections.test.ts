@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { cmsCollections } from "@businessnjgovnavigator/shared/lib/search/cmsCollections";
+import { cmsCollections } from "@businessnjgov/shared/lib/search/cmsCollections";
 import * as yaml from "js-yaml";
 
 interface CmsCollection {

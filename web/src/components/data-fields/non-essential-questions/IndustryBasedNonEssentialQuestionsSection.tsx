@@ -1,4 +1,4 @@
-import { LookupIndustryById, LookupSectorTypeById } from "@businessnjgovnavigator/shared";
+import { LookupIndustryById, LookupSectorTypeById } from "@businessnjgov/shared";
 import { type ReactElement, useContext } from "react";
 import { NonEssentialQuestion } from "@/components/data-fields/non-essential-questions/NonEssentialQuestion";
 import { ProfileDataContext } from "@/contexts/profileDataContext";

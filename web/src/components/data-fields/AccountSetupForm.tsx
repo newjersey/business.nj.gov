@@ -1,6 +1,6 @@
-import type { BusinessUser } from "@businessnjgovnavigator/shared/businessUser";
-import { validateEmail } from "@businessnjgovnavigator/shared/stringHelpers";
-import type { FormContextFieldProps } from "@businessnjgovnavigator/shared/types";
+import type { BusinessUser } from "@businessnjgov/shared/businessUser";
+import { validateEmail } from "@businessnjgov/shared/stringHelpers";
+import type { FormContextFieldProps } from "@businessnjgov/shared/types";
 import { Checkbox, FormControlLabel, FormGroup } from "@mui/material";
 import { type ReactElement, useContext, useState } from "react";
 import { GenericTextField } from "@/components/GenericTextField";

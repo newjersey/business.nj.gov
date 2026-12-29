@@ -1,6 +1,6 @@
-import { generateUserData } from "@businessnjgovnavigator/shared/";
-import { generateBusiness, generateUserDataForBusiness } from "@businessnjgovnavigator/shared/test";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import { generateUserData } from "@businessnjgov/shared/";
+import { generateBusiness, generateUserDataForBusiness } from "@businessnjgov/shared/test";
+import type { Business } from "@businessnjgov/shared/userData";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { TaskCheckbox } from "@/components/tasks/TaskCheckbox";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";

@@ -1,5 +1,5 @@
-import { createEmptyProfileData, type ProfileData } from "@businessnjgovnavigator/shared";
-import type { FlowType } from "@businessnjgovnavigator/shared/types";
+import { createEmptyProfileData, type ProfileData } from "@businessnjgov/shared";
+import type { FlowType } from "@businessnjgov/shared/types";
 import { createContext } from "react";
 
 interface ProfileDataState {

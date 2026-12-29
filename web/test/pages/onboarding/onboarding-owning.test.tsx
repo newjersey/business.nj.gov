@@ -6,14 +6,14 @@ import {
   generateTaxFilingData,
   OperatingPhaseId,
   type ProfileData,
-} from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateUser,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { UserData } from "@businessnjgov/shared/userData";
 import { fireEvent, screen, waitFor, within } from "@testing-library/react";
 import * as api from "@/lib/api-client/apiClient";
 import { mockPush, useMockRouter } from "@/test/mock/mockRouter";

@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import type { ReactElement } from "react";
 import { Icon } from "@/components/njwds/Icon";
 import { PrimaryButton } from "@/components/njwds-extended/PrimaryButton";

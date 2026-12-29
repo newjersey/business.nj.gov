@@ -1,4 +1,4 @@
-import type { HousingMunicipality } from "@businessnjgovnavigator/shared";
+import type { HousingMunicipality } from "@businessnjgov/shared";
 import { createContext } from "react";
 
 export interface HousingMunicipalitiesContextType {

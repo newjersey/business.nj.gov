@@ -1,4 +1,4 @@
-import type { EmployerRatesResponse } from "@businessnjgovnavigator/shared/employerRates";
+import type { EmployerRatesResponse } from "@businessnjgov/shared/employerRates";
 import type { ReactElement } from "react";
 import { ArrowTooltip } from "@/components/ArrowTooltip";
 import { Content } from "@/components/Content";

@@ -3,7 +3,7 @@ import {
   LookupTaxClearanceCertificateAgenciesById,
   type TaxClearanceCertificateData,
   type TaxClearanceCertificateResponseErrorType,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import { type ReactElement, useState } from "react";
 import { CtaContainer } from "@/components/njwds-extended/cta/CtaContainer";
 import { LiveChatHelpButton } from "@/components/njwds-extended/LiveChatHelpButton";
@@ -211,7 +211,7 @@ export const Review = (props: Props): ReactElement => {
           <ReviewLineItem
             label={Config.taxClearanceCertificateStep3.taxPinLabel}
             // A masked tax pin is "****", which is not rendered as literal text in markdown.
-            value={business?.taxClearanceCertificateData?.taxPin?.replace("*", "&ast;")}
+            value={business?.taxClearanceCertificateData?.taxPin?.replaceAll("*", "&ast;")}
             dataTestId={"taxPinLabel"}
           />
         </ReviewSubSection>

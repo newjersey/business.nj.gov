@@ -1,13 +1,13 @@
 import {
   generateEmployerRatesRequestData,
   generateEmployerRatesResponse,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import {
   generateLicenseSearchNameAndAddress,
   generateTaxIdAndBusinessName,
   generateUser,
   generateUserData,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import axios from "axios";
 import { generateInputFile } from "@/test/factories";
 import {

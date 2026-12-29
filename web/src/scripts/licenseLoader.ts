@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { loadAllLicenses as loadAllLicensesShared } from "@businessnjgovnavigator/shared/static/loadAllLicenses";
+import { loadAllLicenses as loadAllLicensesShared } from "@businessnjgov/shared/static/loadAllLicenses";
 import matter from "gray-matter";
 
 const webflowLicenseDir = path.resolve(

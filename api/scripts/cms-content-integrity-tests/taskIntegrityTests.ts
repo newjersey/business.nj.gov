@@ -1,8 +1,4 @@
-import {
-  getIndustryJson,
-  loadAllAddOns,
-  loadAllTasks,
-} from "@businessnjgovnavigator/shared/src/static";
+import { getIndustryJson, loadAllAddOns, loadAllTasks } from "@businessnjgov/shared/src/static";
 import { publishSnsMessage } from "@libs/awsSns";
 
 export const checkTaskUsage = async (topicArn: string): Promise<boolean> => {

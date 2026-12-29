@@ -1,5 +1,5 @@
-import { generateBusiness, generateProfileData } from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { generateBusiness, generateProfileData } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { SectorModal } from "@/components/dashboard/SectorModal";
 import { useMockBusiness } from "@/test/mock/mockUseUserData";

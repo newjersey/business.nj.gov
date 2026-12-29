@@ -1,4 +1,4 @@
-import { LookupLegalStructureById } from "@businessnjgovnavigator/shared/";
+import { LookupLegalStructureById } from "@businessnjgov/shared/";
 
 export const isTradeNameLegalStructureApplicable = (
   legalStructureId: string | undefined,

@@ -1,4 +1,4 @@
-import type { FormationAddress } from "@businessnjgovnavigator/shared/formationData";
+import type { FormationAddress } from "@businessnjgov/shared/formationData";
 import { type ReactElement, useContext } from "react";
 import { GenericTextField, type GenericTextFieldProps } from "@/components/GenericTextField";
 import { ModifiedContent } from "@/components/ModifiedContent";

@@ -1,4 +1,4 @@
-import type { FormationFields, InFormInBylaws } from "@businessnjgovnavigator/shared";
+import type { FormationFields, InFormInBylaws } from "@businessnjgov/shared";
 import { Fragment, type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";
 import { ExpandCollapseString } from "@/components/ExpandCollapseString";

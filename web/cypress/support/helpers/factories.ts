@@ -1,8 +1,4 @@
 import {
-  randomElementFromArray,
-  randomFormationLegalType,
-} from "@businessnjgovnavigator/cypress/support/helpers/helpers";
-import {
   BusinessSignerTypeMap,
   arrayOfCountriesObjects as countries,
   type FormationAddress,
@@ -13,7 +9,11 @@ import {
   randomInt,
   randomIntFromInterval,
   arrayOfStateObjects as states,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
+import {
+  randomElementFromArray,
+  randomFormationLegalType,
+} from "@businessnjgovnavigator/cypress/support/helpers/helpers";
 
 export const generateMunicipality = (overrides: Partial<Municipality>): Municipality => {
   return {

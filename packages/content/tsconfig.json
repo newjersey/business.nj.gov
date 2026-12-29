@@ -14,7 +14,7 @@
     "noEmit": true,
     "types": ["node"],
     "paths": {
-      "@businessnjgovnavigator/shared/*": ["../../shared/src/*"]
+      "@businessnjgov/shared/*": ["../shared/src/*"]
     }
   },
   "include": ["**/*.ts"],

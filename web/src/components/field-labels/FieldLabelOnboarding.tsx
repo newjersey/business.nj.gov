@@ -1,4 +1,4 @@
-import type { FlowType, ProfileContentField } from "@businessnjgovnavigator/shared/types";
+import type { FlowType, ProfileContentField } from "@businessnjgov/shared/types";
 import { type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";
 import { ContextualInfoButton } from "@/components/ContextualInfoButton";

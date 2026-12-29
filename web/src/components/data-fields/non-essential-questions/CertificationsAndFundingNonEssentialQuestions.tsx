@@ -1,4 +1,4 @@
-import { LookupOperatingPhaseById } from "@businessnjgovnavigator/shared/operatingPhase";
+import { LookupOperatingPhaseById } from "@businessnjgov/shared/operatingPhase";
 import { type ReactElement, useContext } from "react";
 import { CannabisLocationAlert } from "@/components/CannabisLocationAlert";
 import { ExistingEmployees } from "@/components/data-fields/ExistingEmployees";

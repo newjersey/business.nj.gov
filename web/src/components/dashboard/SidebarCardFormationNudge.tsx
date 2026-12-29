@@ -1,5 +1,5 @@
-import { formationTaskId } from "@businessnjgovnavigator/shared/";
-import type { SidebarCardContent } from "@businessnjgovnavigator/shared/types";
+import { formationTaskId } from "@businessnjgov/shared/";
+import type { SidebarCardContent } from "@businessnjgov/shared/types";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useState } from "react";
 import { SidebarCardGeneric } from "@/components/dashboard/SidebarCardGeneric";

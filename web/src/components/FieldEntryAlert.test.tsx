@@ -1,4 +1,4 @@
-import { randomInt } from "@businessnjgovnavigator/shared/intHelpers";
+import { randomInt } from "@businessnjgov/shared/intHelpers";
 import { fireEvent, screen, waitFor, within } from "@testing-library/react";
 import { FieldEntryAlert } from "@/components/FieldEntryAlert";
 import { AlertVariants } from "@/components/njwds-extended/Alert";

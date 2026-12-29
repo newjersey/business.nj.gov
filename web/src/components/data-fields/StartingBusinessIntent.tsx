@@ -1,4 +1,4 @@
-import type { FormContextFieldProps } from "@businessnjgovnavigator/shared/types";
+import type { FormContextFieldProps } from "@businessnjgov/shared/types";
 import { FormControl, FormControlLabel, Radio, RadioGroup } from "@mui/material";
 import type React from "react";
 import { type ReactElement, useEffect, useState } from "react";

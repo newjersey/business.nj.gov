@@ -10,7 +10,7 @@ workspaces. See `.nvmrc` for the required Node version.
 
 | Package                     | Purpose                                                                          |
 | --------------------------- | -------------------------------------------------------------------------------- |
-| `shared/`                   | Domain types, shared utilities, and cross-package domain logic                   |
+| `packages/shared/`          | Domain types, shared utilities, and cross-package domain logic                   |
 | `packages/content/`         | Markdown/YAML/JSON content build system                                          |
 | `api/`                      | Express backend deployed as AWS Lambda functions                                 |
 | `packages/infrastructure/`  | AWS CDK infrastructure for the backend and public site                           |
@@ -103,7 +103,7 @@ pnpm --filter @businessnjgovnavigator/api run test
 pnpm --filter @businessnjgov/infrastructure run test
 pnpm --filter @businessnjgov/email-templates run build
 pnpm --filter @businessnjgovnavigator/web run test
-pnpm --filter @businessnjgovnavigator/shared run test
+pnpm --filter @businessnjgov/shared run test
 ```
 
 ## Repo-Specific Guardrails
@@ -114,11 +114,11 @@ pnpm --filter @businessnjgovnavigator/shared run test
 - Content source files are compiled by `packages/content/` and consumed through
   `@businessnjgov/content`. Other packages should not import content
   source files directly.
-- Shared types affect both `api` and `web`. After changing `shared/`, build it
+- Shared types affect both `api` and `web`. After changing `packages/shared/`, build it
   and run root typechecking.
 - If user data types or migrations change, check the API migration and user
   schema guidance before editing.
-- Prefer existing domain logic in `shared/src/domain-logic/`, `web/src/lib/`,
+- Prefer existing domain logic in `packages/shared/src/domain-logic/`, `web/src/lib/`,
   and `api/src/libs/` before creating new utilities.
 
 ## Done Criteria

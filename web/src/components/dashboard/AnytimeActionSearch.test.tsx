@@ -1,14 +1,14 @@
-import { randomElementFromArray } from "@businessnjgovnavigator/shared/arrayHelpers";
-import { getMergedConfig, taskIdLicenseNameMapping } from "@businessnjgovnavigator/shared/index";
+import { randomElementFromArray } from "@businessnjgov/shared/arrayHelpers";
+import { getMergedConfig, taskIdLicenseNameMapping } from "@businessnjgov/shared/index";
 import {
   generateLicenseData,
   generateLicenseDetails,
   generateProfileData,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import type {
   AnytimeActionLicenseReinstatement,
   AnytimeActionTask,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { fireEvent, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { AnytimeActionSearch } from "@/components/dashboard/AnytimeActionSearch";

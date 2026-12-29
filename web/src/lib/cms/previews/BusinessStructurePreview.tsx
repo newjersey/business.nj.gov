@@ -1,5 +1,5 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
-import { generateBusiness, generateProfileData } from "@businessnjgovnavigator/shared/test";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
+import { generateBusiness, generateProfileData } from "@businessnjgov/shared/test";
 import type { ReactElement } from "react";
 import { BusinessStructureTask } from "@/components/tasks/business-structure/BusinessStructureTask";
 import { getPreviewSlug, type PreviewProps } from "@/lib/cms/helpers/previewHelpers";

@@ -1,7 +1,4 @@
-import type {
-  EmailConfirmationResponse,
-  EmailConfirmationSubmission,
-} from "@businessnjgovnavigator/shared";
+import type { EmailConfirmationResponse, EmailConfirmationSubmission } from "@businessnjgov/shared";
 import { ApiPowerAutomateClientFactory } from "@client/ApiPowerAutomateClientFactory";
 import type { HealthCheckMetadata, PowerAutomateEmailClient } from "@domain/types";
 import type { LogWriterType } from "@libs/logWriter";

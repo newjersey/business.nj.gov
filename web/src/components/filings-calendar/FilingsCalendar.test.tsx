@@ -8,10 +8,10 @@ import {
   OperatingPhases,
   randomInt,
   type TaxFilingCalendarEvent,
-} from "@businessnjgovnavigator/shared";
-import { OperatingPhaseId, taskIdLicenseNameMapping } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import * as getCurrentDateModule from "@businessnjgovnavigator/shared/dateHelpers";
+} from "@businessnjgov/shared";
+import { OperatingPhaseId, taskIdLicenseNameMapping } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import * as getCurrentDateModule from "@businessnjgov/shared/dateHelpers";
 import {
   generateLicenseData,
   generatePreferences,
@@ -19,12 +19,12 @@ import {
   generateTaxFilingData,
   generateXrayRegistrationData,
   randomLegalStructure,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import type {
   LicenseEventType,
   OperateReference,
   XrayRenewalCalendarEventType,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import type * as materialUi from "@mui/material";
 import { createTheme, ThemeProvider, useMediaQuery } from "@mui/material";
 import { fireEvent, render, screen, within } from "@testing-library/react";
@@ -73,9 +73,9 @@ jest.mock("@/lib/data-hooks/useUserData", () => ({ useUserData: jest.fn() }));
 jest.mock("@/lib/data-hooks/useRoadmap", () => ({ useRoadmap: jest.fn() }));
 jest.mock("next/compat/router", () => ({ useRouter: jest.fn() }));
 jest.mock("@/lib/utils/analytics", () => setupMockAnalytics());
-jest.mock("@businessnjgovnavigator/shared/dateHelpers", () => {
+jest.mock("@businessnjgov/shared/dateHelpers", () => {
   return {
-    ...jest.requireActual("@businessnjgovnavigator/shared/dateHelpers"),
+    ...jest.requireActual("@businessnjgov/shared/dateHelpers"),
     getCurrentDate: jest.fn(),
   };
 });

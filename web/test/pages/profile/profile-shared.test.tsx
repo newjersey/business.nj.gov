@@ -12,15 +12,15 @@ import {
   OperatingPhases,
   type ProfileData,
   randomInt,
-} from "@businessnjgovnavigator/shared";
-import { generateOwningProfileData, OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { generateOwningProfileData, OperatingPhaseId } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   filterRandomIndustry,
   generateFormationData,
   generateTaxFilingData,
-} from "@businessnjgovnavigator/shared/test";
-import type { ProfileTabs } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/test";
+import type { ProfileTabs } from "@businessnjgov/shared/types";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { act } from "react";
@@ -83,9 +83,9 @@ function setupMockAnalytics(): typeof analytics {
   };
 }
 
-jest.mock("../../../../shared/lib/packages/content/lib/industry.json", () => ({
+jest.mock("../../../../packages/shared/lib/content/lib/industry.json", () => ({
   industries: [
-    ...jest.requireActual("../../../../shared/lib/packages/content/lib/industry.json").industries,
+    ...jest.requireActual("../../../../packages/shared/lib/content/lib/industry.json").industries,
     {
       id: "test-industry-with-non-essential-questions",
       name: "test-industry-with-non-essential-questions",

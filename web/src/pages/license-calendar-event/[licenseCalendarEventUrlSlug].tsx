@@ -1,10 +1,10 @@
-import type { LicenseEventSubtype } from "@businessnjgovnavigator/shared";
+import type { LicenseEventSubtype } from "@businessnjgov/shared";
 import {
   type LicenseCalendarEventUrlSlugParameter,
   loadAllLicenseCalendarEventUrlSlugs,
   loadLicenseCalendarEventByUrlSlug,
-} from "@businessnjgovnavigator/shared/static";
-import type { LicenseEventType } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/static";
+import type { LicenseEventType } from "@businessnjgov/shared/types";
 import type { GetStaticPathsResult, GetStaticPropsResult } from "next";
 import type { ReactElement } from "react";
 import { PageSkeleton } from "@/components/njwds-layout/PageSkeleton";

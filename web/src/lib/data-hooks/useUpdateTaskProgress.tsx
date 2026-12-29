@@ -1,4 +1,4 @@
-import type { TaskProgress } from "@businessnjgovnavigator/shared";
+import type { TaskProgress } from "@businessnjgov/shared";
 import { useUserData } from "@/lib/data-hooks/useUserData";
 
 export const useUpdateTaskProgress = (): {

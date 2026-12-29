@@ -1,4 +1,4 @@
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
 
 type FormationFieldsContent = ConfigType["formation"]["fields"];
 type FormationFieldTextKey = "label" | "error";

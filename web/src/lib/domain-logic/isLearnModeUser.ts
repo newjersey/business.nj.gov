@@ -1,4 +1,4 @@
-import { getCurrentBusiness, type UserData } from "@businessnjgovnavigator/shared";
+import { getCurrentBusiness, type UserData } from "@businessnjgov/shared";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";
 
 export interface IntentFlowUserState {

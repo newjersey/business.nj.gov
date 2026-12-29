@@ -1,4 +1,4 @@
-import type { XrayRegistrationStatus } from "@businessnjgovnavigator/shared/xray";
+import type { XrayRegistrationStatus } from "@businessnjgov/shared/xray";
 import CheckCircleIcon from "@mui/icons-material/CheckCircle";
 import DangerousIcon from "@mui/icons-material/Dangerous";
 import WatchLaterIcon from "@mui/icons-material/WatchLater";

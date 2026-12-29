@@ -1,8 +1,5 @@
+import { getIndustries, type Industry } from "@businessnjgov/shared/lib/shared/src/industry";
 import { randomElementFromArray } from "@businessnjgovnavigator/cypress/support/helpers/helpers";
-import {
-  getIndustries,
-  type Industry,
-} from "@businessnjgovnavigator/shared/lib/shared/src/industry";
 
 export const homeBasedIndustries = getIndustries().filter((industry) => {
   return industry.industryOnboardingQuestions.canBeHomeBased && industry.canHavePermanentLocation;

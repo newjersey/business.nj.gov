@@ -1,5 +1,5 @@
 import { crtkEmailRouter } from "@api/crtkEmailRouter";
-import type { CrtkEmailMetadata } from "@businessnjgovnavigator/shared";
+import type { CrtkEmailMetadata } from "@businessnjgov/shared";
 import type { PowerAutomateEmailClient } from "@domain/types";
 import { setupExpress } from "@libs/express";
 import { DummyLogWriter, type LogWriterType } from "@libs/logWriter";

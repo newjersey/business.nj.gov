@@ -4,11 +4,8 @@ import {
   type LicenseSearchNameAndAddress,
   taskIdLicenseNameMapping,
   type UserData,
-} from "@businessnjgovnavigator/shared/";
-import type {
-  LicenseSearchError,
-  TaskWithLicenseTaskId,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/";
+import type { LicenseSearchError, TaskWithLicenseTaskId } from "@businessnjgov/shared/types";
 import { Box, Tab, Tabs } from "@mui/material";
 import type React from "react";
 import { type ReactElement, useEffect, useRef, useState } from "react";

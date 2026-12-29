@@ -16,10 +16,10 @@ import {
   type InputFile,
   type NameAvailability,
   SIGNER_NAME_MAX_CHAR,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { validateEmail } from "@businessnjgovnavigator/shared/stringHelpers";
-import type { FormationFieldErrorState } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { validateEmail } from "@businessnjgov/shared/stringHelpers";
+import type { FormationFieldErrorState } from "@businessnjgov/shared/types";
 import {
   isBusinessStartDateValid,
   isDateValid,

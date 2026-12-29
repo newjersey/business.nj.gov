@@ -1,5 +1,5 @@
-import { generateBusiness, generateUserData } from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { generateBusiness, generateUserData } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { render, screen } from "@testing-library/react";
 import { QUERIES } from "@/lib/domain-logic/routes";
 import UnsupportedPage from "@/pages/unsupported";

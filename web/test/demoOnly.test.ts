@@ -1,6 +1,6 @@
-import { loadAnytimeActionTasksByFileName } from "@businessnjgovnavigator/shared/static";
+import { loadAnytimeActionTasksByFileName } from "@businessnjgov/shared/static";
 import { nonEssentialQuestionsArray } from "../../packages/content/src/roadmaps/nonEssentialQuestions.json";
-import { LookupIndustryById } from "../../shared/lib/shared/src";
+import { LookupIndustryById } from "../../packages/shared/lib/shared/src";
 
 /*
  * Special test cases to ensure that demo-only content is not used in production

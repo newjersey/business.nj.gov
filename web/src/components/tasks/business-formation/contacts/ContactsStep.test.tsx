@@ -8,8 +8,8 @@ import {
   generateFormationMember,
   generateFormationSigner,
   generateFormationUSAddress,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import type * as materialUi from "@mui/material";
 import { screen } from "@testing-library/react";
 import { getPageHelper } from "@/components/tasks/business-formation/contacts/testHelpers";

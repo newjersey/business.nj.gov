@@ -1,4 +1,4 @@
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import type { Task } from "@businessnjgov/shared/types";
 import Link from "next/link";
 import { type ReactElement, useContext } from "react";
 import { Icon } from "@/components/njwds/Icon";

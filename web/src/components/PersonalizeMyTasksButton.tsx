@@ -1,4 +1,4 @@
-import type { ProfileTabs } from "@businessnjgovnavigator/shared/types";
+import type { ProfileTabs } from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import { useRouter } from "next/compat/router";
 import type { ReactElement } from "react";

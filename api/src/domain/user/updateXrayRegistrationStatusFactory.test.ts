@@ -1,4 +1,4 @@
-import type { XrayRegistrationStatus } from "@businessnjgovnavigator/shared";
+import type { XrayRegistrationStatus } from "@businessnjgov/shared";
 import type { UpdateXrayRegistration, XrayRegistrationStatusLookup } from "@domain/types";
 import { updateXrayRegistrationStatusFactory } from "@domain/user/updateXrayRegistrationStatusFactory";
 import { getCurrentDate } from "@shared/dateHelpers";

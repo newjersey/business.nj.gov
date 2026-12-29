@@ -2,13 +2,13 @@ import {
   type EmergencyTripPermitApplicationInfo,
   type EmergencyTripPermitFieldNames,
   generateNewEmergencyTripPermitData,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import {
   type EmergencyTripPermitFieldErrorState,
   FieldStateActionKind,
   type ReducedFieldStates,
   type StepperStep,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext, useState } from "react";
 import { CtaContainer } from "@/components/njwds-extended/cta/CtaContainer";

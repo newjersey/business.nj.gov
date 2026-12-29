@@ -1,4 +1,4 @@
-import type { StateObject } from "@businessnjgovnavigator/shared/";
+import type { StateObject } from "@businessnjgov/shared/";
 import { type ReactElement, useContext } from "react";
 import { ModifiedContent } from "@/components/ModifiedContent";
 import { StateDropdown } from "@/components/StateDropdown";

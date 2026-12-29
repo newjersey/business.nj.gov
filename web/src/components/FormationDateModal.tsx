@@ -1,5 +1,5 @@
-import { createEmptyProfileData, type ProfileData } from "@businessnjgovnavigator/shared";
-import { nexusLocationInNewJersey } from "@businessnjgovnavigator/shared/domain-logic/nexusLocationInNewJersey";
+import { createEmptyProfileData, type ProfileData } from "@businessnjgov/shared";
+import { nexusLocationInNewJersey } from "@businessnjgov/shared/domain-logic/nexusLocationInNewJersey";
 import { type ReactElement, useState } from "react";
 import { Content } from "@/components/Content";
 import { DateOfFormation } from "@/components/data-fields/DateOfFormation";

@@ -1,4 +1,4 @@
-import { generateProfileData, type ProfileDocuments } from "@businessnjgovnavigator/shared/";
+import { generateProfileData, type ProfileDocuments } from "@businessnjgov/shared/";
 import * as useDocumentsModule from "@/lib/data-hooks/useDocuments";
 
 const mockUseDocuments = (useDocumentsModule as jest.Mocked<typeof useDocumentsModule>)

@@ -1,11 +1,11 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts/configContext";
+import { getMergedConfig } from "@businessnjgov/shared/contexts/configContext";
 import type {
   MediaArea,
   Questionnaire,
   QuestionnaireConfig,
   QuestionnaireData,
   QuestionnaireFieldIds,
-} from "@businessnjgovnavigator/shared/environment";
+} from "@businessnjgov/shared/environment";
 import { mediaAreaToNotApplicableOption } from "@/components/tasks/environment-questionnaire/helpers";
 import { removeContextualInfoFormatting } from "@/lib/utils/content-helpers";
 

@@ -1,6 +1,6 @@
-import { generateProfileData, generateRoadmapTaskData } from "@businessnjgovnavigator/shared";
-import type { Roadmap } from "@businessnjgovnavigator/shared/types";
-import type { SectionType, TaskProgress } from "@businessnjgovnavigator/shared/userData";
+import { generateProfileData, generateRoadmapTaskData } from "@businessnjgov/shared";
+import type { Roadmap } from "@businessnjgov/shared/types";
+import type { SectionType, TaskProgress } from "@businessnjgov/shared/userData";
 import { render } from "@testing-library/react";
 import {
   type CurrentAndNextSection,

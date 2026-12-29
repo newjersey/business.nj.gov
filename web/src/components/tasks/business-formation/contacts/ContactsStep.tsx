@@ -3,7 +3,7 @@ import {
   createEmptyFormationIncorporator,
   type FormationIncorporator,
   incorporationLegalStructures,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import { type ReactElement, useContext } from "react";
 import { ScrollableFormFieldWrapper } from "@/components/data-fields/ScrollableFormFieldWrapper";
 import { Addresses } from "@/components/tasks/business-formation/contacts/Addresses";

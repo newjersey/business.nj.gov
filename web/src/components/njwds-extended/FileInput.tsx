@@ -1,4 +1,4 @@
-import type { AcceptedFileType, InputFile } from "@businessnjgovnavigator/shared";
+import type { AcceptedFileType, InputFile } from "@businessnjgov/shared";
 import { type ReactElement, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { flipObject, templateEval } from "@/lib/utils/helpers";
 

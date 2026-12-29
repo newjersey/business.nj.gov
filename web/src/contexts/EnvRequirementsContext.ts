@@ -2,7 +2,7 @@ import {
   generateEmptyEnvironmentQuestionnaireData,
   type MediaArea,
   type QuestionnaireData,
-} from "@businessnjgovnavigator/shared/environment";
+} from "@businessnjgov/shared/environment";
 import type React from "react";
 import { createContext, type FormEvent } from "react";
 

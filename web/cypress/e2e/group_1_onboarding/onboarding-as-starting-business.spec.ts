@@ -1,4 +1,3 @@
-import { completeNewBusinessOnboarding } from "@businessnjgovnavigator/cypress/support/helpers/helpers-onboarding";
 import {
   type CarServiceType,
   carServiceOptions,
@@ -6,7 +5,8 @@ import {
   type PropertyLeaseType,
   type ResidentialConstructionType,
   randomInt,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
+import { completeNewBusinessOnboarding } from "@businessnjgovnavigator/cypress/support/helpers/helpers-onboarding";
 import {
   completeEmploymentAgencyOnboarding,
   randomElementFromArray,

@@ -1,5 +1,5 @@
-import { createEmptyUser } from "@businessnjgovnavigator/shared/businessUser";
-import { createEmptyUserData } from "@businessnjgovnavigator/shared/userData";
+import { createEmptyUser } from "@businessnjgov/shared/businessUser";
+import { createEmptyUserData } from "@businessnjgov/shared/userData";
 import { useRouter } from "next/compat/router";
 import { type ReactElement, useContext } from "react";
 import { PrimaryButton } from "@/components/njwds-extended/PrimaryButton";

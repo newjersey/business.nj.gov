@@ -14,7 +14,7 @@
     "types": ["node", "jest"],
     "skipLibCheck": true,
     "paths": {
-      "@businessnjgov/content/*": ["../packages/content/src/*"]
+      "@businessnjgov/content/*": ["../content/src/*"]
     },
     // `web` imports types from lib/shared/src. Without this, output moves and `web` can read stale types.
     "rootDir": ".."

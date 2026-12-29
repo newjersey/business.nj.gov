@@ -1,6 +1,6 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { getCurrentDate } from "@businessnjgovnavigator/shared/dateHelpers";
-import type { XrayRegistrationStatus } from "@businessnjgovnavigator/shared/xray";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { getCurrentDate } from "@businessnjgov/shared/dateHelpers";
+import type { XrayRegistrationStatus } from "@businessnjgov/shared/xray";
 import { fireEvent, render, screen } from "@testing-library/react";
 import dayjs from "dayjs";
 import localizedFormat from "dayjs/plugin/localizedFormat";

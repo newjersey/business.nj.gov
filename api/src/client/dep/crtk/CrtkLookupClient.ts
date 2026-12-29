@@ -1,4 +1,4 @@
-import type { CrtkBusinessDetails, CrtkData, CrtkEntry } from "@businessnjgovnavigator/shared";
+import type { CrtkBusinessDetails, CrtkData, CrtkEntry } from "@businessnjgov/shared";
 import type { CrtkSearch, CrtkStatusLookup } from "@domain/types";
 import type { LogWriterType } from "@libs/logWriter";
 

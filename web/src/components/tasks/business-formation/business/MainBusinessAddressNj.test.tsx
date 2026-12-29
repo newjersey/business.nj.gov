@@ -1,10 +1,10 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   castPublicFilingLegalTypeToFormationType,
   type FormationFormData,
   type PublicFilingLegalType,
-} from "@businessnjgovnavigator/shared/formationData";
-import { generateBusiness, generateFormationFormData } from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/formationData";
+import { generateBusiness, generateFormationFormData } from "@businessnjgov/shared/test";
 import type * as materialUi from "@mui/material";
 import { fireEvent, screen } from "@testing-library/react";
 import { displayContent } from "@/components/tasks/business-formation/contacts/testHelpers";

@@ -2,7 +2,7 @@ import {
   type FormationFields,
   generateFormationFormData,
   randomFormationLegalType,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import { validatedFieldsForUser } from "@/components/tasks/business-formation/validatedFieldsForUser";
 
 describe("validatedFieldsForUser", () => {

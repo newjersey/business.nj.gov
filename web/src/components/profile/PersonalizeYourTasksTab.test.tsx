@@ -1,6 +1,6 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { ProfileData } from "@businessnjgovnavigator/shared/profileData";
-import { generateProfileData } from "@businessnjgovnavigator/shared/test";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { ProfileData } from "@businessnjgov/shared/profileData";
+import { generateProfileData } from "@businessnjgov/shared/test";
 import { fireEvent, screen, within } from "@testing-library/react";
 import type React from "react";
 import { PersonalizeYourTasksTab } from "@/components/profile/PersonalizeYourTasksTab";

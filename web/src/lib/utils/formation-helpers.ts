@@ -1,8 +1,5 @@
-import {
-  arrayOfCountriesObjects,
-  foreignCorpLegalStructures,
-} from "@businessnjgovnavigator/shared";
-import type { FormationFormData } from "@businessnjgovnavigator/shared/";
+import { arrayOfCountriesObjects, foreignCorpLegalStructures } from "@businessnjgov/shared";
+import type { FormationFormData } from "@businessnjgov/shared/";
 
 export const getAddressCity = (formationFormData: FormationFormData): string | undefined => {
   return formationFormData.businessLocationType === "NJ"

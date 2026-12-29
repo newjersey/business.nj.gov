@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { getProfileErrorAlertText } from "@/components/profile/getProfileErrorAlertText";
 import { templateEval } from "@/lib/utils/helpers";
 

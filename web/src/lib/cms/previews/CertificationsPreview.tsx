@@ -1,4 +1,4 @@
-import type { Certification } from "@businessnjgovnavigator/shared/types";
+import type { Certification } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { OpportunityCard } from "@/components/dashboard/OpportunityCard";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

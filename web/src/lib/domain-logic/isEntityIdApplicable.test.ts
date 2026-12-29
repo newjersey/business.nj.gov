@@ -1,4 +1,4 @@
-import { LegalStructures } from "@businessnjgovnavigator/shared/";
+import { LegalStructures } from "@businessnjgov/shared/";
 import { isEntityIdApplicable } from "./isEntityIdApplicable";
 
 describe("isEntityIdApplicable", () => {

@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared";
+import { getMergedConfig } from "@businessnjgov/shared";
 import type * as materialUi from "@mui/material";
 import { useMediaQuery } from "@mui/material";
 import { fireEvent, getDefaultNormalizer, screen, within } from "@testing-library/react";

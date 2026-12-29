@@ -1,4 +1,4 @@
-import type { Certification, Funding } from "@businessnjgovnavigator/shared/types";
+import type { Certification, Funding } from "@businessnjgov/shared/types";
 import { Tab, Tabs } from "@mui/material";
 import * as React from "react";
 import { type ReactElement, type ReactNode, useEffect } from "react";

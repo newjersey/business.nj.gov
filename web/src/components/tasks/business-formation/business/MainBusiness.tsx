@@ -1,4 +1,4 @@
-import { corpLegalStructures } from "@businessnjgovnavigator/shared/";
+import { corpLegalStructures } from "@businessnjgov/shared/";
 import { type ReactElement, useContext, useMemo } from "react";
 import { ScrollableFormFieldWrapper } from "@/components/data-fields/ScrollableFormFieldWrapper";
 import { BusinessFormationTextField } from "@/components/tasks/business-formation/BusinessFormationTextField";

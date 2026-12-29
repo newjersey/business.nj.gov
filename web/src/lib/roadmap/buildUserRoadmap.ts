@@ -5,9 +5,9 @@ import {
   LookupLegalStructureById,
   type ProfileData,
   type RoadmapTaskData,
-} from "@businessnjgovnavigator/shared";
-import { nexusLocationInNewJersey } from "@businessnjgovnavigator/shared/domain-logic/nexusLocationInNewJersey";
-import type { Roadmap } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { nexusLocationInNewJersey } from "@businessnjgov/shared/domain-logic/nexusLocationInNewJersey";
+import type { Roadmap } from "@businessnjgov/shared/types";
 import { getIsApplicableToFunctionByFieldName } from "@/lib/domain-logic/essentialQuestions";
 import { getNaicsDisplayMd } from "@/lib/domain-logic/getNaicsDisplayMd";
 import {

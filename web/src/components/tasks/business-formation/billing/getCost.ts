@@ -1,5 +1,5 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { FormationLegalType } from "@businessnjgovnavigator/shared/formationData";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { FormationLegalType } from "@businessnjgov/shared/formationData";
 import { getLegalTypeOverride } from "@/components/tasks/business-formation/formationFieldContent";
 
 type FormationDocumentField =

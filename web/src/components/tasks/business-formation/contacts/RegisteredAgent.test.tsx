@@ -1,5 +1,5 @@
-import { generateMunicipality } from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { generateMunicipality } from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import type * as materialUi from "@mui/material";
 import { screen, waitFor } from "@testing-library/react";
 import { getPageHelper } from "@/components/tasks/business-formation/contacts/testHelpers";

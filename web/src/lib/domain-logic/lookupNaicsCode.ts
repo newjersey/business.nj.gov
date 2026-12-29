@@ -1,4 +1,4 @@
-import type { NaicsCodeObject } from "@businessnjgovnavigator/shared/types";
+import type { NaicsCodeObject } from "@businessnjgov/shared/types";
 import NaicsCodes from "@/lib/static/records/naics2022.json";
 
 export const lookupNaicsCode = (code: string): NaicsCodeObject | undefined => {

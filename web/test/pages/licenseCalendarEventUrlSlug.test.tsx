@@ -3,10 +3,10 @@ import {
   getCurrentDate,
   type LicenseEventSubtype,
   randomElementFromArray,
-} from "@businessnjgovnavigator/shared";
-import { taskIdLicenseNameMapping } from "@businessnjgovnavigator/shared/";
-import { generateLicenseData } from "@businessnjgovnavigator/shared/test";
-import type { LicenseEventType } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { taskIdLicenseNameMapping } from "@businessnjgov/shared/";
+import { generateLicenseData } from "@businessnjgov/shared/test";
+import type { LicenseEventType } from "@businessnjgov/shared/types";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { render, screen } from "@testing-library/react";
 import LicenseCalendarEventPage from "@/pages/license-calendar-event/[licenseCalendarEventUrlSlug]";

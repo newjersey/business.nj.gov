@@ -3,12 +3,12 @@ import {
   getCurrentDate,
   LookupLegalStructureById,
   LookupOperatingPhaseById,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import type {
   LicenseEventType,
   OperateReference,
   XrayRenewalCalendarEventType,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import { useMediaQuery } from "@mui/material";
 import { type ReactElement, useState } from "react";
 import { ArrowTooltip } from "@/components/ArrowTooltip";

@@ -2,10 +2,10 @@ import {
   LookupSectorTypeById,
   type SectorType,
   arrayOfSectors as sectors,
-} from "@businessnjgovnavigator/shared";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
-import { LookupOperatingPhaseById } from "@businessnjgovnavigator/shared/operatingPhase";
-import type { FormContextFieldProps } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
+import { LookupOperatingPhaseById } from "@businessnjgov/shared/operatingPhase";
+import type { FormContextFieldProps } from "@businessnjgov/shared/types";
 import { Autocomplete, TextField } from "@mui/material";
 import { orderBy } from "lodash";
 import type React from "react";

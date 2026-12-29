@@ -21,7 +21,7 @@ Default `Innov-Prod` to `prod`. Require `--stage` for `content` and `testing`.
 - API handlers, clients, and log emitters: `api/src/`
 - Static-site application and logging: `packages/static-site/`
 - Frontend request behavior: `web/src/`
-- Shared domain and migration types: `shared/src/`
+- Shared domain and migration types: `packages/shared/src/`
 
 Search these sources before assuming that a resource name, alarm threshold, log
 group, or metric remains current.

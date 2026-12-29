@@ -1,8 +1,5 @@
-import type { ProfileData } from "@businessnjgovnavigator/shared/index";
-import type {
-  ProfileContentField,
-  profileFieldsFromConfig,
-} from "@businessnjgovnavigator/shared/types";
+import type { ProfileData } from "@businessnjgov/shared/index";
+import type { ProfileContentField, profileFieldsFromConfig } from "@businessnjgov/shared/types";
 import { FormControl, FormControlLabel, Radio, RadioGroup } from "@mui/material";
 import type React from "react";
 import { type ReactElement, useContext } from "react";

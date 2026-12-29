@@ -1,5 +1,5 @@
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
-import type { CheckoffStatus } from "@businessnjgovnavigator/shared/license";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
+import type { CheckoffStatus } from "@businessnjgov/shared/license";
 import type { ReactElement } from "react";
 import { Icon } from "@/components/njwds/Icon";
 import { useConfig } from "@/lib/data-hooks/useConfig";

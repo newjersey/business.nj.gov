@@ -1,4 +1,4 @@
-import type { CallToActionHyperlink } from "@businessnjgovnavigator/shared/types";
+import type { CallToActionHyperlink } from "@businessnjgov/shared/types";
 import { Accordion, AccordionDetails, AccordionSummary } from "@mui/material";
 import { type ReactElement, type ReactNode, useState } from "react";
 import { Content } from "@/components/Content";

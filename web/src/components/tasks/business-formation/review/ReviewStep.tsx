@@ -1,4 +1,4 @@
-import { corpLegalStructures } from "@businessnjgovnavigator/shared/formationData";
+import { corpLegalStructures } from "@businessnjgov/shared/formationData";
 import { type ReactElement, useContext } from "react";
 import { Content } from "@/components/Content";
 import { Alert } from "@/components/njwds-extended/Alert";

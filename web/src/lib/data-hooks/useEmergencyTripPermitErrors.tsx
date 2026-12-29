@@ -1,5 +1,5 @@
-import type { EmergencyTripPermitUserEnteredFieldNames } from "@businessnjgovnavigator/shared";
-import type { EmergencyTripPermitStepNames } from "@businessnjgovnavigator/shared/types";
+import type { EmergencyTripPermitUserEnteredFieldNames } from "@businessnjgov/shared";
+import type { EmergencyTripPermitStepNames } from "@businessnjgov/shared/types";
 import { useContext } from "react";
 import { getErrorStateForEmergencyTripPermitField } from "@/components/tasks/abc-emergency-trip-permit/fields/getErrorStateForEmergencyTripPermitField";
 import { getStepFromFieldName } from "@/components/tasks/abc-emergency-trip-permit/steps/EmergencyTripPermitStepsConfiguration";

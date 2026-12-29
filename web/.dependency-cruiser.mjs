@@ -40,11 +40,11 @@ export default {
     },
     {
       from: {},
-      to: { path: "@businessnjgovnavigator/shared" },
+      to: { path: "@businessnjgov/shared" },
     },
     {
       from: {},
-      to: { path: "@businessnjgovnavigator/shared/dateHelpers" },
+      to: { path: "@businessnjgov/shared/dateHelpers" },
     },
     {
       from: {},
@@ -319,7 +319,7 @@ export default {
       to: { path: "dayjs" },
     },
     {
-      from: { path: "../shared" },
+      from: { path: "../packages/shared" },
       to: { path: "uuid" },
     },
     {
@@ -331,8 +331,8 @@ export default {
       to: { path: "lib" },
     },
     {
-      from: { path: "../shared/src" },
-      to: { path: "../shared/src" },
+      from: { path: "../packages/shared/src" },
+      to: { path: "../packages/shared/src" },
     },
     {
       from: { path: "src/scripts" },
@@ -344,11 +344,11 @@ export default {
     },
     {
       from: { path: "src/scripts" },
-      to: { path: "../shared" },
+      to: { path: "../packages/shared" },
     },
     {
       from: { path: "../packages/content/build.ts" },
-      to: { path: "../shared" },
+      to: { path: "../packages/shared" },
       comment:
         "Allow content build script to import from shared (build script is standalone executable)",
     },

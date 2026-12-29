@@ -4,14 +4,10 @@ import type {
   ProfileData,
   TaskProgress,
   UserData,
-} from "@businessnjgovnavigator/shared";
-import { type ConfigType, getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { getCurrentBusiness } from "@businessnjgovnavigator/shared/domain-logic/getCurrentBusiness";
-import type {
-  FlowType,
-  NaicsCodeObject,
-  OnboardingStatus,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { type ConfigType, getMergedConfig } from "@businessnjgov/shared/contexts";
+import { getCurrentBusiness } from "@businessnjgov/shared/domain-logic/getCurrentBusiness";
+import type { FlowType, NaicsCodeObject, OnboardingStatus } from "@businessnjgov/shared/types";
 import { useEffect, useRef } from "react";
 import NaicsCodes from "@/lib/static/records/naics2022.json";
 

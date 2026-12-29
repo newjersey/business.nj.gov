@@ -1,4 +1,4 @@
-import type { XrayRenewalCalendarEventType } from "@businessnjgovnavigator/shared/types";
+import type { XrayRenewalCalendarEventType } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Xray } from "@/components/xray/Xray";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

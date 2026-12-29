@@ -3,8 +3,8 @@ import {
   type HousingRegistrationRequestLookupResponse,
   parseDate,
   toProperCase,
-} from "@businessnjgovnavigator/shared";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import type { Task } from "@businessnjgov/shared/types";
 import { Box } from "@mui/material";
 import type { ReactElement } from "react";
 import { HorizontalLine } from "@/components/HorizontalLine";

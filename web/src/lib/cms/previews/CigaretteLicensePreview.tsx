@@ -1,5 +1,5 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
-import type { TaskWithLicenseTaskId } from "@businessnjgovnavigator/shared/types";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
+import type { TaskWithLicenseTaskId } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { CigaretteLicense } from "@/components/tasks/cigarette-license/CigaretteLicense";
 import { CigaretteLicenseAlert } from "@/components/tasks/cigarette-license/CigaretteLicenseAlert";

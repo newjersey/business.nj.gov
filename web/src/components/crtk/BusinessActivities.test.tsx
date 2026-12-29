@@ -1,9 +1,9 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateUser,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { BusinessActivities } from "@/components/crtk/BusinessActivities";
 import { generateCrtkData } from "@/test/factories";

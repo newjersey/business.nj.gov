@@ -1,9 +1,9 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import {
   generateBusiness,
   generateFormationData,
   generateGetFilingResponse,
-} from "@businessnjgovnavigator/shared/test";
+} from "@businessnjgov/shared/test";
 import type { ReactElement } from "react";
 import { FormationSuccessPage } from "@/components/tasks/business-formation/success/FormationSuccessPage";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

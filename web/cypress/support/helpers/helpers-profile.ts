@@ -1,4 +1,9 @@
 import {
+  type Industry,
+  LookupLegalStructureById,
+  LookupSectorTypeById,
+} from "@businessnjgov/shared/";
+import {
   answerIndustrySpecificQuestions,
   deriveIndustrySpecificAnswers,
 } from "@businessnjgovnavigator/cypress/support/helpers/helpers-industry-specific-questions";
@@ -9,11 +14,6 @@ import type {
   ForeignProfileData,
   StartingProfileData,
 } from "@businessnjgovnavigator/cypress/support/types";
-import {
-  type Industry,
-  LookupLegalStructureById,
-  LookupSectorTypeById,
-} from "@businessnjgovnavigator/shared/";
 import { formatTaxId } from "@/lib/domain-logic/formatTaxId";
 
 export const checkNewBusinessProfilePage = ({

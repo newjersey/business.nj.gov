@@ -1,5 +1,5 @@
-import { generateProfileData } from "@businessnjgovnavigator/shared/test";
-import type { ProfileContentField } from "@businessnjgovnavigator/shared/types";
+import { generateProfileData } from "@businessnjgov/shared/test";
+import type { ProfileContentField } from "@businessnjgov/shared/types";
 import { NonEssentialQuestionForPersonas } from "@/components/data-fields/non-essential-questions/nonEssentialQuestionsHelpers";
 import analytics from "@/lib/utils/analytics";
 import { useIntersectionOnElement } from "@/lib/utils/useIntersectionOnElement";

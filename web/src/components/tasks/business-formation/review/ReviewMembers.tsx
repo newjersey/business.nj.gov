@@ -1,4 +1,4 @@
-import { corpLegalStructures } from "@businessnjgovnavigator/shared/";
+import { corpLegalStructures } from "@businessnjgov/shared/";
 import { type ReactElement, useContext } from "react";
 import { ReviewLineItem } from "@/components/tasks/review-screen-components/ReviewLineItem";
 import { ReviewSubSection } from "@/components/tasks/review-screen-components/ReviewSubSection";

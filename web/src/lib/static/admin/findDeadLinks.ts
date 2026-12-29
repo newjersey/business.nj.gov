@@ -1,11 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import { loadTaskDependenciesFile } from "@businessnjgovnavigator/shared/static";
-import type {
-  CMSMap,
-  IndustryRoadmap,
-  TaskDependencies,
-} from "@businessnjgovnavigator/shared/types";
+import { loadTaskDependenciesFile } from "@businessnjgov/shared/static";
+import type { CMSMap, IndustryRoadmap, TaskDependencies } from "@businessnjgov/shared/types";
 import matter from "gray-matter";
 import remarkParse from "remark-parse";
 import { unified } from "unified";

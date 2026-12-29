@@ -1,7 +1,4 @@
-import {
-  createEmptyProfileData,
-  type ProfileData,
-} from "@businessnjgovnavigator/shared/profileData";
+import { createEmptyProfileData, type ProfileData } from "@businessnjgov/shared/profileData";
 import { type ReactElement, useState } from "react";
 import { Content } from "@/components/Content";
 import { FieldLabelDescriptionOnly } from "@/components/field-labels/FieldLabelDescriptionOnly";

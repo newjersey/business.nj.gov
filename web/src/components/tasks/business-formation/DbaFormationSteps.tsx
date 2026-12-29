@@ -1,4 +1,4 @@
-import type { DbaStepNames } from "@businessnjgovnavigator/shared/types";
+import type { DbaStepNames } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { DbaFormationStepsConfiguration } from "@/components/tasks/business-formation/DbaFormationStepsConfiguration";
 import { Authorization } from "@/components/tasks/business-formation/dba/Authorization";

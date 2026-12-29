@@ -1,4 +1,4 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import { LinearProgress } from "@mui/material";
 import type { GetServerSidePropsResult } from "next";
 import { type ReactElement, useCallback, useEffect, useRef, useState } from "react";

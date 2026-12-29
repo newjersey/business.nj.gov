@@ -1,4 +1,4 @@
-import type { FlowType, OnboardingErrors } from "@businessnjgovnavigator/shared/types";
+import type { FlowType, OnboardingErrors } from "@businessnjgov/shared/types";
 import type { ReactNode } from "react";
 import { BusinessPersonaQuestion } from "@/components/data-fields/BusinessPersonaQuestion";
 import { ForeignBusinessTypeField } from "@/components/data-fields/ForeignBusinessTypeField";

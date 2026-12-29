@@ -1,5 +1,5 @@
-import type { FieldsForErrorHandling } from "@businessnjgovnavigator/shared";
-import type { FormationStepNames } from "@businessnjgovnavigator/shared/types";
+import type { FieldsForErrorHandling } from "@businessnjgov/shared";
+import type { FormationStepNames } from "@businessnjgov/shared/types";
 
 export const getStepForField = (field: FieldsForErrorHandling): FormationStepNames => {
   switch (field) {

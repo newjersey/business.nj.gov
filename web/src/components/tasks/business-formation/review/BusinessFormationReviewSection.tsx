@@ -1,4 +1,4 @@
-import type { FormationStepNames } from "@businessnjgovnavigator/shared/types";
+import type { FormationStepNames } from "@businessnjgov/shared/types";
 import { type ReactElement, type ReactNode, useContext } from "react";
 import { LookupStepIndexByName } from "@/components/tasks/business-formation/BusinessFormationStepsConfiguration";
 import { ReviewSection } from "@/components/tasks/review-screen-components/ReviewSection";

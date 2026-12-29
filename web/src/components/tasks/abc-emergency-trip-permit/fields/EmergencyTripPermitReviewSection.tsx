@@ -1,4 +1,4 @@
-import type { EmergencyTripPermitStepNames } from "@businessnjgovnavigator/shared/types";
+import type { EmergencyTripPermitStepNames } from "@businessnjgov/shared/types";
 import { type ReactElement, type ReactNode, useContext } from "react";
 import { LookupStepIndexByName } from "@/components/tasks/abc-emergency-trip-permit/steps/EmergencyTripPermitStepsConfiguration";
 import { ReviewSection } from "@/components/tasks/review-screen-components/ReviewSection";

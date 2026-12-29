@@ -1,5 +1,5 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
-import { getIndustries, type Industry } from "@businessnjgovnavigator/shared/industry";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
+import { getIndustries, type Industry } from "@businessnjgov/shared/industry";
 import type { ReactElement } from "react";
 import { StarterKitsBody } from "@/components/starter-kits/StarterKitsBody";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

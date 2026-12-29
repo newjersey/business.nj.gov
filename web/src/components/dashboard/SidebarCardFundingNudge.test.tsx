@@ -6,9 +6,9 @@ import {
   OperatingPhaseId,
   OperatingPhases,
   type UserData,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { SIDEBAR_CARDS } from "@businessnjgovnavigator/shared/domain-logic/sidebarCards";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { SIDEBAR_CARDS } from "@businessnjgov/shared/domain-logic/sidebarCards";
 import {
   generateBusiness,
   generateFormationData,
@@ -19,9 +19,9 @@ import {
   generateUserDataForBusiness,
   randomIndustry,
   randomLegalStructure,
-} from "@businessnjgovnavigator/shared/test";
-import type { SidebarCardContent } from "@businessnjgovnavigator/shared/types";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { SidebarCardContent } from "@businessnjgov/shared/types";
+import type { Business } from "@businessnjgov/shared/userData";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { SidebarCardFundingNudge } from "@/components/dashboard/SidebarCardFundingNudge";
 import * as api from "@/lib/api-client/apiClient";

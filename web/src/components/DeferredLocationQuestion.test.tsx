@@ -1,12 +1,12 @@
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import type { Municipality } from "@businessnjgovnavigator/shared/municipality";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import type { Municipality } from "@businessnjgov/shared/municipality";
 import {
   generateBusiness,
   generateMunicipality,
   generateProfileData,
   generateUserDataForBusiness,
-} from "@businessnjgovnavigator/shared/test";
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/test";
+import type { Business } from "@businessnjgov/shared/userData";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { DeferredLocationQuestion } from "@/components/DeferredLocationQuestion";
 import { MunicipalitiesContext } from "@/contexts/municipalitiesContext";

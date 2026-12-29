@@ -19,8 +19,8 @@ import {
   type UnlinkTaxIdResponse,
   type UserData,
   type XrayRegistrationStatusResponse,
-} from "@businessnjgovnavigator/shared";
-import type { SelfRegResponse } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import type { SelfRegResponse } from "@businessnjgov/shared/types";
 import axios, { type AxiosError, type AxiosRequestConfig } from "axios";
 import { getCurrentToken } from "@/lib/auth/sessionHelper";
 import { phaseChangeAnalytics, setPhaseDimension } from "@/lib/utils/analytics-helpers";

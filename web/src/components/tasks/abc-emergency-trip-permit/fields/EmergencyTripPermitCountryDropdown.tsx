@@ -1,7 +1,7 @@
 import type {
   CountriesObject,
   EmergencyTripPermitUserEnteredFieldNames,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import { type ReactElement, useContext } from "react";
 import { CountryDropdown } from "@/components/CountryDropdown";
 import { EmergencyTripPermitContext } from "@/contexts/EmergencyTripPermitContext";

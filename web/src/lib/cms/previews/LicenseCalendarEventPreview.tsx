@@ -1,10 +1,10 @@
-import type { LicenseCalendarEvent } from "@businessnjgovnavigator/shared/";
+import type { LicenseCalendarEvent } from "@businessnjgov/shared/";
 import {
   generateBusiness,
   generateLicenseDetails,
   generateProfileData,
-} from "@businessnjgovnavigator/shared/test";
-import type { LicenseEventType } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/test";
+import type { LicenseEventType } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { LicenseEvent } from "@/components/filings-calendar/LicenseEvent";
 import { LicenseElement } from "@/components/tasks/license-calendar-event/LicenseCalendarEventElement";

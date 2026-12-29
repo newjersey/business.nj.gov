@@ -1,4 +1,4 @@
-import type { Business } from "@businessnjgovnavigator/shared/userData";
+import type { Business } from "@businessnjgov/shared/userData";
 import type { ReactElement } from "react";
 import { Heading } from "@/components/njwds-extended/Heading";
 import { useConfig } from "@/lib/data-hooks/useConfig";

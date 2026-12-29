@@ -11,9 +11,9 @@ import {
   getIndustries,
   OperatingPhases,
   randomElementFromArray,
-} from "@businessnjgovnavigator/shared";
-import { type OperatingPhase, OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
+} from "@businessnjgov/shared";
+import { type OperatingPhase, OperatingPhaseId } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
 import type {
   AnytimeActionLicenseReinstatement,
   AnytimeActionTask,
@@ -21,7 +21,7 @@ import type {
   OperateReference,
   RoadmapDisplayContent,
   SidebarCardContent,
-} from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared/types";
 import type * as materialUi from "@mui/material";
 import { createTheme, ThemeProvider, useMediaQuery } from "@mui/material";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";

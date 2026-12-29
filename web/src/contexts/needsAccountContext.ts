@@ -1,4 +1,4 @@
-import type { RegistrationStatus } from "@businessnjgovnavigator/shared/businessUser";
+import type { RegistrationStatus } from "@businessnjgov/shared/businessUser";
 import { createContext } from "react";
 import { IsAuthenticated } from "@/lib/auth/AuthContext";
 

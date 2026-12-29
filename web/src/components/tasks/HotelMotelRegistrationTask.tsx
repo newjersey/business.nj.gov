@@ -1,8 +1,8 @@
 import type {
   HousingAddress,
   HousingRegistrationRequestLookupResponse,
-} from "@businessnjgovnavigator/shared";
-import type { HotelMotelRegistrationSearchError, Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import type { HotelMotelRegistrationSearchError, Task } from "@businessnjgov/shared/types";
 import { Box, Tab, Tabs } from "@mui/material";
 import type React from "react";
 import { type ReactElement, useContext, useState } from "react";

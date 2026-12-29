@@ -1,5 +1,5 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
-import type { AnytimeActionTask } from "@businessnjgovnavigator/shared/types";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
+import type { AnytimeActionTask } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { GovernmentContractingElement } from "@/components/tasks/anytime-action/government-contracting/GovernmentContractingElement";
 import type { PreviewProps } from "@/lib/cms/helpers/previewHelpers";

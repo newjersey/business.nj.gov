@@ -1,4 +1,4 @@
-import type { SectionType } from "@businessnjgovnavigator/shared";
+import type { SectionType } from "@businessnjgov/shared";
 import { Accordion, AccordionDetails, AccordionSummary } from "@mui/material";
 import type { ReactElement, ReactNode } from "react";
 import { Icon } from "@/components/njwds/Icon";

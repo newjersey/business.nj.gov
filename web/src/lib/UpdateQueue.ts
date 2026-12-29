@@ -11,7 +11,7 @@ import type {
   TaxFilingData,
   UserData,
   XrayData,
-} from "@businessnjgovnavigator/shared";
+} from "@businessnjgov/shared";
 import analytics from "@/lib/utils/analytics";
 
 export interface UpdateQueue {

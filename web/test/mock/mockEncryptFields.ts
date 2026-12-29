@@ -2,8 +2,8 @@ import {
   getCurrentBusiness,
   maskingCharacter,
   modifyCurrentBusiness,
-} from "@businessnjgovnavigator/shared/index";
-import type { UserData } from "@businessnjgovnavigator/shared/userData";
+} from "@businessnjgov/shared/index";
+import type { UserData } from "@businessnjgov/shared/userData";
 
 export const maskTaxId = (taxId: string): string => {
   return taxId.length === 12

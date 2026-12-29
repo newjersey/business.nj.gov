@@ -1,7 +1,7 @@
-import type { BusinessPersona } from "@businessnjgovnavigator/shared";
-import { OperatingPhaseId } from "@businessnjgovnavigator/shared/";
-import type { ConfigType } from "@businessnjgovnavigator/shared/contexts";
-import type { FormContextFieldProps } from "@businessnjgovnavigator/shared/types";
+import type { BusinessPersona } from "@businessnjgov/shared";
+import { OperatingPhaseId } from "@businessnjgov/shared/";
+import type { ConfigType } from "@businessnjgov/shared/contexts";
+import type { FormContextFieldProps } from "@businessnjgov/shared/types";
 import { FormControl, FormControlLabel, Radio, RadioGroup } from "@mui/material";
 import type React from "react";
 import { type ReactElement, useContext, useEffect } from "react";

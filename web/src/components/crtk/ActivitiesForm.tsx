@@ -1,5 +1,5 @@
-import type { CrtkEmailMetadata } from "@businessnjgovnavigator/shared/crtk";
-import { validateEmail } from "@businessnjgovnavigator/shared/stringHelpers";
+import type { CrtkEmailMetadata } from "@businessnjgov/shared/crtk";
+import { validateEmail } from "@businessnjgov/shared/stringHelpers";
 import { type ReactElement, useState } from "react";
 import { GenericTextField } from "@/components/GenericTextField";
 import { ModalTwoButton } from "@/components/ModalTwoButton";

@@ -8,7 +8,7 @@ import {
   NexusBusinessTypeIds,
   RemoteSellerBusinessTypeIds,
   RemoteWorkerBusinessTypeIds,
-} from "@businessnjgovnavigator/shared/";
+} from "@businessnjgov/shared/";
 import {
   isDomesticEmployerBusiness,
   isNexusBusiness,

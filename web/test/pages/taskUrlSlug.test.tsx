@@ -6,9 +6,9 @@ import {
   generateProfileData,
   generateUserDataForBusiness,
   LookupTaskAgencyById,
-} from "@businessnjgovnavigator/shared";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { createEmptyTaskDisplayContent, type Task } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { createEmptyTaskDisplayContent, type Task } from "@businessnjgov/shared/types";
 import * as materialUi from "@mui/material";
 import { useMediaQuery } from "@mui/material";
 import { fireEvent, render, screen } from "@testing-library/react";
@@ -46,7 +46,7 @@ jest.mock("@mui/material", () => mockMaterialUI());
 jest.mock("next/compat/router", () => ({ useRouter: jest.fn() }));
 jest.mock("@/lib/data-hooks/useUserData", () => ({ useUserData: jest.fn() }));
 jest.mock("@/lib/data-hooks/useRoadmap", () => ({ useRoadmap: jest.fn() }));
-jest.mock("@businessnjgovnavigator/shared/static", () => ({
+jest.mock("@businessnjgov/shared/static", () => ({
   loadAllHousingMunicipalities: jest.fn(),
   loadAllMunicipalities: jest.fn(),
   loadAllTaskUrlSlugs: jest.fn(),

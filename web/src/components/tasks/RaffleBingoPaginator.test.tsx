@@ -1,7 +1,7 @@
-import { convertTaskMd } from "@businessnjgovnavigator/shared/";
-import { getMergedConfig } from "@businessnjgovnavigator/shared/contexts";
-import { generateUserData } from "@businessnjgovnavigator/shared/test";
-import type { Task } from "@businessnjgovnavigator/shared/types";
+import { convertTaskMd } from "@businessnjgov/shared/";
+import { getMergedConfig } from "@businessnjgov/shared/contexts";
+import { generateUserData } from "@businessnjgov/shared/test";
+import type { Task } from "@businessnjgov/shared/types";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { RaffleBingoPaginator } from "@/components/tasks/RaffleBingoPaginator";
 import { getTaskStatusUpdatedMessage } from "@/lib/utils/helpers";

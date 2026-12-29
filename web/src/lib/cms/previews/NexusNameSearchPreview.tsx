@@ -1,4 +1,4 @@
-import { ConfigContext } from "@businessnjgovnavigator/shared/contexts";
+import { ConfigContext } from "@businessnjgov/shared/contexts";
 import type { ReactElement } from "react";
 import { DbaAvailable } from "@/components/tasks/business-formation/name/DbaAvailable";
 import { DbaUnavailable } from "@/components/tasks/business-formation/name/DbaUnavailable";

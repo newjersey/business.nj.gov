@@ -1,5 +1,5 @@
-import { generateBusiness, generateUserDataForBusiness } from "@businessnjgovnavigator/shared/test";
-import type { Business, TaskProgress } from "@businessnjgovnavigator/shared/userData";
+import { generateBusiness, generateUserDataForBusiness } from "@businessnjgov/shared/test";
+import type { Business, TaskProgress } from "@businessnjgov/shared/userData";
 import { act, render } from "@testing-library/react";
 import { useUpdateTaskProgress } from "@/lib/data-hooks/useUpdateTaskProgress";
 import { useUserData } from "@/lib/data-hooks/useUserData";

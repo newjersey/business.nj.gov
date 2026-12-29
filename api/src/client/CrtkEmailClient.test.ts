@@ -1,4 +1,4 @@
-import type { EmailConfirmationResponse } from "@businessnjgovnavigator/shared";
+import type { EmailConfirmationResponse } from "@businessnjgov/shared";
 import { ApiPowerAutomateClientFactory } from "@client/ApiPowerAutomateClientFactory";
 import { CrtkEmailClient } from "@client/CrtkEmailClient";
 import type { PowerAutomateClient } from "@domain/types";

@@ -1,4 +1,4 @@
-import type { TaskLink } from "@businessnjgovnavigator/shared/types";
+import type { TaskLink } from "@businessnjgov/shared/types";
 import type { ReactElement } from "react";
 import { Alert, type AlertVariant } from "@/components/njwds-extended/Alert";
 import { useConfig } from "@/lib/data-hooks/useConfig";

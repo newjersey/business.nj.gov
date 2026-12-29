@@ -3,8 +3,8 @@ import {
   type HousingMunicipality,
   type Municipality,
   toProperCase,
-} from "@businessnjgovnavigator/shared";
-import type { ElevatorRegistrationSearchError } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import type { ElevatorRegistrationSearchError } from "@businessnjgov/shared/types";
 import { TextField } from "@mui/material";
 import { type ChangeEvent, type FormEvent, type ReactElement, useEffect, useState } from "react";
 import { Content } from "@/components/Content";

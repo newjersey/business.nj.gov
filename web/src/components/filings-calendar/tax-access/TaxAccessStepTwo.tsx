@@ -3,9 +3,9 @@ import {
   createEmptyProfileData,
   LookupLegalStructureById,
   type ProfileData,
-} from "@businessnjgovnavigator/shared";
-import { isOwningBusiness } from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
-import { FieldStateActionKind } from "@businessnjgovnavigator/shared/types";
+} from "@businessnjgov/shared";
+import { isOwningBusiness } from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
+import { FieldStateActionKind } from "@businessnjgov/shared/types";
 import { Backdrop, CircularProgress } from "@mui/material";
 import { type ReactElement, useState } from "react";
 import { Content } from "@/components/Content";

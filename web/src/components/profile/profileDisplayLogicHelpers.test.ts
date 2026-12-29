@@ -1,12 +1,9 @@
-import { NexusBusinessTypeIds } from "@businessnjgovnavigator/shared/domain-logic/businessPersonaHelpers";
-import { getIndustries } from "@businessnjgovnavigator/shared/industry";
-import { createEmptyProfileData } from "@businessnjgovnavigator/shared/profileData";
-import { generateMunicipality } from "@businessnjgovnavigator/shared/test";
-import {
-  generateBusiness,
-  generateProfileData,
-} from "@businessnjgovnavigator/shared/test/factories";
-import { createEmptyBusiness } from "@businessnjgovnavigator/shared/userData";
+import { NexusBusinessTypeIds } from "@businessnjgov/shared/domain-logic/businessPersonaHelpers";
+import { getIndustries } from "@businessnjgov/shared/industry";
+import { createEmptyProfileData } from "@businessnjgov/shared/profileData";
+import { generateMunicipality } from "@businessnjgov/shared/test";
+import { generateBusiness, generateProfileData } from "@businessnjgov/shared/test/factories";
+import { createEmptyBusiness } from "@businessnjgov/shared/userData";
 import {
   displayElevatorQuestion,
   displayHomedBaseBusinessQuestion,
