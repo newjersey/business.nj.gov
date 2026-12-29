@@ -2,7 +2,7 @@ FROM node:26-alpine
 
 LABEL org.opencontainers.image.title="Business.NJ.gov static site development"
 LABEL org.opencontainers.image.description="Development container for the Business.NJ.gov Next.js static site"
-LABEL org.opencontainers.image.source="https://github.com/newjersey/navigator.business.nj.gov"
+LABEL org.opencontainers.image.source="https://github.com/newjersey/business.nj.gov"
 LABEL org.opencontainers.image.vendor="New Jersey Innovation Authority"
 LABEL org.opencontainers.image.licenses="MIT"
 

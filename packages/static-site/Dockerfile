@@ -55,7 +55,7 @@ WORKDIR /app
 
 LABEL org.opencontainers.image.title="Business.NJ.gov static site"
 LABEL org.opencontainers.image.description="Next.js static site for Business.NJ.gov"
-LABEL org.opencontainers.image.source="https://github.com/newjersey/navigator.business.nj.gov"
+LABEL org.opencontainers.image.source="https://github.com/newjersey/business.nj.gov"
 LABEL org.opencontainers.image.vendor="New Jersey Innovation Authority"
 LABEL org.opencontainers.image.licenses="MIT"
 
