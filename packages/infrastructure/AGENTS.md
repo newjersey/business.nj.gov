@@ -23,7 +23,7 @@ pnpm --filter @businessnjgov/infrastructure run cdk diff
 
 ## Boundaries
 
-- CDK lives in `packages/infrastructure`; backend Lambda implementation lives in `api/src`.
+- CDK lives in `packages/infrastructure`; backend Lambda implementation lives in `packages/navigator-backend/src`.
 - Some foundational infrastructure remains in Terraform. Do not move existing
   production DynamoDB tables, shared CloudWatch resources, DNS, Cognito,
   Amplify, KMS, or selected SSM ownership into CDK without an explicit

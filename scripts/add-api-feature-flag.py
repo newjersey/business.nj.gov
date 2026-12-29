@@ -3,7 +3,7 @@
 Add a new API feature flag to all relevant configuration files.
 
 Edits:
-  api/.env-template
+  packages/navigator-backend/.env-template
   packages/infrastructure/lib/lambdaStack.ts (Lambda runtime env vars)
   .github/workflows/build-and-test.yml
   .github/workflows/deploy-dev-environment.yml
@@ -92,7 +92,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def transform_api_env_template(flag: str, content: str) -> str:
-    """Append FEATURE_NAME= to api/.env-template."""
+    """Append FEATURE_NAME= to the backend .env-template."""
     return content.rstrip("\n") + f"\n{flag}=\n"
 
 
@@ -128,7 +128,7 @@ def build_api_edits(flag: str, ci_value: str) -> list[FileEdit]:
     """Return all FileEdit objects for an API feature flag, in execution order."""
     return [
         FileEdit(
-            path=ROOT / "api" / ".env-template",
+            path=ROOT / "packages" / "navigator-backend" / ".env-template",
             transform=partial(transform_api_env_template, flag),
         ),
         FileEdit(
@@ -172,7 +172,7 @@ def main() -> None:
     if args.ssm:
         print(
             f"\nNote: for runtime toggling without redeployment, add {flag!r} to CONFIG_VARS "
-            f"in api/src/libs/ssmUtils.ts and call getConfigValue('{flag}') "
+            f"in packages/navigator-backend/src/libs/ssmUtils.ts and call getConfigValue('{flag}') "
             "instead of reading process.env directly."
         )
 

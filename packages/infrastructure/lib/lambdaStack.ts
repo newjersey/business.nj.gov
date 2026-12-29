@@ -1,5 +1,5 @@
 import path from "node:path";
-import { API_SERVICE_NAME } from "@businessnjgovnavigator/api/src/libs/constants";
+import { API_SERVICE_NAME } from "@businessnjgov/navigator-backend/src/libs/constants";
 import { Duration, Size, Stack, type StackProps } from "aws-cdk-lib";
 import {
   type ISecurityGroup,
@@ -179,7 +179,7 @@ export class LambdaStack extends Stack {
       id: `${this.serviceName}-${props.stage}-express`,
       stage: props.stage,
       functionName: `${this.serviceName}-${props.stage}-express`,
-      entry: path.join(__dirname, "../../../api/src/functions/express/app.ts"),
+      entry: path.join(__dirname, "../../navigator-backend/src/functions/express/app.ts"),
       handler: "handler",
       runtime: Runtime.NODEJS_26_X,
       timeout: Duration.seconds(30),
@@ -256,7 +256,7 @@ export class LambdaStack extends Stack {
         id: `${this.serviceName}-${props.stage}-githubOauth2`,
         stage: props.stage,
         functionName: `${this.serviceName}-${props.stage}-githubOauth2`,
-        entry: path.join(__dirname, "../../../api/src/functions/githubOauth2/app.ts"),
+        entry: path.join(__dirname, "../../navigator-backend/src/functions/githubOauth2/app.ts"),
         handler: "handler",
         runtime: Runtime.NODEJS_26_X,
         timeout: Duration.seconds(30),
@@ -277,7 +277,10 @@ export class LambdaStack extends Stack {
         id: `${this.serviceName}-${props.stage}-updateKbWithIntercomMacros`,
         stage: props.stage,
         functionName: `${this.serviceName}-${props.stage}-updateKbWithIntercomMacros`,
-        entry: path.join(__dirname, "../../../api/src/functions/updateKbWithIntercomMacros/app.ts"),
+        entry: path.join(
+          __dirname,
+          "../../navigator-backend/src/functions/updateKbWithIntercomMacros/app.ts",
+        ),
         handler: "handler",
         runtime: Runtime.NODEJS_26_X,
         timeout: Duration.seconds(30),
@@ -318,7 +321,7 @@ export class LambdaStack extends Stack {
         id: `${this.serviceName}-${props.stage}-healthCheck`,
         stage: props.stage,
         functionName: `${this.serviceName}-${props.stage}-healthCheck`,
-        entry: path.join(__dirname, "../../../api/src/functions/healthCheck/app.ts"),
+        entry: path.join(__dirname, "../../navigator-backend/src/functions/healthCheck/app.ts"),
         handler: "handler",
         runtime: Runtime.NODEJS_26_X,
         timeout: Duration.seconds(30),
@@ -346,7 +349,10 @@ export class LambdaStack extends Stack {
       id: `${this.serviceName}-${props.stage}-migrateUsersVersion`,
       stage: props.stage,
       functionName: `${this.serviceName}-${props.stage}-migrateUsersVersion`,
-      entry: path.join(__dirname, "../../../api/src/functions/migrateUsersVersion/app.ts"),
+      entry: path.join(
+        __dirname,
+        "../../navigator-backend/src/functions/migrateUsersVersion/app.ts",
+      ),
       handler: "handler",
       runtime: Runtime.NODEJS_26_X,
       timeout: Duration.minutes(4),
@@ -383,7 +389,10 @@ export class LambdaStack extends Stack {
       id: `${this.serviceName}-${props.stage}-updateExternalStatus`,
       stage: props.stage,
       functionName: `${this.serviceName}-${props.stage}-updateExternalStatus`,
-      entry: path.join(__dirname, "../../../api/src/functions/updateExternalStatus/app.ts"),
+      entry: path.join(
+        __dirname,
+        "../../navigator-backend/src/functions/updateExternalStatus/app.ts",
+      ),
       handler: "handler",
       runtime: Runtime.NODEJS_26_X,
       timeout: Duration.seconds(30),
@@ -412,7 +421,10 @@ export class LambdaStack extends Stack {
       id: `${this.serviceName}-${props.stage}-updateKillSwitchParameter`,
       stage: props.stage,
       functionName: `${this.serviceName}-${props.stage}-updateKillSwitchParameter`,
-      entry: path.join(__dirname, "../../../api/src/functions/updateKillSwitchParameter/app.ts"),
+      entry: path.join(
+        __dirname,
+        "../../navigator-backend/src/functions/updateKillSwitchParameter/app.ts",
+      ),
       handler: "handler",
       runtime: Runtime.NODEJS_26_X,
       timeout: Duration.seconds(30),
@@ -429,7 +441,7 @@ export class LambdaStack extends Stack {
       id: `${this.serviceName}-${props.stage}-messagingService`,
       stage: props.stage,
       functionName: `${this.serviceName}-${props.stage}-messagingService`,
-      entry: path.join(__dirname, "../../../api/src/functions/messagingService/app.ts"),
+      entry: path.join(__dirname, "../../navigator-backend/src/functions/messagingService/app.ts"),
       handler: "handler",
       runtime: Runtime.NODEJS_26_X,
       timeout: Duration.seconds(30),

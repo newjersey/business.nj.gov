@@ -12,7 +12,7 @@ workspaces. See `.nvmrc` for the required Node version.
 | ------------------------------ | -------------------------------------------------------------------------------- |
 | `packages/shared/`             | Domain types, shared utilities, and cross-package domain logic                   |
 | `packages/content/`            | Markdown/YAML/JSON content build system                                          |
-| `api/`                         | Express backend deployed as AWS Lambda functions                                 |
+| `packages/navigator-backend/`  | Express backend deployed as AWS Lambda functions                                 |
 | `packages/infrastructure/`     | AWS CDK infrastructure for the backend and public site                           |
 | `packages/email-templates/`    | React Email templates compiled to static HTML/text                               |
 | `packages/navigator-frontend/` | Next.js frontend using MUI, SCSS, and Amplify auth                               |
@@ -24,7 +24,7 @@ Build order is `content-types` -> `content` -> `shared` -> `api` / `infrastructu
 
 Two TypeScript versions are installed outside `packages/static-site`. `tsc` is
 TypeScript 7 (`@typescript/native`). `import "typescript"` is TypeScript 6,
-because `ts-node`, dependency-cruiser, and `api/scripts/userSchemaCompiler.ts`
+because `ts-node`, dependency-cruiser, and `packages/navigator-backend/scripts/userSchemaCompiler.ts`
 need its compiler API. `next build` also type checks with TypeScript 6.
 
 ## Working Rules
@@ -99,7 +99,7 @@ pnpm run test:python           # Python script tests
 pnpm --filter @businessnjgov/content run test
 
 # Workspace-specific examples
-pnpm --filter @businessnjgovnavigator/api run test
+pnpm --filter @businessnjgov/navigator-backend run test
 pnpm --filter @businessnjgov/infrastructure run test
 pnpm --filter @businessnjgov/email-templates run build
 pnpm --filter @businessnjgov/navigator-frontend run test
@@ -119,7 +119,7 @@ pnpm --filter @businessnjgov/shared run test
 - If user data types or migrations change, check the API migration and user
   schema guidance before editing.
 - Prefer existing domain logic in `packages/shared/src/domain-logic/`, `packages/navigator-frontend/src/lib/`,
-  and `api/src/libs/` before creating new utilities.
+  and `packages/navigator-backend/src/libs/` before creating new utilities.
 
 ## Done Criteria
 

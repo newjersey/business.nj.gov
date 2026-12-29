@@ -2,7 +2,7 @@ import {
   API_SERVICE_NAME,
   REMINDER_EMAIL_CONFIG_SET_BASE,
   WELCOME_EMAIL_CONFIG_SET_BASE,
-} from "@businessnjgovnavigator/api/src/libs/constants";
+} from "@businessnjgov/navigator-backend/src/libs/constants";
 import { RemovalPolicy, Stack, type StackProps } from "aws-cdk-lib";
 import * as apigateway from "aws-cdk-lib/aws-apigateway";
 import * as ec2 from "aws-cdk-lib/aws-ec2";

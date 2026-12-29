@@ -1,5 +1,5 @@
 packages:
-  - api
+  - packages/navigator-backend
   - packages/content
   - packages/content-types
   - packages/email-templates

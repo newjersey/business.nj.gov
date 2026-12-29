@@ -35,7 +35,7 @@ Changes to types here affect **both `web` and `api`**. After any change:
    packages won't pick up changes until this completes
 2. Run `pnpm run typecheck` from the **repo root** to catch breakage across all packages
 3. If you changed user data types, also run
-   `pnpm --filter @businessnjgovnavigator/api run generate:user-schema`
+   `pnpm --filter @businessnjgov/navigator-backend run generate:user-schema`
 
 ## Exports
 

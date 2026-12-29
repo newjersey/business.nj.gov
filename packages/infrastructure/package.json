@@ -27,7 +27,7 @@
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "dependencies": {
-    "@businessnjgovnavigator/api": "workspace:*",
+    "@businessnjgov/navigator-backend": "workspace:*",
     "constructs": "10.8.1",
     "dotenv": "18.0.10"
   }

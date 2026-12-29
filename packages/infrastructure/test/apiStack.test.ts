@@ -1,4 +1,4 @@
-import { API_SERVICE_NAME } from "@businessnjgovnavigator/api/src/libs/constants";
+import { API_SERVICE_NAME } from "@businessnjgov/navigator-backend/src/libs/constants";
 import { App, Stack } from "aws-cdk-lib";
 import { Match, Template } from "aws-cdk-lib/assertions";
 import * as lambda from "aws-cdk-lib/aws-lambda";

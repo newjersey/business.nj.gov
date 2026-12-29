@@ -6,7 +6,7 @@ import sharedConfig from "./jest.shared";
 export default {
   ...sharedConfig,
   projects: [
-    "<rootDir>/api",
+    "<rootDir>/packages/navigator-backend",
     "<rootDir>/packages/infrastructure",
     "<rootDir>/packages/shared",
     "<rootDir>/packages/navigator-frontend",

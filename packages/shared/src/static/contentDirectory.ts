@@ -7,7 +7,7 @@ export const getContentDirectory = (): string => {
     return cwd;
   }
   if (
-    ["shared", "navigator-frontend"].includes(packageName) &&
+    ["shared", "navigator-frontend", "navigator-backend"].includes(packageName) &&
     path.basename(path.dirname(cwd)) === "packages"
   ) {
     return path.join(cwd, "..", "content");

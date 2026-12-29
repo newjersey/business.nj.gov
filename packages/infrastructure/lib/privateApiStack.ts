@@ -1,4 +1,4 @@
-import { API_SERVICE_NAME } from "@businessnjgovnavigator/api/src/libs/constants";
+import { API_SERVICE_NAME } from "@businessnjgov/navigator-backend/src/libs/constants";
 import { CfnOutput, Stack, type StackProps } from "aws-cdk-lib";
 import * as apigateway from "aws-cdk-lib/aws-apigateway";
 import type * as ec2 from "aws-cdk-lib/aws-ec2";

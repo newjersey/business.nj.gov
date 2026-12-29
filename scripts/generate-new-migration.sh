@@ -27,7 +27,7 @@ if [[ -z "$NEW_FILENAME" ]]; then
 fi
 
 PROJECT_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-MIGRATIONS_DIR="$PROJECT_ROOT/api/src/db/migrations"
+MIGRATIONS_DIR="$PROJECT_ROOT/packages/navigator-backend/src/db/migrations"
 
 cd "$MIGRATIONS_DIR" || exit
 
@@ -44,7 +44,7 @@ NEW_FILENAME_COMPLETE="v${NEW_VERSION_NUMBER}_${NEW_FILENAME}.ts"
 
 # Create new migration file from the previous one
 cp "$MOST_RECENT_FILENAME" "$NEW_FILENAME_COMPLETE"
-echo "New migration created at: api/src/db/migrations/$NEW_FILENAME_COMPLETE"
+echo "New migration created at: packages/navigator-backend/src/db/migrations/$NEW_FILENAME_COMPLETE"
 
 # Update version numbers inside the new file. Anchored on the "v" prefix so that
 # only version identifiers are rewritten, never unrelated numeric literals.
@@ -75,11 +75,11 @@ import { migrate_v${MOST_RECENT_VERSION_NUMBER}_to_v${NEW_VERSION_NUMBER} } from
 sedi "s|v${MOST_RECENT_VERSION_NUMBER}UserData as CURRENT_GENERATOR } from \"@db/migrations/${MOST_RECENT_FILENAME_NO_EXT}\"|v${NEW_VERSION_NUMBER}UserData as CURRENT_GENERATOR } from \"@db/migrations/v${NEW_VERSION_NUMBER}_${NEW_FILENAME}\"|g" migrations.ts
 
 # Update Zod schema files and the schema generator script
-ZOD_SCHEMA_FILE="$PROJECT_ROOT/api/src/db/zodSchema/zodSchemas.ts"
-ZOD_SCHEMA_TEST_FILE="$PROJECT_ROOT/api/src/db/zodSchema/zodSchemas.test.ts"
-PRINT_USER_SCHEMA_FILE="$PROJECT_ROOT/api/scripts/printUserZodSchema.ts"
-GENERATE_USER_SCHEMA_FILE="$PROJECT_ROOT/api/scripts/generateUserSchemaFile.ts"
-USER_SCHEMA_GENERATOR_FILE="$PROJECT_ROOT/api/scripts/userSchemaCompiler.ts"
+ZOD_SCHEMA_FILE="$PROJECT_ROOT/packages/navigator-backend/src/db/zodSchema/zodSchemas.ts"
+ZOD_SCHEMA_TEST_FILE="$PROJECT_ROOT/packages/navigator-backend/src/db/zodSchema/zodSchemas.test.ts"
+PRINT_USER_SCHEMA_FILE="$PROJECT_ROOT/packages/navigator-backend/scripts/printUserZodSchema.ts"
+GENERATE_USER_SCHEMA_FILE="$PROJECT_ROOT/packages/navigator-backend/scripts/generateUserSchemaFile.ts"
+USER_SCHEMA_GENERATOR_FILE="$PROJECT_ROOT/packages/navigator-backend/scripts/userSchemaCompiler.ts"
 
 echo "Updating Zod schema imports and schema version numbers"
 sedi "s/${MOST_RECENT_FILENAME_NO_EXT}/v${NEW_VERSION_NUMBER}_${NEW_FILENAME}/g" \
@@ -97,7 +97,7 @@ sedi "s/v${MOST_RECENT_VERSION_NUMBER}/v${NEW_VERSION_NUMBER}/g" \
   "$USER_SCHEMA_GENERATOR_FILE"
 
 echo "Regenerating cached user schema..."
-pnpm --filter @businessnjgovnavigator/api run generate:user-schema
+pnpm --filter @businessnjgov/navigator-backend run generate:user-schema
 
 echo ""
 echo "------------------------------------"

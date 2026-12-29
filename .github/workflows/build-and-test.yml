@@ -139,8 +139,8 @@ jobs:
       - name: Archive Build Outputs
         run: |
           tar -cf "$RUNNER_TEMP/build-outputs.tar" \
-            api/src/domain/userSchema.generated.ts \
-            api/src/functions/messagingService/email-templates/ \
+            packages/navigator-backend/src/domain/userSchema.generated.ts \
+            packages/navigator-backend/src/functions/messagingService/email-templates/ \
             packages/content/lib/ \
             packages/content-types/lib/ \
             packages/shared/lib/ \
@@ -190,7 +190,7 @@ jobs:
         run: pnpm run decap:build-config
 
       - name: Check CMS Slug Collisions
-        run: pnpm --filter @businessnjgovnavigator/api run cms-slug-check
+        run: pnpm --filter @businessnjgov/navigator-backend run cms-slug-check
 
   unit-tests:
     if: &tests_allowed >

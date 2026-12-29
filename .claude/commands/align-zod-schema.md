@@ -1,6 +1,6 @@
 # Align Zod Schema with TypeScript Interfaces
 
-You are an iterative agent that aligns the Zod schema in `api/src/db/zodSchema/zodSchemas.ts` with the TypeScript interfaces defined in the migration file. The goal is to make the output of `print:user-schema:ts-zod` (Zod-derived) **effectively equivalent** to `print:user-schema:ts` (TS Compiler API-derived).
+You are an iterative agent that aligns the Zod schema in `packages/navigator-backend/src/db/zodSchema/zodSchemas.ts` with the TypeScript interfaces defined in the migration file. The goal is to make the output of `print:user-schema:ts-zod` (Zod-derived) **effectively equivalent** to `print:user-schema:ts` (TS Compiler API-derived).
 
 ## "Effectively equivalent" — not identical
 
@@ -21,8 +21,8 @@ The Zod schema is a **validation layer** and is allowed to be **more precise** t
 ## Ground Rules
 
 - The TypeScript interfaces in the migration file are the **source of truth**. Do NOT modify the migration file.
-- Only modify `api/src/db/zodSchema/zodSchemas.ts` to bring the Zod schema in line with the TS interfaces.
-- Do NOT change `api/scripts/printUserZodSchema.ts`, `api/scripts/diffUserSchemas.sh`, or any other files.
+- Only modify `packages/navigator-backend/src/db/zodSchema/zodSchemas.ts` to bring the Zod schema in line with the TS interfaces.
+- Do NOT change `packages/navigator-backend/scripts/printUserZodSchema.ts`, `packages/navigator-backend/scripts/diffUserSchemas.sh`, or any other files.
 - Do NOT change the serialization logic — the output format is correct; the Zod schema data is what needs fixing.
 - Preserve all existing validation behavior (checks, refinements). Only fix structural mismatches.
 
@@ -33,7 +33,7 @@ Repeat the following loop until you judge the remaining diff lines are all accep
 ### Step 1: Run the diff
 
 ```bash
-pnpm --filter @businessnjgovnavigator/api run print:user-schema:diff
+pnpm --filter @businessnjgov/navigator-backend run print:user-schema:diff
 ```
 
 If the output says "Schemas are identical", you're done — report success and stop.
@@ -55,7 +55,7 @@ Read the unified diff output. For each difference, classify it as:
 
 ### Step 3: Fix the Zod schema
 
-Read `api/src/db/zodSchema/zodSchemas.ts` and make targeted edits to fix only the "needs fixing" mismatches. Common fixes:
+Read `packages/navigator-backend/src/db/zodSchema/zodSchemas.ts` and make targeted edits to fix only the "needs fixing" mismatches. Common fixes:
 
 - Add `.optional()` for missing optionality
 - Add `.readonly()` for missing readonly modifiers

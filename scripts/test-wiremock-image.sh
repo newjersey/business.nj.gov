@@ -13,11 +13,11 @@ cleanup() {
 }
 trap cleanup EXIT
 
-docker build -f api/local.dev.wiremock.Dockerfile -t "$image" .
+docker build -f packages/navigator-backend/local.dev.wiremock.Dockerfile -t "$image" .
 container="$(docker run --detach --rm \
   --publish 127.0.0.1::9000 \
-  --volume "$PWD/api/wiremock:/workspace/api/wiremock:ro" \
-  --workdir /workspace/api \
+  --volume "$PWD/packages/navigator-backend/wiremock:/workspace/packages/navigator-backend/wiremock:ro" \
+  --workdir /workspace/packages/navigator-backend \
   "$image")"
 
 address="$(docker port "$container" 9000/tcp)"
@@ -37,6 +37,6 @@ fi
 
 curl --fail --silent --show-error --max-time 10 "http://${address}/Available?q=Aculyst" | \
   python3 -c 'import json, sys; expected = json.load(open(sys.argv[1])); actual = json.load(sys.stdin); assert actual == expected, "WireMock response does not match the fixture"' \
-    api/wiremock/__files/business-name-response-unavailable.json
+    packages/navigator-backend/wiremock/__files/business-name-response-unavailable.json
 
 echo "WireMock image serves the expected business-name fixture."

@@ -9,13 +9,13 @@ runs:
     - name: Install DynamoDB Local
       shell: bash
       run: |
-        pnpm --filter @businessnjgovnavigator/api run install-dynamo-local
+        pnpm --filter @businessnjgov/navigator-backend run install-dynamo-local
 
     - name: Start DynamoDB Local
       shell: bash
       run: |
         echo "Starting DynamoDB Local..."
-        cd api
+        cd packages/navigator-backend
         java -Djava.library.path=.dynamodb/DynamoDBLocal_lib \
              -jar .dynamodb/DynamoDBLocal.jar \
              -sharedDb -port 8000 > dynamodb.log 2>&1 &
@@ -30,7 +30,7 @@ runs:
           ATTEMPTS=$((ATTEMPTS+1))
           if [ "$ATTEMPTS" -ge 20 ]; then
             echo "DynamoDB did not start within expected time. Dumping logs:"
-            cat api/dynamodb.log || true
+            cat packages/navigator-backend/dynamodb.log || true
             exit 1
           fi
           echo "DynamoDB not ready, retrying... ($ATTEMPTS)"
@@ -42,7 +42,7 @@ runs:
       shell: bash
       run: |
         echo "Initializing DynamoDB tables..."
-        cd api
+        cd packages/navigator-backend
 
         aws dynamodb create-table \
           --cli-input-json file://users-dynamodb-schema.json \

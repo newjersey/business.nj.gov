@@ -28,7 +28,7 @@ async function main() {
     const dev = run(
       "pnpm --filter @businessnjgov/content run dev && " +
         "pnpm --filter @businessnjgov/shared run dev && " +
-        "pnpm -r --parallel --filter @businessnjgovnavigator/api " +
+        "pnpm -r --parallel --filter @businessnjgov/navigator-backend " +
         "--filter @businessnjgov/navigator-frontend run dev",
     );
 

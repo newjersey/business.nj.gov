@@ -1,4 +1,4 @@
-import { API_SERVICE_NAME } from "@businessnjgovnavigator/api/src/libs/constants";
+import { API_SERVICE_NAME } from "@businessnjgov/navigator-backend/src/libs/constants";
 import { App } from "aws-cdk-lib";
 import { Match, Template } from "aws-cdk-lib/assertions";
 import { IamStack, type IamStackProps } from "../lib/iamStack";

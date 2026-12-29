@@ -6,7 +6,7 @@
   "private": true,
   "scripts": {
     "esbuild": "esbuild",
-    "build": "pnpm run verify:node && pnpm run decap:build-config && pnpm run cms:map && pnpm --filter @businessnjgov/content-types run build && pnpm --filter @businessnjgov/content run build && pnpm --filter @businessnjgov/shared run build && pnpm -r --parallel --filter @businessnjgovnavigator/api --filter @businessnjgov/infrastructure --filter @businessnjgov/email-templates --filter @businessnjgov/navigator-frontend run build",
+    "build": "pnpm run verify:node && pnpm run decap:build-config && pnpm run cms:map && pnpm --filter @businessnjgov/content-types run build && pnpm --filter @businessnjgov/content run build && pnpm --filter @businessnjgov/shared run build && pnpm -r --parallel --filter @businessnjgov/navigator-backend --filter @businessnjgov/infrastructure --filter @businessnjgov/email-templates --filter @businessnjgov/navigator-frontend run build",
     "build:clean": "pnpm run clean && pnpm run build",
     "clean": "pnpm -r --no-sort --workspace-concurrency=1 --filter '!@businessnjgovnavigator/static-site' run clean",
     "cms:proxy": "pnpm dlx decap-server",
@@ -119,7 +119,8 @@
     "winston": "3.19.0",
     "winston-cloudwatch": "6.3.0",
     "xml2js": "0.6.2",
-    "zod": "4.6.7"
+    "zod": "4.6.7",
+    "express-rate-limit": "8.7.6"
   },
   "devDependencies": {
     "@aws-sdk/client-cognito-identity-provider": "3.1197.0",

@@ -28,7 +28,7 @@ import { StaticSiteRepositoryStack } from "../lib/staticSiteRepositoryStack";
 import { StaticSiteServiceStack } from "../lib/staticSiteServiceStack";
 import { StorageStack } from "../lib/storageStack";
 
-dotenv.config({ path: path.join(__dirname, "../../../api/.env") });
+dotenv.config({ path: path.join(__dirname, "../../navigator-backend/.env") });
 
 const app = new cdk.App();
 const region = "us-east-1";

@@ -15,7 +15,7 @@ FROM base AS dependencies
 WORKDIR /source
 
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
-COPY api/package.json api/package.json
+COPY packages/navigator-backend/package.json packages/navigator-backend/package.json
 COPY packages/infrastructure/package.json packages/infrastructure/package.json
 COPY packages/email-templates/package.json packages/email-templates/package.json
 COPY packages/content/package.json packages/content/package.json

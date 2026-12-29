@@ -21,7 +21,7 @@ Compile email components to static HTML:
 pnpm --filter @businessnjgov/email-templates run build  # from repo root
 ```
 
-The build script (`build.tsx`) renders React Email components to HTML and text in `api/src/functions/messagingService/email-templates/`. The messaging service Lambda reads these pre-built files as strings at runtime.
+The build script (`build.tsx`) renders React Email components to HTML and text in `packages/navigator-backend/src/functions/messagingService/email-templates/`. The messaging service Lambda reads these pre-built files as strings at runtime.
 
 ## Adding a new email
 

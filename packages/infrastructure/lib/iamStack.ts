@@ -1,4 +1,4 @@
-import { API_SERVICE_NAME } from "@businessnjgovnavigator/api/src/libs/constants";
+import { API_SERVICE_NAME } from "@businessnjgov/navigator-backend/src/libs/constants";
 import { RemovalPolicy, Stack, type StackProps } from "aws-cdk-lib";
 import * as iam from "aws-cdk-lib/aws-iam";
 import type { Construct } from "constructs";

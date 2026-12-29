@@ -54,7 +54,7 @@ Do not hand-edit files that are managed by these sync scripts.
 ## Content Integrity Tests
 
 ```bash
-pnpm --filter @businessnjgovnavigator/api run cms-integrity-tests
+pnpm --filter @businessnjgov/navigator-backend run cms-integrity-tests
 ```
 
 Validates cross-references between content entries and field config.
