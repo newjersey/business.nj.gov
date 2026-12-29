@@ -27,10 +27,7 @@ export const syncDependencies = (
   const knownDependencies = { ...rootDependencies, ...rootDevDependencies };
 
   for (const { manifest } of workspaces) {
-    if (
-      manifest.name === "@businessnjgovnavigator/static-site" ||
-      manifest.name === "@businessnjgov/static-site"
-    ) {
+    if (manifest.name === "@businessnjgov/static-site") {
       const lintStaged = rootDevDependencies["lint-staged"];
       if (lintStaged && manifest.devDependencies?.["lint-staged"]) {
         manifest.devDependencies["lint-staged"] = lintStaged;
