@@ -7,7 +7,7 @@ runs:
     - name: Clear CDK Context
       shell: bash
       run: |
-        pnpm --filter @businessnjgovnavigator/api-cdk run cdk context --clear
+        pnpm --filter @businessnjgov/infrastructure run cdk context --clear
 
     - name: CDK Bootstrap
       shell: bash
@@ -28,7 +28,7 @@ runs:
           exit 1
         fi
 
-        pnpm --filter @businessnjgovnavigator/api-cdk run cdk bootstrap aws://$AWS_ACCOUNT_ID/us-east-1 \
+        pnpm --filter @businessnjgov/infrastructure run cdk bootstrap aws://$AWS_ACCOUNT_ID/us-east-1 \
           --bootstrap-bucket-name cdk-biz-nj-assets-$AWS_ACCOUNT_ID-us-east-1 \
           --qualifier biz-nj \
           "${trust_args[@]}" \
@@ -60,7 +60,7 @@ runs:
 
         # Keep connection details in stack outputs rather than the deployment log.
         set -o pipefail
-        pnpm --filter @businessnjgovnavigator/api-cdk run cdk deploy \
+        pnpm --filter @businessnjgov/infrastructure run cdk deploy \
           "${stacks[@]}" \
           --qualifier biz-nj \
           --no-color \

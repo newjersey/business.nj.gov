@@ -113,8 +113,8 @@ This package includes two deployment targets.
 - ECS/Fargate via ECR + GitHub Actions:
   - CI workflow: `.github/workflows/static-site-ci.yml`
   - Deploy action: `.github/actions/deploy-static-site/action.yml`
-  - Infrastructure: `api/cdk/lib/staticSiteRepositoryStack.ts` and
-    `api/cdk/lib/staticSiteServiceStack.ts`
+  - Infrastructure: `packages/infrastructure/lib/staticSiteRepositoryStack.ts` and
+    `packages/infrastructure/lib/staticSiteServiceStack.ts`
 - AWS Amplify:
   - Build config: `amplify.yml` at repository root
 

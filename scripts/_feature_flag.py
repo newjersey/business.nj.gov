@@ -68,14 +68,14 @@ for all existing production feature flags.
 
 LAMBDA_STACK_CONST_ANCHOR: str = r'    const feature\w+ = process\.env\.FEATURE_\w+ \|\| "";'
 """
-api/cdk/lib/lambdaStack.ts: the block of const declarations that read feature
+packages/infrastructure/lib/lambdaStack.ts: the block of const declarations that read feature
 flag environment variables from the CDK deployment context before passing them
 to createLambda. New consts are appended here.
 """
 
 LAMBDA_STACK_ENV_ANCHOR: str = r"        FEATURE_\w+: \w+,"
 """
-api/cdk/lib/lambdaStack.ts: the environment object passed to createLambda.
+packages/infrastructure/lib/lambdaStack.ts: the environment object passed to createLambda.
 New entries are appended here to expose the flag to the Lambda function at
 runtime. Without this entry the flag reads as undefined in the Lambda even
 when the CDK stack was deployed with the variable set.

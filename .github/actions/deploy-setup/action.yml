@@ -45,5 +45,5 @@ runs:
       uses: ./.github/actions/deploy-cdk
       env:
         COGNITO_METADATA_FILE: ${{ github.workspace }}/cognito-metadata.xml
-        # Only read for stages in PROFILE_NJ_STAGES (api/cdk/lib/constants.ts).
+        # Only read for stages in PROFILE_NJ_STAGES (packages/infrastructure/lib/constants.ts).
         PROFILE_NJ_OIDC_CONFIG_FILE: ${{ github.workspace }}/profilenj-oidc.json

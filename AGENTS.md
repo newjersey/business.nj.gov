@@ -13,13 +13,13 @@ workspaces. See `.nvmrc` for the required Node version.
 | `shared/`                   | Domain types, shared utilities, and cross-package domain logic                   |
 | `content/`                  | Markdown/YAML/JSON content build system                                          |
 | `api/`                      | Express backend deployed as AWS Lambda functions                                 |
-| `api/cdk/`                  | AWS CDK infrastructure for the backend                                           |
+| `packages/infrastructure/`  | AWS CDK infrastructure for the backend and public site                           |
 | `packages/email-templates/` | React Email templates compiled to static HTML/text                               |
 | `web/`                      | Next.js frontend using MUI, SCSS, and Amplify auth                               |
 | `packages/content-types/`   | Shared TypeScript content type definitions used by `content/` and `web`          |
 | `packages/static-site/`     | Static Next.js site (App Router, next-intl i18n, Biome, Vitest, Playwright a11y) |
 
-Build order is `content-types` -> `content` -> `shared` -> `api` / `api-cdk` /
+Build order is `content-types` -> `content` -> `shared` -> `api` / `infrastructure` /
 `email-templates` / `web`.
 
 Two TypeScript versions are installed outside `packages/static-site`. `tsc` is
@@ -100,7 +100,7 @@ pnpm --filter @businessnjgovnavigator/content run test
 
 # Workspace-specific examples
 pnpm --filter @businessnjgovnavigator/api run test
-pnpm --filter @businessnjgovnavigator/api-cdk run test
+pnpm --filter @businessnjgov/infrastructure run test
 pnpm --filter @businessnjgov/email-templates run build
 pnpm --filter @businessnjgovnavigator/web run test
 pnpm --filter @businessnjgovnavigator/shared run test

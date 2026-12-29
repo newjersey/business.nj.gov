@@ -359,7 +359,7 @@ We use CDK to deploy the backend app. The backend app itself is defined in
 `api/src/functions/express/app.ts` and is mostly a regular Express app, except
 it wraps its export in `serverless-http` to become a handler. Locally, the
 Express app runs normally. API gateway routing is configured using AWS CDK in
-the `api/cdk/lib/apiStack.ts` file, which defines the config structure that
+the `packages/infrastructure/lib/apiStack.ts` file, which defines the config structure that
 proxies all routes through to be handled by the Express routing system.
 
 The rest of the code is regular hexagonal Express structure. The `src/api`

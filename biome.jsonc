@@ -88,7 +88,7 @@
       }
     },
     {
-      "includes": ["api/cdk/**", "api/scripts/**", "packages/email-templates/**"],
+      "includes": ["api/scripts/**", "packages/email-templates/**", "packages/infrastructure/**"],
       "linter": {
         "rules": {
           "style": {
