@@ -1,8 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { HousingMunicipality } from "../housing";
+import { getContentDirectory } from "./contentDirectory";
 
-const recordsDirectory = path.join(process.cwd(), "../packages/shared/src/static");
+const recordsDirectory = path.join(getContentDirectory(), "../shared/src/static");
 
 export const loadAllHousingMunicipalities = (): HousingMunicipality[] => {
   const fullPath = path.join(recordsDirectory, "housing-municipalities.json");

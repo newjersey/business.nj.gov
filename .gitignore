@@ -1,9 +1,28 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
+# Preserve ignored artifacts from existing local checkouts after the frontend move.
 web/next-env.d.ts
+web/node_modules
+web/.next/
+web/out/
+web/build
+web/out_*
+web/.env
+web/cypress/videos
+web/cypress/results
+web/cypress/screenshots/
+web/.storybook/build
+web/public/vendor
+web/public/sitemap.xml
+web/aws-exports.js
+web/fundings.csv
+web/public/mgmt/config.yml
+web/src/lib/cms/CollectionMap.json
+
+packages/navigator-frontend/next-env.d.ts
 
 # dependencies
-web/node_modules
+packages/navigator-frontend/node_modules
 /.pnp
 .pnp.js
 
@@ -19,12 +38,12 @@ coverage/
 .playwright-mcp/
 
 # next.js
-web/.next/
-web/out/
+packages/navigator-frontend/.next/
+packages/navigator-frontend/out/
 next-env.d.ts
 
 # production
-web/build
+packages/navigator-frontend/build
 *.pem
 
 # misc
@@ -44,20 +63,20 @@ packages/content/lib
 packages/content/test/cspell.json
 
 # Netlify build
-web/out_*
+packages/navigator-frontend/out_*
 
 .env
-web/.env
+packages/navigator-frontend/.env
 api/.env
 
-web/cypress/videos
-web/cypress/results
-web/cypress/screenshots/
-web/.storybook/build
-web/public/vendor
+packages/navigator-frontend/cypress/videos
+packages/navigator-frontend/cypress/results
+packages/navigator-frontend/cypress/screenshots/
+packages/navigator-frontend/.storybook/build
+packages/navigator-frontend/public/vendor
 
 # sitemap
-web/public/sitemap.xml
+packages/navigator-frontend/public/sitemap.xml
 
 #amplify
 amplify/\#current-cloud-backend
@@ -72,7 +91,7 @@ dist/
 node_modules/
 .yarn/
 aws-exports.js
-web/aws-exports.js
+packages/navigator-frontend/aws-exports.js
 awsconfiguration.json
 amplifyconfiguration.json
 amplify-build-config.json
@@ -94,7 +113,7 @@ packages/shared/lib
 
 tsconfig.tsbuildinfo
 aws_config_file_path.json
-web/fundings.csv
+packages/navigator-frontend/fundings.csv
 
 # Python
 .venv/
@@ -102,8 +121,8 @@ web/fundings.csv
 **/__pycache__/
 
 # yaml file generated from the build
-web/public/mgmt/config.yml
-web/src/lib/cms/CollectionMap.json
+packages/navigator-frontend/public/mgmt/config.yml
+packages/navigator-frontend/src/lib/cms/CollectionMap.json
 
 # React Email generated templates
 api/src/functions/messagingService/email-templates/*.html

@@ -9,7 +9,7 @@ export default {
     "<rootDir>/api",
     "<rootDir>/packages/infrastructure",
     "<rootDir>/packages/shared",
-    "<rootDir>/web",
+    "<rootDir>/packages/navigator-frontend",
   ],
   reporters: [
     "default",

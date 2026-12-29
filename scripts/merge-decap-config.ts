@@ -4,9 +4,9 @@ import { fileURLToPath } from "node:url";
 import * as yaml from "js-yaml";
 import { buildMunicipalityCmsOptions, Municipalities } from "../packages/shared/src/municipality";
 
-const baseConfigPath = "web/decap-config/config-base.yml";
-const collectionsDir = "web/decap-config/collections";
-const outputPath = "web/public/mgmt/config.yml";
+const baseConfigPath = "packages/navigator-frontend/decap-config/config-base.yml";
+const collectionsDir = "packages/navigator-frontend/decap-config/collections";
+const outputPath = "packages/navigator-frontend/public/mgmt/config.yml";
 
 const municipalityOptionsSentinel = "$generated:municipalities";
 

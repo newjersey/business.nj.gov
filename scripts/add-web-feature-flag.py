@@ -3,8 +3,8 @@
 Add a new web feature flag to all relevant configuration files.
 
 Edits:
-  web/.env-template
-  web/next.config.js                  (build-time env exposure)
+  packages/navigator-frontend/.env-template
+  packages/navigator-frontend/next.config.ts (build-time env exposure)
   .github/workflows/build-and-test.yml
   .github/workflows/deploy-dev-environment.yml
   .github/workflows/deploy-staging-environment.yml
@@ -121,11 +121,11 @@ def build_web_edits(flag: str, ci_value: str) -> list[FileEdit]:
     """Return all FileEdit objects for a web feature flag, in execution order."""
     return [
         FileEdit(
-            path=ROOT / "web" / ".env-template",
+            path=ROOT / "packages" / "navigator-frontend" / ".env-template",
             transform=partial(transform_web_env_template, flag),
         ),
         FileEdit(
-            path=ROOT / "web" / "next.config.js",
+            path=ROOT / "packages" / "navigator-frontend" / "next.config.ts",
             transform=partial(transform_next_config, flag),
         ),
         *build_workflow_edits(flag, ci_value),

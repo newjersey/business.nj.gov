@@ -17,7 +17,7 @@ runs:
     - name: Run Cypress Typecheck
       shell: bash
       run: |
-        pnpm --filter @businessnjgovnavigator/web run typecheck:cypress
+        pnpm --filter @businessnjgov/navigator-frontend run typecheck:cypress
 
     - name: Run Biome
       shell: bash
@@ -37,4 +37,4 @@ runs:
     - name: Build Storybook
       shell: bash
       run: |
-        pnpm --filter @businessnjgovnavigator/web run build-storybook
+        pnpm --filter @businessnjgov/navigator-frontend run build-storybook

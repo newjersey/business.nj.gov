@@ -12,7 +12,7 @@
       "!pnpm-lock.yaml",
       "!.claude",
       "!api/wiremock/__files/tax-clearance-success.json",
-      "!web/public",
+      "!packages/navigator-frontend/public",
       "!**/*.svg",
       "!**/*.min.js"
     ]
@@ -110,7 +110,7 @@
       }
     },
     {
-      "includes": ["web/**"],
+      "includes": ["packages/navigator-frontend/**"],
       "linter": {
         "rules": {
           "style": {
@@ -166,7 +166,7 @@
       }
     },
     {
-      "includes": ["web/src/**"],
+      "includes": ["packages/navigator-frontend/src/**"],
       "linter": {
         "rules": {
           "style": {
@@ -186,7 +186,7 @@
       }
     },
     {
-      "includes": ["shared/**", "api/**", "web/**"],
+      "includes": ["shared/**", "api/**", "packages/navigator-frontend/**"],
       "linter": {
         "rules": {
           "style": {
@@ -209,7 +209,11 @@
       }
     },
     {
-      "includes": ["shared/**/*.test.*", "api/**/*.test.*", "web/**/*.test.*"],
+      "includes": [
+        "shared/**/*.test.*",
+        "api/**/*.test.*",
+        "packages/navigator-frontend/**/*.test.*"
+      ],
       "linter": {
         "rules": {
           "suspicious": {
@@ -219,7 +223,7 @@
       }
     },
     {
-      "includes": ["web/**/*.scss"],
+      "includes": ["packages/navigator-frontend/**/*.scss"],
       "linter": {
         "rules": {
           // !important is how web overrides USWDS/MUI specificity
@@ -241,7 +245,7 @@
       }
     },
     {
-      "includes": ["web/src/scripts/**"],
+      "includes": ["packages/navigator-frontend/src/scripts/**"],
       "linter": {
         "rules": {
           "suspicious": {
@@ -263,7 +267,7 @@
       }
     },
     {
-      "includes": ["web/cypress/**"],
+      "includes": ["packages/navigator-frontend/cypress/**"],
       "linter": {
         "rules": {
           "suspicious": {
@@ -317,7 +321,7 @@
       }
     },
     {
-      "includes": ["**/*.test.*", "web/test/**"],
+      "includes": ["**/*.test.*", "packages/navigator-frontend/test/**"],
       "linter": {
         "rules": {
           "style": {
@@ -328,7 +332,10 @@
       }
     },
     {
-      "includes": ["web/**/*.test.*", "web/test/**"],
+      "includes": [
+        "packages/navigator-frontend/**/*.test.*",
+        "packages/navigator-frontend/test/**"
+      ],
       "linter": {
         "rules": {
           "suspicious": {
@@ -340,7 +347,7 @@
     },
     // Fixing these changes runtime behavior, so each has its own ticket.
     {
-      "includes": ["web/**"],
+      "includes": ["packages/navigator-frontend/**"],
       "linter": {
         "rules": {
           "correctness": {
@@ -358,11 +365,11 @@
       }
     },
     // Email and PDF templates follow email-client markup (Outlook mso-* CSS, !important, labels as captions), not web rules.
-    // Last, so the web/** overrides above can't re-enable rules for them.
+    // Last, so the frontend overrides above can't re-enable rules for them.
     {
       "includes": [
         "api/src/functions/messagingService/emails/**/*.html",
-        "web/src/powerautomate/**/*.html"
+        "packages/navigator-frontend/src/powerautomate/**/*.html"
       ],
       "linter": { "enabled": false }
     }

@@ -20,7 +20,7 @@ Default `Innov-Prod` to `prod`. Require `--stage` for `content` and `testing`.
 - CDK stacks and resource names: `packages/infrastructure/lib/`
 - API handlers, clients, and log emitters: `api/src/`
 - Static-site application and logging: `packages/static-site/`
-- Frontend request behavior: `web/src/`
+- Frontend request behavior: `packages/navigator-frontend/src/`
 - Shared domain and migration types: `packages/shared/src/`
 
 Search these sources before assuming that a resource name, alarm threshold, log

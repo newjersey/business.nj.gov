@@ -26,6 +26,6 @@ def add_displayname_to_json_files(directory):
 
 
 # Specify the directory containing the JSON files
-json_directory = "../../web/src/lib/roadmap/fixtures/industries"
+json_directory = "../navigator-frontend/src/lib/roadmap/fixtures/industries"
 
 add_displayname_to_json_files(json_directory)

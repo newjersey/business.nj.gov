@@ -93,14 +93,14 @@ services:
   # web:
   #   build:
   #     context: .
-  #     dockerfile: ./web/local.dev.web.Dockerfile
+  #     dockerfile: ./packages/navigator-frontend/local.dev.web.Dockerfile
   #   depends_on:
   #     - api
   #   tty: true
   #   volumes:
-  #     - ./web:/workspace/web
+  #     - ./packages/navigator-frontend:/workspace/packages/navigator-frontend
   #     - ./packages/content:/workspace/packages/content
-  #   working_dir: /workspace/web
+  #   working_dir: /workspace/packages/navigator-frontend
   #   ports:
   #     - "3000:3000"
   #   environment:

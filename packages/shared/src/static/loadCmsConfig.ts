@@ -4,7 +4,15 @@ import * as yaml from "js-yaml";
 import type { CmsConfig } from "../types/types";
 
 const configPath = path.join(process.cwd(), "public", "mgmt", "config.yml");
-const configPathTest = path.join(process.cwd(), "..", "web", "public", "mgmt", "config.yml");
+const configPathTest = path.join(
+  process.cwd(),
+  "..",
+  "packages",
+  "navigator-frontend",
+  "public",
+  "mgmt",
+  "config.yml",
+);
 
 export const loadCmsConfig = (isTest: boolean = false): CmsConfig => {
   let loadPath = configPath;

@@ -6,7 +6,7 @@ set -e
 
 pnpm run build
 pnpm run typecheck
-pnpm --filter @businessnjgovnavigator/web run typecheck:cypress
+pnpm --filter @businessnjgov/navigator-frontend run typecheck:cypress
 
 # format files
 pnpm run format

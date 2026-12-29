@@ -2,8 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import yaml from "yaml";
 
-const collectionDirectory = "web/decap-config/collections";
-const output = "web/src/lib/cms/CollectionMap.json";
+const collectionDirectory = "packages/navigator-frontend/decap-config/collections";
+const output = "packages/navigator-frontend/src/lib/cms/CollectionMap.json";
 
 const map = {};
 for (const collection of fs.readdirSync(collectionDirectory)) {

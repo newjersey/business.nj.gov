@@ -21,7 +21,7 @@ This repository is a pnpm workspace with three applications:
 - [`api/`](api/) is an **Express** backend deployed as an **AWS Lambda**
   function using **AWS Cloud Development Kit**. It connects to an **AWS
   DynamoDB** instance that is also configured through **Terraform**.
-- [`web/`](web/) is the My Account application, built with **React** and
+- [`packages/navigator-frontend/`](packages/navigator-frontend/) is the My Account application, built with **React** and
   **Next.js** and deployed in Docker containers on **AWS Elastic Container
   Service**.
 - [`packages/static-site/`](packages/static-site/README.md) is the
@@ -101,8 +101,8 @@ source scripts/install.sh
 
 Before you can run locally, you will need to:
 
-- create a `./web/.env` that includes all the values laid out in the
-  `./web/.env-template` file.
+- create a `./packages/navigator-frontend/.env` that includes all the values laid out in the
+  `./packages/navigator-frontend/.env-template` file.
 - create a `./api/.env` that includes all the values laid out in the
   `./api/.env-template` file.
 - install [uv](https://docs.astral.sh/uv/) and set up the Python environment if
@@ -278,7 +278,7 @@ job and deploy to the development environment for commits to the main branch.
 
 The frontend code lives in `./web`.
 
-When running locally, `web/scripts/start-web.sh` executes `pnpm run dev` for
+When running locally, `packages/navigator-frontend/scripts/start-web.sh` executes `pnpm run dev` for
 local hot-refreshing of Next.js. The `web` production build runs `next build`
 and generates a sitemap. Next.js is configured for standalone output, which is
 packaged into the My Account Docker image.
@@ -292,7 +292,7 @@ We depend on the compiled version of
 ### Environment variables
 
 For Next.js, environment variables are inserted at build time. In
-`./web/next.config.ts`, the environment variables that the code will have access
+`./packages/navigator-frontend/next.config.ts`, the environment variables that the code will have access
 to are set up for the Next.js framework by pulling them in from the `.env` file.
 This works because the system that is building the Next.js code (via GitHub
 Actions workflow) has access to these variables via environment variables set
@@ -303,12 +303,12 @@ it (your local terminal, for example) needs to have these environment variables
 set as well, or else they will not get set for the build app.
 
 For Jest testing, the value that will be used for the environment variables is
-set in `./web/setupTests.js`.
+set in `./packages/navigator-frontend/setupTests.js`.
 
 For running (and testing) the app locally in development mode, it needs
 environment variables locally as well. These should be provided via a
-`./web/.env` file which should _never_ be checked into source control. There
-exists a file `./web/.env-template` which provides a blank template to show what
+`./packages/navigator-frontend/.env` file which should _never_ be checked into source control. There
+exists a file `./packages/navigator-frontend/.env-template` which provides a blank template to show what
 variables should be included. This _is_ checked into source control and should
 be updated any time new frontend variables are added.
 
