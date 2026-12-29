@@ -10,6 +10,6 @@ source: >-
 status: Archived
 ---
 
-Applications for prospective Cannabis Retailers are open now. While there is no limit to the number of applications the State accepts, you should check with your local government on their requirements. The [Business.NJ.gov Navigator](https://navigator.business.nj.gov/) can provide you with a personalized step-by-step business registration guide for your new cannabis business.
+Applications for prospective Cannabis Retailers are open now. While there is no limit to the number of applications the State accepts, you should check with your local government on their requirements. The [Business.NJ.gov Navigator](https://account.business.nj.gov/) can provide you with a personalized step-by-step business registration guide for your new cannabis business.
 
 [Learn More](https://www.nj.gov/cannabis/businesses/)

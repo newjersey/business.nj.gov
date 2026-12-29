@@ -1,14 +1,14 @@
-# navigator.business.nj.gov
+# business.nj.gov
 
 This repository contains the [Business.NJ.Gov](https://business.nj.gov) public
 landing site and its “My Account” application (formerly Navigator), maintained
 by the New Jersey Innovation Authority. See [Business.NJ.Gov](#businessnjgov)
 below for project history and partner credits.
 
-[![GitHub Actions Build Status](https://github.com/newjersey/navigator.business.nj.gov/actions/workflows/build-and-test.yml/badge.svg?branch=main)](https://github.com/newjersey/navigator.business.nj.gov/actions/workflows/build-and-test.yml?query=branch%3Amain)
+[![GitHub Actions Build Status](https://github.com/newjersey/business.nj.gov/actions/workflows/build-and-test.yml/badge.svg?branch=main)](https://github.com/newjersey/business.nj.gov/actions/workflows/build-and-test.yml?query=branch%3Amain)
 [![tested with jest](https://img.shields.io/badge/tested_with-jest-99424f.svg)](https://github.com/facebook/jest)
 [![semantic-release](https://img.shields.io/badge/semantic-release-e10079.svg?logo=semantic-release)](https://github.com/semantic-release/semantic-release)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/newjersey/navigator.business.nj.gov)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/newjersey/business.nj.gov)
 
 ## Architecture
 
@@ -33,7 +33,7 @@ authentication for registered users. Unregistered users are able to browse the
 site in guest mode without saving their data to the DynamoDB database.
 
 We deploy using
-**[GitHub Actions](https://github.com/newjersey/navigator.business.nj.gov/actions)**
+**[GitHub Actions](https://github.com/newjersey/business.nj.gov/actions)**
 for CI/CD.
 
 ## Development

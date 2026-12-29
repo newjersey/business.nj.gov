@@ -47,12 +47,12 @@ The static-site package is organized around a locale-prefixed route shell
 
 ## Installation
 
-From the repository root:
+Clone the repository and install the workspace:
 
 ```bash
-git clone https://github.com/newjersey/navigator.business.nj.gov.git
-cd navigator.business.nj.gov
-source scripts/install.sh
+git clone https://github.com/newjersey/business.nj.gov.git
+cd business.nj.gov
+. scripts/install.sh
 ```
 
 The install script installs the shared pnpm workspace. To build the static site,

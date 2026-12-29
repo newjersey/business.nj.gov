@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: newjersey/navigator.business.nj.gov
+  repo: newjersey/business.nj.gov
   branch: content-repo
   base_url: https://api.dev.account.business.nj.gov
   auth_endpoint: /api/cms/auth

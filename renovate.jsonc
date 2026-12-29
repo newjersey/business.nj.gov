@@ -69,7 +69,7 @@
     // Our reusable workflows intentionally follow main, not a pinned commit.
     {
       "matchManagers": ["github-actions"],
-      "matchPackageNames": ["newjersey/navigator.business.nj.gov"],
+      "matchPackageNames": ["newjersey/business.nj.gov"],
       "enabled": false
     },
 

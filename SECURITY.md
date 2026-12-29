@@ -3,7 +3,7 @@
 ## Supported Versions
 
 You can view the latest releases on
-[our GitHub releases page](https://github.com/newjersey/navigator.business.nj.gov/releases). We
+[our GitHub releases page](https://github.com/newjersey/business.nj.gov/releases). We
 support only the latest versions from that page.
 
 | Version            | Supported          |
@@ -15,7 +15,7 @@ support only the latest versions from that page.
 
 In order to communicate with us about your concern, please email us at
 [team@innovation.nj.gov](mailto:team@innovation.nj.gov) with a subject of "[security]
-newjersey/navigator.business.nj.gov". We value the input of all submitted reports and are committed
+newjersey/business.nj.gov". We value the input of all submitted reports and are committed
 to maintaining the highest level of security for our systems. If you choose to use this method, we
 will acknowledge receipt of your report within 48 hours and begin a response process. Please do not
 reach out to any individual contributors or maintainers of this repository.
