@@ -1,8 +1,8 @@
-# content/
+# packages/content/
 
 Content build system. Compiles Markdown/YAML/JSON source files in `src/` into
 static TypeScript exports consumed by `web` and `api` as
-`@businessnjgovnavigator/content`.
+`@businessnjgov/content`.
 
 **Other packages must never import content source files directly**. Always use
 the compiled package exports.

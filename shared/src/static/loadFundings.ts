@@ -2,9 +2,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { convertFundingMd } from "../markdownReader";
 import type { Funding } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 import { getFileNameByUrlSlug } from "./helpers";
 
-const fundingDirectory = path.join(process.cwd(), "..", "content", "src", "fundings");
+const fundingDirectory = path.join(getContentDirectory(), "src", "fundings");
 
 type PathParameters<P> = { params: P; locale?: string };
 export type FundingUrlSlugParameter = {

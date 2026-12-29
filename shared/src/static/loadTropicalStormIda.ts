@@ -2,8 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import type { TropicalStormIdaItem } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
-const directory = path.join(process.cwd(), "..", "content", "src", "tropical-storm-ida");
+const directory = path.join(getContentDirectory(), "src", "tropical-storm-ida");
 
 export const loadAllTropicalStormIda = (): TropicalStormIdaItem[] => {
   if (!fs.existsSync(directory)) {

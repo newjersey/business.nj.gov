@@ -16,7 +16,7 @@ import {
   composeIsTaskDependencyTaskString,
 } from "./usageHelpers";
 
-jest.mock("../../../../content/src/roadmaps/task-dependencies.json", () => ({
+jest.mock("../../../../packages/content/src/roadmaps/task-dependencies.json", () => ({
   dependencies: [
     {
       task: "task-name",

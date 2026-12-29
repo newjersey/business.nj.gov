@@ -3,7 +3,7 @@ import {
   getNonEssentialQuestionAddOnWhenYes,
 } from "@/lib/domain-logic/getNonEssentialQuestionAddOn";
 
-jest.mock("../../../../content/src/roadmaps/nonEssentialQuestions.json", () => ({
+jest.mock("../../../../packages/content/src/roadmaps/nonEssentialQuestions.json", () => ({
   nonEssentialQuestionsArray: [
     {
       id: "test-non-essential",

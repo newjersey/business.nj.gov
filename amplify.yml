@@ -12,7 +12,7 @@ applications:
             - curl -fsSL https://get.pnpm.io/install.sh | PNPM_NO_MODIFY_PATH=1 SHELL=/bin/sh sh
             - pnpm --dir ../.. install --frozen-lockfile
             - pnpm --dir ../.. --filter @businessnjgov/content-types run build
-            - pnpm --dir ../.. --filter @businessnjgovnavigator/content run build
+            - pnpm --dir ../.. --filter @businessnjgov/content run build
         build:
           commands:
             - pnpm build

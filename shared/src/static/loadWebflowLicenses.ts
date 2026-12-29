@@ -2,14 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { convertWebflowLicenseMd } from "../markdownReader";
 import type { WebflowLicense } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
-const webflowLicenseDirectory = path.join(
-  process.cwd(),
-  "..",
-  "content",
-  "src",
-  "webflow-licenses",
-);
+const webflowLicenseDirectory = path.join(getContentDirectory(), "src", "webflow-licenses");
 
 const loadWebflowLicenseByFilename = (fileName: string): WebflowLicense => {
   const fullPath = path.join(webflowLicenseDirectory, `${fileName}`);

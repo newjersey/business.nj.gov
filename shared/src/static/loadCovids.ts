@@ -2,8 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import type { CovidItem } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
-const covidsDirectory = path.join(process.cwd(), "..", "content", "src", "covids");
+const covidsDirectory = path.join(getContentDirectory(), "src", "covids");
 
 export const loadAllCovids = (): CovidItem[] => {
   if (!fs.existsSync(covidsDirectory)) {

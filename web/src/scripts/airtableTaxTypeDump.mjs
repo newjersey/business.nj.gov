@@ -14,7 +14,7 @@ Airtable.configure({
 
 const base = Airtable.base(airtableBaseId);
 
-const outDir = path.resolve(import.meta.dirname, "..", "..", "..", `content/src/filings`);
+const outDir = path.resolve(import.meta.dirname, "..", "..", "..", `packages/content/src/filings`);
 
 const saveRecords = async () => {
   const results = await airtableSelectAll();
@@ -86,11 +86,11 @@ const writeMarkdownString = (opportunity) => {
     `callToActionText: "${opportunity.callToActionText}"\n` +
     `treasuryLink: "${opportunity.treasuryLink}"\n` +
     `extension: "${opportunity.extension}"\n` +
-    `frequency: "${opportunity.frequency?.replace(/"/g, '\\"')}"\n` +
-    `taxRates: "${opportunity.taxRates?.replace(/"/g, '\\"')}"\n` +
-    `additionalInfo: "${opportunity.additionalInfo?.replace(/"/g, '\\"')}"\n` +
+    `frequency: ${JSON.stringify(opportunity.frequency)}\n` +
+    `taxRates: ${JSON.stringify(opportunity.taxRates)}\n` +
+    `additionalInfo: ${JSON.stringify(opportunity.additionalInfo)}\n` +
     `filingMethod: "${opportunity.filingMethod}"\n` +
-    `filingDetails: "${opportunity.filingDetails?.replace(/"/g, '\\"')}"\n` +
+    `filingDetails: ${JSON.stringify(opportunity.filingDetails)}\n` +
     `agency: "${opportunity.agency}"\n` +
     `---\n` +
     `\n` +

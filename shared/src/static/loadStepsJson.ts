@@ -1,27 +1,17 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { Step } from "../types";
+import { getContentDirectory } from "./contentDirectory";
 
-const stepsJsonPathTest = path.join(
-  process.cwd(),
-  "..",
-  "content",
-  "src",
-  "roadmaps",
-  "steps.json",
-);
+const stepsJsonPathTest = path.join(getContentDirectory(), "src", "roadmaps", "steps.json");
 const stepsForeignJsonPathTest = path.join(
-  process.cwd(),
-  "..",
-  "content",
+  getContentDirectory(),
   "src",
   "roadmaps",
   "steps-foreign.json",
 );
 const stepsDomesticJsonPathTest = path.join(
-  process.cwd(),
-  "..",
-  "content",
+  getContentDirectory(),
   "src",
   "roadmaps",
   "steps-domestic-employer.json",

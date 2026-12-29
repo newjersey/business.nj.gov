@@ -2,19 +2,17 @@ import fs from "node:fs";
 import path from "node:path";
 import type { AnytimeActionTask } from "../types/types";
 import { convertAnytimeActionTaskMd } from "../utils/tasksMarkdownReader";
+import { getContentDirectory } from "./contentDirectory";
 import { getFileNameByUrlSlug, loadUrlSlugByFilename } from "./helpers";
 
 type PathParameters<P> = { params: P; locale?: string };
 const anytimeActionsTaskDirectoryApp = path.join(
-  process.cwd(),
-  "..",
-  "content",
+  getContentDirectory(),
   "src",
   "anytime-action-tasks",
 );
 const anytimeActionsTaskDirectoryTest = path.join(
-  process.cwd(),
-  "content",
+  getContentDirectory(),
   "src",
   "anytime-action-tasks",
 );

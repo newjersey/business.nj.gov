@@ -43,7 +43,7 @@ describe("DeadUrls page", () => {
   describe("downloading a completed scan", () => {
     const scanResults: ContentDeadLink[] = [
       {
-        file: "/repo/content/src/roadmaps/tasks/register-llc.md",
+        file: "/repo/packages/content/src/roadmaps/tasks/register-llc.md",
         slug: "register-llc",
         displayName: "Register LLC",
         collection: "Tasks - All",

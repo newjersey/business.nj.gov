@@ -51,7 +51,7 @@ jobs:
         run: pnpm --filter @businessnjgov/content-types run build
 
       - name: Build content
-        run: pnpm --filter @businessnjgovnavigator/content run build
+        run: pnpm --filter @businessnjgov/content run build
 
       - name: Run lint
         working-directory: packages/static-site

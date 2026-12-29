@@ -16,7 +16,7 @@ import { type AppLocale, hasAppLocale } from "@/domain/i18n/locales";
 import { buildPageMetadata } from "@/domain/metadata/pageMetadata";
 
 /**
- * Slug of the Markdown file backing this page (`content/src/pages/<slug>.md`).
+ * Slug of the Markdown file backing this page (`packages/content/src/pages/<slug>.md`).
  */
 const PAGE_SLUG = "our-software-and-reuse";
 

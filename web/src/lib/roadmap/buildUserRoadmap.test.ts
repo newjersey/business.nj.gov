@@ -33,9 +33,9 @@ const mockGetNonEssentialQuestionAddOnWhenNo = (
   getNonEssentialAddOnModule as jest.Mocked<typeof getNonEssentialAddOnModule>
 ).getNonEssentialQuestionAddOnWhenNo;
 
-jest.mock("../../../../shared/lib/content/lib/industry.json", () => ({
+jest.mock("../../../../shared/lib/packages/content/lib/industry.json", () => ({
   industries: [
-    ...jest.requireActual("../../../../shared/lib/content/lib/industry.json").industries,
+    ...jest.requireActual("../../../../shared/lib/packages/content/lib/industry.json").industries,
     {
       id: "non-essential-question-industry",
       name: "Non Essential Question Industry",

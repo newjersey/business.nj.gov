@@ -1,7 +1,7 @@
 collections:
   - name: "spellcheck-dictionary"
     label: "📖 SPELLCHECK DICTIONARY"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
@@ -14,7 +14,7 @@ collections:
     files:
       - label: "Spell Check Exceptions"
         name: "spellcheck-exceptions"
-        file: "content/src/spellcheck-exceptions.json"
+        file: "packages/content/src/spellcheck-exceptions.json"
         fields:
           - label: "Spell Check Exceptions"
             name: "words"

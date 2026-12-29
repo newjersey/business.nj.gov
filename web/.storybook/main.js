@@ -35,7 +35,7 @@ export default {
       "@/contexts": resolve(__dirname, "../src/contexts"),
       "@/styles": resolve(__dirname, "../src/styles"),
       "@/pages": resolve(__dirname, "../src/pages"),
-      "@businessnjgovnavigator/content": resolve(__dirname, "../../content/src"),
+      "@businessnjgov/content": resolve(__dirname, "../../packages/content/src"),
       "@businessnjgovnavigator/shared": resolve(__dirname, "../../shared/lib/shared/src"),
       "@/test": resolve(__dirname, "../test"),
     };

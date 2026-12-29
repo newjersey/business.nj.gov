@@ -1,7 +1,7 @@
 collections:
   - name: "tasks-label"
     label: "🟦 TASKS"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
@@ -12,7 +12,7 @@ collections:
     files:
       - label: "Deferred Location"
         name: "deferred-location-config"
-        file: "content/src/fieldConfig/deferred-location.json"
+        file: "packages/content/src/fieldConfig/deferred-location.json"
         editor:
           preview: true
         fields:
@@ -33,7 +33,7 @@ collections:
                 }
       - label: "Elevator Safety"
         name: "elevator-registration-config"
-        file: "content/src/fieldConfig/elevator-registration.json"
+        file: "packages/content/src/fieldConfig/elevator-registration.json"
         editor:
           preview: false
         fields:
@@ -150,7 +150,7 @@ collections:
               - { label: Violation Notice CTA Link, name: violationNoticeCTALink, widget: no-space }
       - label: "Housing"
         name: "housing-registration-config"
-        file: "content/src/fieldConfig/housing-registration.json"
+        file: "packages/content/src/fieldConfig/housing-registration.json"
         editor:
           preview: false
         fields:
@@ -299,7 +299,7 @@ collections:
 
   - name: "tasks"
     label: "Tasks - All (option to map to static site)"
-    folder: "content/src/roadmaps/tasks"
+    folder: "packages/content/src/roadmaps/tasks"
     summary: "{{displayname}} - {{name}}"
     identifier_field: "{{id}}"
     slug: "{{fields.id}}"
@@ -391,7 +391,7 @@ collections:
 
   - name: "license-tasks"
     label: "License Tasks (Navigator with Webflow mappings)"
-    folder: "content/src/roadmaps/license-tasks"
+    folder: "packages/content/src/roadmaps/license-tasks"
     summary: "{{displayname}} - {{name}}"
     identifier_field: "{{id}}"
     slug: "{{fields.id}}"
@@ -508,7 +508,7 @@ collections:
 
   - name: "raffle-bingo-steps"
     label: "Raffle Bingo Steps"
-    folder: "content/src/roadmaps/raffle-bingo-steps"
+    folder: "packages/content/src/roadmaps/raffle-bingo-steps"
     summary: "{{displayname}} - {{name}}"
     identifier_field: "{{id}}"
     slug: "{{fields.id}}"
@@ -551,7 +551,7 @@ collections:
 
   - name: "webflow-licenses"
     label: "Webflow Licenses"
-    folder: "content/src/webflow-licenses"
+    folder: "packages/content/src/webflow-licenses"
     summary: "{{displayname}} - {{name}}"
     identifier_field: "{{id}}"
     slug: "{{fields.id}}"
@@ -654,7 +654,7 @@ collections:
     files:
       - label: Cannabis Eligibility Modal
         name: cannabis-eligibility-modal
-        file: content/src/fieldConfig/cannabis-license-eligibility-modal.json
+        file: packages/content/src/fieldConfig/cannabis-license-eligibility-modal.json
         editor:
           preview: true
         fields:
@@ -684,7 +684,7 @@ collections:
 
       - label: "Tab 1 (Business Size and Priority Status)"
         name: "cannabisLicense-1"
-        file: "content/src/fieldConfig/cannabis-license-tab1.json"
+        file: "packages/content/src/fieldConfig/cannabis-license-tab1.json"
         editor:
           preview: true
         fields:
@@ -754,7 +754,7 @@ collections:
 
       - label: "Tab 2 Annual (Defaults + Requirements)"
         name: "cannabisLicenseAnnual-2"
-        file: "content/src/fieldConfig/cannabis-license-annual-tab2.json"
+        file: "packages/content/src/fieldConfig/cannabis-license-annual-tab2.json"
         editor:
           preview: true
         fields:
@@ -806,7 +806,7 @@ collections:
 
       - label: "Tab 2 Conditional (Conditional Specific Requirements)"
         name: "cannabisLicenseConditional-2"
-        file: "content/src/fieldConfig/cannabis-license-conditional-tab2.json"
+        file: "packages/content/src/fieldConfig/cannabis-license-conditional-tab2.json"
         editor:
           preview: true
         fields:
@@ -833,7 +833,7 @@ collections:
     files:
       - label: "Tab 1 (Statuses)"
         name: "cannabisPriority-1"
-        file: "content/src/fieldConfig/cannabis-priority-status-tab1.json"
+        file: "packages/content/src/fieldConfig/cannabis-priority-status-tab1.json"
         editor:
           preview: true
         fields:
@@ -862,7 +862,7 @@ collections:
 
       - label: "Tab 2 (Requirements)"
         name: "cannabisPriority-2"
-        file: "content/src/fieldConfig/cannabis-priority-status-tab2.json"
+        file: "packages/content/src/fieldConfig/cannabis-priority-status-tab2.json"
         editor:
           preview: true
         fields:
@@ -949,7 +949,7 @@ collections:
     files:
       - label: "Cigarette License Step 1"
         name: "cigaretteLicense-step1"
-        file: "content/src/fieldConfig/cigarette-license-step1.json"
+        file: "packages/content/src/fieldConfig/cigarette-license-step1.json"
         editor:
           preview: true
         fields:
@@ -967,7 +967,7 @@ collections:
                 }
       - label: "Cigarette License Step 2"
         name: "cigaretteLicense-step2"
-        file: "content/src/fieldConfig/cigarette-license-step2.json"
+        file: "packages/content/src/fieldConfig/cigarette-license-step2.json"
         editor:
           preview: true
         fields:
@@ -1162,7 +1162,7 @@ collections:
                 required: true
       - label: "Cigarette License Step 3"
         name: "cigaretteLicense-step3"
-        file: "content/src/fieldConfig/cigarette-license-step3.json"
+        file: "packages/content/src/fieldConfig/cigarette-license-step3.json"
         editor:
           preview: true
         fields:
@@ -1227,7 +1227,7 @@ collections:
                 }
       - label: "Cigarette License Step 4"
         name: "cigaretteLicense-step4"
-        file: "content/src/fieldConfig/cigarette-license-step4.json"
+        file: "packages/content/src/fieldConfig/cigarette-license-step4.json"
         editor:
           preview: true
         fields:
@@ -1459,7 +1459,7 @@ collections:
                     }
       - label: "Cigarette License Shared"
         name: "cigaretteLicense-shared"
-        file: "content/src/fieldConfig/cigarette-license-shared.json"
+        file: "packages/content/src/fieldConfig/cigarette-license-shared.json"
         editor:
           preview: true
         fields:
@@ -1656,7 +1656,7 @@ collections:
                     }
       - label: "Cigarette License Confirmation"
         name: "cigaretteLicense-confirmation"
-        file: "content/src/fieldConfig/cigarette-license-confirmation.json"
+        file: "packages/content/src/fieldConfig/cigarette-license-confirmation.json"
         editor:
           preview: true
         fields:
@@ -1801,7 +1801,7 @@ collections:
     files:
       - label: "EIN Input Section"
         name: "ein-input-section"
-        file: content/src/fieldConfig/ein.json
+        file: packages/content/src/fieldConfig/ein.json
         editor:
           preview: true
         fields:
@@ -1832,7 +1832,7 @@ collections:
     files:
       - label: "Xray"
         name: "xray"
-        file: content/src/fieldConfig/xray-registration.json
+        file: packages/content/src/fieldConfig/xray-registration.json
         editor:
           preview: true
         fields:
@@ -1932,7 +1932,7 @@ collections:
     files:
       - label: "Tax ID Input Section"
         name: "tax-input-section"
-        file: content/src/fieldConfig/tax-id.json
+        file: packages/content/src/fieldConfig/tax-id.json
         editor:
           preview: true
         fields:
@@ -1956,7 +1956,7 @@ collections:
     files:
       - label: "Tab 1 (Questionnaire)"
         name: "passenger-transport-cdl-tab1"
-        file: "content/src/fieldConfig/passenger-transport-cdl-tab1.json"
+        file: "packages/content/src/fieldConfig/passenger-transport-cdl-tab1.json"
         editor:
           preview: true
         fields:
@@ -2000,7 +2000,7 @@ collections:
               - { label: Save Button, name: saveButton, widget: string }
       - label: "Tab 2 (Results)"
         name: "passenger-transport-cdl-tab2"
-        file: "content/src/fieldConfig/passenger-transport-cdl-tab2.json"
+        file: "packages/content/src/fieldConfig/passenger-transport-cdl-tab2.json"
         editor:
           preview: true
         fields:
@@ -2145,7 +2145,7 @@ collections:
                 }
   - name: "municipal-tasks"
     label: "Tasks - Municipal"
-    folder: "content/src/roadmaps/municipal-tasks"
+    folder: "packages/content/src/roadmaps/municipal-tasks"
     delete: false
     create: false
     summary: "{{id}} - {{name}}"
@@ -2200,7 +2200,7 @@ collections:
     files:
       - label: "ABC Emergency Trip Permit Application Task"
         name: abc-emergency-trip-permit
-        file: content/src/fieldConfig/abc-emergency-trip-permit.json
+        file: packages/content/src/fieldConfig/abc-emergency-trip-permit.json
         editor:
           preview: true
         fields:
@@ -2378,7 +2378,7 @@ collections:
     files:
       - label: Manage Business Vehicles
         name: manage-business-vehicles
-        file: content/src/fieldConfig/manage-business-vehicles.json
+        file: packages/content/src/fieldConfig/manage-business-vehicles.json
         editor:
           preview: true
         fields:
@@ -2409,7 +2409,7 @@ collections:
     files:
       - label: "NAICS Code Lookup Section"
         name: naics-code-lookup
-        file: content/src/fieldConfig/naics-code.json
+        file: packages/content/src/fieldConfig/naics-code.json
         editor:
           preview: true
         fields:
@@ -2480,7 +2480,7 @@ collections:
                 }
       - label: "NAICS Code Input"
         name: "naics-code-input"
-        file: "content/src/fieldConfig/profile.json"
+        file: "packages/content/src/fieldConfig/profile.json"
         editor:
           preview: true
         fields:
@@ -2522,7 +2522,7 @@ collections:
     files:
       - label: "Business Structure Radio Option Copy"
         name: "business-structure-radio-options"
-        file: "content/src/fieldConfig/profile.json"
+        file: "packages/content/src/fieldConfig/profile.json"
         editor:
           preview: true
         fields:
@@ -2608,7 +2608,7 @@ collections:
                                 }
       - label: "Business Structure Selection Component"
         name: "business-structure-selection"
-        file: content/src/fieldConfig/business-structure-task.json
+        file: packages/content/src/fieldConfig/business-structure-task.json
         editor:
           preview: true
         fields:
@@ -2667,7 +2667,7 @@ collections:
                 }
       - label: "Business Structure Prompt Component"
         name: "business-structure-prompt"
-        file: content/src/fieldConfig/business-structure-prompt.json
+        file: packages/content/src/fieldConfig/business-structure-prompt.json
         editor:
           preview: true
         fields:
@@ -2701,7 +2701,7 @@ collections:
     files:
       - label: "Community right to know"
         name: "crtk"
-        file: content/src/fieldConfig/crtk.json
+        file: packages/content/src/fieldConfig/crtk.json
         editor:
           preview: true
         fields:

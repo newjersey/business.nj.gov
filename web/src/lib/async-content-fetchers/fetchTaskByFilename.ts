@@ -36,7 +36,7 @@ export const fetchTaskLinkByFilename = async (filename: string): Promise<TaskLin
 const fetchDependenciesFile = async (): Promise<TaskDependencies[]> => {
   const file = await (process.env.NODE_ENV === "test"
     ? import(`@/lib/roadmap/fixtures/task-dependencies.json`)
-    : import(`@businessnjgovnavigator/content/roadmaps/task-dependencies.json`));
+    : import(`@businessnjgov/content/roadmaps/task-dependencies.json`));
   return file.default.dependencies;
 };
 
@@ -48,26 +48,20 @@ const fetchTaskFile = async (filename: string): Promise<string> => {
     file = await import(`@/lib/roadmap/fixtures/tasks/${filename}.md`);
   } else {
     try {
-      file = await import(`@businessnjgovnavigator/content/roadmaps/tasks/${filename}.md`);
+      file = await import(`@businessnjgov/content/roadmaps/tasks/${filename}.md`);
     } catch {
       try {
-        file = await import(
-          `@businessnjgovnavigator/content/roadmaps/license-tasks/${filename}.md`
-        );
+        file = await import(`@businessnjgov/content/roadmaps/license-tasks/${filename}.md`);
       } catch {
         try {
-          file = await import(
-            `@businessnjgovnavigator/content/roadmaps/municipal-tasks/${filename}.md`
-          );
+          file = await import(`@businessnjgov/content/roadmaps/municipal-tasks/${filename}.md`);
         } catch {
           try {
             file = await import(
-              `@businessnjgovnavigator/content/roadmaps/raffle-bingo-steps/${filename}.md`
+              `@businessnjgov/content/roadmaps/raffle-bingo-steps/${filename}.md`
             );
           } catch {
-            file = await import(
-              `@businessnjgovnavigator/content/roadmaps/env-tasks/${filename}.md`
-            );
+            file = await import(`@businessnjgov/content/roadmaps/env-tasks/${filename}.md`);
           }
         }
       }

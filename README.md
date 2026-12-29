@@ -314,9 +314,9 @@ be updated any time new frontend variables are added.
 
 ### Roadmaps
 
-In the `./content/src/roadmaps` directory, we have JSON files containing the
+In the `./packages/content/src/roadmaps` directory, we have JSON files containing the
 static content defining tasks and steps for different roadmaps. Each industry
-has its own roadmap definition, located in `./content/src/roadmaps/industries`.
+has its own roadmap definition, located in `./packages/content/src/roadmaps/industries`.
 
 ### Authentication
 

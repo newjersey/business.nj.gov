@@ -9,7 +9,7 @@ export interface DeadLinksCsvOptions {
 
 const UTF8_BYTE_ORDER_MARK = "\uFEFF";
 const RECORD_SEPARATOR = "\r\n";
-const CONTENT_SOURCE_DIRECTORY = "content/src/";
+const CONTENT_SOURCE_DIRECTORY = "packages/content/src/";
 
 const COLUMN_HEADERS = [
   "Collection",

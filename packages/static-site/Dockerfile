@@ -18,7 +18,7 @@ COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY api/package.json api/package.json
 COPY packages/infrastructure/package.json packages/infrastructure/package.json
 COPY packages/email-templates/package.json packages/email-templates/package.json
-COPY content/package.json content/package.json
+COPY packages/content/package.json packages/content/package.json
 COPY packages/content-types/package.json packages/content-types/package.json
 COPY packages/static-site/package.json packages/static-site/package.json
 COPY shared/package.json shared/package.json
@@ -39,8 +39,8 @@ ARG NEXT_PUBLIC_HOUSING_DEVELOPER_RESOURCES_ENABLED
 ARG NEXT_PUBLIC_API_BASE_URL
 
 COPY --from=dependencies /app /app
-COPY content/lib content/lib
-COPY content/src content/src
+COPY packages/content/lib content/lib
+COPY packages/content/src content/src
 
 ENV NEXT_TELEMETRY_DISABLED=1
 ENV NEXT_PUBLIC_WEB_BASE_URL=$NEXT_PUBLIC_WEB_BASE_URL

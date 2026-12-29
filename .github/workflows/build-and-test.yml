@@ -141,7 +141,7 @@ jobs:
           tar -cf "$RUNNER_TEMP/build-outputs.tar" \
             api/src/domain/userSchema.generated.ts \
             api/src/functions/messagingService/email-templates/ \
-            content/lib/ \
+            packages/content/lib/ \
             packages/content-types/lib/ \
             shared/lib/ \
             web/public/mgmt/config.yml \

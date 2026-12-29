@@ -1,7 +1,7 @@
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import { describe, expect, it } from "vitest";
-import cspellConfig from "../../cspell.json";
+import cspellConfig from "../../../cspell.json";
 
 fs.writeFileSync(
   "test/cspell.json",

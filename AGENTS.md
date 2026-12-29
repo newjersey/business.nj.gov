@@ -11,12 +11,12 @@ workspaces. See `.nvmrc` for the required Node version.
 | Package                     | Purpose                                                                          |
 | --------------------------- | -------------------------------------------------------------------------------- |
 | `shared/`                   | Domain types, shared utilities, and cross-package domain logic                   |
-| `content/`                  | Markdown/YAML/JSON content build system                                          |
+| `packages/content/`         | Markdown/YAML/JSON content build system                                          |
 | `api/`                      | Express backend deployed as AWS Lambda functions                                 |
 | `packages/infrastructure/`  | AWS CDK infrastructure for the backend and public site                           |
 | `packages/email-templates/` | React Email templates compiled to static HTML/text                               |
 | `web/`                      | Next.js frontend using MUI, SCSS, and Amplify auth                               |
-| `packages/content-types/`   | Shared TypeScript content type definitions used by `content/` and `web`          |
+| `packages/content-types/`   | Shared TypeScript content type definitions used by `packages/content/` and `web` |
 | `packages/static-site/`     | Static Next.js site (App Router, next-intl i18n, Biome, Vitest, Playwright a11y) |
 
 Build order is `content-types` -> `content` -> `shared` -> `api` / `infrastructure` /
@@ -96,7 +96,7 @@ pnpm run test                  # Root Jest suite
 pnpm run test:ci               # Root Jest suite in CI mode
 pnpm run test:watch            # Root Jest suite in watch mode
 pnpm run test:python           # Python script tests
-pnpm --filter @businessnjgovnavigator/content run test
+pnpm --filter @businessnjgov/content run test
 
 # Workspace-specific examples
 pnpm --filter @businessnjgovnavigator/api run test
@@ -111,8 +111,8 @@ pnpm --filter @businessnjgovnavigator/shared run test
 - The Decap CMS config at `web/public/mgmt/config.yml` is generated. Edit
   source fragments and run `pnpm run decap:build-config`; do not hand-edit the
   generated config.
-- Content source files are compiled by `content/` and consumed through
-  `@businessnjgovnavigator/content`. Other packages should not import content
+- Content source files are compiled by `packages/content/` and consumed through
+  `@businessnjgov/content`. Other packages should not import content
   source files directly.
 - Shared types affect both `api` and `web`. After changing `shared/`, build it
   and run root typechecking.

@@ -38,10 +38,10 @@ yarn-error.log*
 .idea/
 
 # Content build
-content/lib
+packages/content/lib
 
-# Generated test fixture (produced by content/test/cspell.json.test.ts)
-content/test/cspell.json
+# Generated test fixture (produced by packages/content/test/cspell.json.test.ts)
+packages/content/test/cspell.json
 
 # Netlify build
 web/out_*

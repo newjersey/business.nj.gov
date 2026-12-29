@@ -1,13 +1,13 @@
 collections:
   - name: "anytime-actions-label"
     label: "🟧 ANYTIME ACTIONS"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
   - name: "anytime-action-categories"
     label: "Anytime Action Categories"
-    folder: "content/src/anytime-action-categories"
+    folder: "packages/content/src/anytime-action-categories"
     create: true
     delete: false
     summary: "{{category-name}}"
@@ -26,7 +26,7 @@ collections:
 
   - name: "anytime-action-tasks"
     label: "Anytime Actions Tasks"
-    folder: "content/src/anytime-action-tasks"
+    folder: "packages/content/src/anytime-action-tasks"
     summary: "{{name}} - {{category[0]}} - {{category[1]}}"
     identifier_field: "{{id}}"
     slug: "{{fields.id}}"
@@ -140,7 +140,7 @@ collections:
 
   - name: "anytime-action-license-reinstatements"
     label: "Anytime Action With Consumer Affairs License Integrations (Reinstatements)"
-    folder: "content/src/anytime-action-license-reinstatements"
+    folder: "packages/content/src/anytime-action-license-reinstatements"
     summary: "{{id}} - {{name}}"
     identifier_field: "{{id}}"
     slug: "{{fields.id}}"
@@ -219,7 +219,7 @@ collections:
     files:
       - label: "Tax Clearance Step 1"
         name: "taxClearanceCertificate-step1"
-        file: "content/src/fieldConfig/tax-clearance-certificate-step1.json"
+        file: "packages/content/src/fieldConfig/tax-clearance-certificate-step1.json"
         editor:
           preview: true
         fields:
@@ -249,7 +249,7 @@ collections:
                 }
       - label: "Tax Clearance Step 2"
         name: "taxClearanceCertificate-step2"
-        file: "content/src/fieldConfig/tax-clearance-certificate-step2.json"
+        file: "packages/content/src/fieldConfig/tax-clearance-certificate-step2.json"
         editor:
           preview: true
         fields:
@@ -278,7 +278,7 @@ collections:
                 }
       - label: "Tax Clearance Step 3"
         name: "taxClearanceCertificate-step3"
-        file: "content/src/fieldConfig/tax-clearance-certificate-step3.json"
+        file: "packages/content/src/fieldConfig/tax-clearance-certificate-step3.json"
         editor:
           preview: true
         fields:
@@ -369,7 +369,7 @@ collections:
                 }
       - label: "Tax Clearance Shared"
         name: "taxClearanceCertificate-shared"
-        file: "content/src/fieldConfig/tax-clearance-certificate-shared.json"
+        file: "packages/content/src/fieldConfig/tax-clearance-certificate-shared.json"
         editor:
           preview: true
         fields:
@@ -452,7 +452,7 @@ collections:
                 }
       - label: "Tax Clearance Download Page"
         name: "taxClearanceCertificate-download"
-        file: "content/src/fieldConfig/tax-clearance-certificate-download.json"
+        file: "packages/content/src/fieldConfig/tax-clearance-certificate-download.json"
         editor:
           preview: true
         fields:
@@ -480,7 +480,7 @@ collections:
     files:
       - label: "Government Contracting"
         name: "government-contracting"
-        file: "content/src/fieldConfig/government-contracting.json"
+        file: "packages/content/src/fieldConfig/government-contracting.json"
         editor:
           preview: true
         fields:

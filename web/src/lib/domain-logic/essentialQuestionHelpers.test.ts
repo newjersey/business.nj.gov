@@ -3,7 +3,7 @@ import {
   getIsApplicableToFunctionByFieldName,
 } from "@/lib/domain-logic/essentialQuestions";
 
-jest.mock("../../../../shared/lib/content/lib/industry.json", () => ({
+jest.mock("../../../../shared/lib/packages/content/lib/industry.json", () => ({
   industries: [
     {
       naicsCodes: "000000",

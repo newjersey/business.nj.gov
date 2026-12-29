@@ -28,15 +28,15 @@ export default {
     },
     {
       from: {},
-      to: { path: "@businessnjgovnavigator/content/roadmaps/steps.json" },
+      to: { path: "@businessnjgov/content/roadmaps/steps.json" },
     },
     {
       from: {},
-      to: { path: "@businessnjgovnavigator/content/roadmaps/steps-domestic-employer.json" },
+      to: { path: "@businessnjgov/content/roadmaps/steps-domestic-employer.json" },
     },
     {
       from: {},
-      to: { path: "@businessnjgovnavigator/content/roadmaps/task-dependencies.json" },
+      to: { path: "@businessnjgov/content/roadmaps/task-dependencies.json" },
     },
     {
       from: {},
@@ -312,7 +312,7 @@ export default {
     },
     {
       from: {},
-      to: { path: "../content" },
+      to: { path: "../packages/content" },
     },
     {
       from: {},
@@ -347,7 +347,7 @@ export default {
       to: { path: "../shared" },
     },
     {
-      from: { path: "../content/build.ts" },
+      from: { path: "../packages/content/build.ts" },
       to: { path: "../shared" },
       comment:
         "Allow content build script to import from shared (build script is standalone executable)",

@@ -1,7 +1,7 @@
 collections:
   - name: "support-label"
     label: "ℹ️ SUPPORT"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
@@ -12,7 +12,7 @@ collections:
     files:
       - label: "Login Support Page"
         name: "login-support-page"
-        file: "content/src/fieldConfig/login-support-page.json"
+        file: "packages/content/src/fieldConfig/login-support-page.json"
         editor:
           preview: true
         fields:

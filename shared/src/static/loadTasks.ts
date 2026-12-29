@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { convertTaskMd } from "../markdownReader";
 import type { Task, TaskDependencies, TaskLink, TaskWithoutLinks } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 import { getFileNameByUrlSlug, loadUrlSlugByFilename } from "./helpers";
 
 type PathParameters<P> = { params: P; locale?: string };
@@ -11,9 +12,9 @@ export type TaskUrlSlugParameter = {
 
 const getRoadmapsDirectory = (isTest: boolean = false): string => {
   if (isTest) {
-    return path.join(process.cwd(), "content", "src", "roadmaps");
+    return path.join(getContentDirectory(), "src", "roadmaps");
   }
-  return path.join(process.cwd(), "..", "content", "src", "roadmaps");
+  return path.join(getContentDirectory(), "src", "roadmaps");
 };
 
 const getTasksDirectory = (isTest: boolean = false): string =>

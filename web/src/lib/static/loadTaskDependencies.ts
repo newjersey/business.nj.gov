@@ -4,6 +4,7 @@ import path from "node:path";
 const filePath = path.join(
   process.cwd(),
   "..",
+  "packages",
   "content",
   "src",
   "roadmaps",

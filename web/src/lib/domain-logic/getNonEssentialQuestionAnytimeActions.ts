@@ -1,4 +1,4 @@
-import NonEssentialQuestions from "@businessnjgovnavigator/content/roadmaps/nonEssentialQuestions.json";
+import NonEssentialQuestions from "@businessnjgov/content/roadmaps/nonEssentialQuestions.json";
 
 export const getNonEssentialQuestionAnytimeActions = (nonEssentialQuestionId: string): string[] => {
   return (

@@ -17,7 +17,7 @@ export const SITE_BASE_URL = "https://business.nj.gov";
 /**
  * Brand suffix appended to every page's browser title.
  *
- * Mirrors `titlePostfix` in `content/src/page-metadata/page-metadata.json`,
+ * Mirrors `titlePostfix` in `packages/content/src/page-metadata/page-metadata.json`,
  * which the `web` app's `getNextSeoTitle` already uses, so both apps brand
  * page titles identically.
  */

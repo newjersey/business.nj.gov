@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 
-const fundingDir = path.resolve(`${__dirname}/../../../content/src/fundings`);
+const fundingDir = path.resolve(`${__dirname}/../../../packages/content/src/fundings`);
 
 export interface Funding {
   id: string;

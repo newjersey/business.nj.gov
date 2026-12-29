@@ -1,13 +1,14 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { OperateReference } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 import { loadCertificationByFileName } from "./loadCertifications";
 import { loadFilingByFileName } from "./loadFilings";
 import { loadFundingByFileName } from "./loadFundings";
 
-const filingsDirectory = path.join(process.cwd(), "..", "content", "src", "filings");
-const fundingsDirectory = path.join(process.cwd(), "..", "content", "src", "fundings");
-const certificationsDirectory = path.join(process.cwd(), "..", "content", "src", "certifications");
+const filingsDirectory = path.join(getContentDirectory(), "src", "filings");
+const fundingsDirectory = path.join(getContentDirectory(), "src", "fundings");
+const certificationsDirectory = path.join(getContentDirectory(), "src", "certifications");
 
 export const loadOperateReferences = (): Record<string, OperateReference> => {
   const filingFilenames = fs.readdirSync(filingsDirectory);

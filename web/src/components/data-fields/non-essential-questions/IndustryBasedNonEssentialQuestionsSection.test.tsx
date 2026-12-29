@@ -7,9 +7,10 @@ import { useMockIntersectionObserver } from "@/test/mock/MockIntersectionObserve
 import { WithStatefulProfileData } from "@/test/mock/withStatefulProfileData";
 import { renderWithUserData } from "@/test/render/renderWithUserData";
 
-jest.mock("../../../../../shared/lib/content/lib/industry.json", () => ({
+jest.mock("../../../../../shared/lib/packages/content/lib/industry.json", () => ({
   industries: [
-    ...jest.requireActual("../../../../../shared/lib/content/lib/industry.json").industries,
+    ...jest.requireActual("../../../../../shared/lib/packages/content/lib/industry.json")
+      .industries,
     {
       id: "test-industry-with-non-essential-questions",
       name: "test-industry-with-non-essential-questions",

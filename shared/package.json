@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@businessnjgov/content-types": "workspace:*",
-    "@businessnjgovnavigator/content": "workspace:*",
+    "@businessnjgov/content": "workspace:*",
     "dayjs": "1.11.23",
     "gray-matter": "4.0.3",
     "js-yaml": "5.6.1",

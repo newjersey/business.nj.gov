@@ -1,12 +1,12 @@
 collections:
   - name: "business-formation-label"
     label: "🟥 BUSINESS FORMATION"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
   - name: "business-formation-dba-tasks"
     label: "Biz Form - DBA Tasks"
-    folder: "content/src/display-content/business-formation/nexus"
+    folder: "packages/content/src/display-content/business-formation/nexus"
     summary: "{{displayname}} - {{name}}"
     identifier_field: "{{id}}"
     slug: "{{fields.id}}"
@@ -51,7 +51,7 @@ collections:
     files:
       - label: "Form Config"
         name: "business-formation"
-        file: "content/src/fieldConfig/business-formation.json"
+        file: "packages/content/src/fieldConfig/business-formation.json"
         editor:
           preview: false
         fields:
@@ -1373,7 +1373,7 @@ collections:
                   - { label: "Foreign intro", name: "foreign", widget: "markdown" }
       - label: "Interim Success Page"
         name: "business-formation-interim-success-page"
-        file: "content/src/fieldConfig/formation-interim-success-page.json"
+        file: "packages/content/src/fieldConfig/formation-interim-success-page.json"
         editor:
           preview: true
         fields:
@@ -1396,7 +1396,7 @@ collections:
                   - { label: "Modal Body", name: "modalBody", widget: "markdown" }
       - label: "Success Page"
         name: "business-formation-success-page"
-        file: "content/src/fieldConfig/formation-success-page.json"
+        file: "packages/content/src/fieldConfig/formation-success-page.json"
         editor:
           preview: true
         fields:
@@ -1443,7 +1443,7 @@ collections:
     files:
       - label: "Name Search"
         name: nexus-name-search
-        file: content/src/fieldConfig/nexus-name-search.json
+        file: packages/content/src/fieldConfig/nexus-name-search.json
         editor:
           preview: true
         fields:
@@ -1468,7 +1468,7 @@ collections:
               - { label: DBA Unavailable Text, name: dbaUnavailableText, widget: markdown }
       - label: DBA Formation
         name: nexus-dba-formation
-        file: content/src/fieldConfig/nexus-dba-formation.json
+        file: packages/content/src/fieldConfig/nexus-dba-formation.json
         editor:
           preview: true
         fields:

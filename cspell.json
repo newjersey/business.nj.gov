@@ -1,15 +1,15 @@
 {
   "version": "0.2",
   "language": "en",
-  "import": ["./content/src/spellcheck-exceptions.json"],
+  "import": ["./packages/content/src/spellcheck-exceptions.json"],
   "ignorePaths": [
     "**/node_modules/**",
     "out/**",
     "web/out/**",
     "package.json",
-    "content/lib/industry.json",
-    "content/test/**",
-    "content/src/covids/language-assistance-for-completing-the-emergency-grant-application.md",
+    "packages/content/lib/industry.json",
+    "packages/content/test/**",
+    "packages/content/src/covids/language-assistance-for-completing-the-emergency-grant-application.md",
     "CHANGELOG.md"
   ],
   "overrides": [

@@ -1,5 +1,5 @@
 {
-  "name": "@businessnjgovnavigator/content",
+  "name": "@businessnjgov/content",
   "version": "1.0.0",
   "description": "A content library for the business.nj.gov navigator",
   "private": true,
@@ -15,7 +15,7 @@
     "lint:fix": "biome check --write .",
     "format": "biome format --write .",
     "format:check": "biome format .",
-    "spellcheck": "cspell '**/*.md' '**/*.json' '*.ts' '!*.test.ts' --config ../cspell.json --no-progress"
+    "spellcheck": "cspell '**/*.md' '**/*.json' '*.ts' '!*.test.ts' --config ../../cspell.json --no-progress"
   },
   "dependencies": {
     "gray-matter": "4.0.3"

@@ -1,5 +1,5 @@
 import { loadAnytimeActionTasksByFileName } from "@businessnjgovnavigator/shared/static";
-import { nonEssentialQuestionsArray } from "../../content/src/roadmaps/nonEssentialQuestions.json";
+import { nonEssentialQuestionsArray } from "../../packages/content/src/roadmaps/nonEssentialQuestions.json";
 import { LookupIndustryById } from "../../shared/lib/shared/src";
 
 /*
