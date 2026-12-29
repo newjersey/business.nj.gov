@@ -19,7 +19,7 @@ COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY api/package.json ./api/
 COPY packages/infrastructure/package.json ./packages/infrastructure/
 COPY packages/email-templates/package.json ./packages/email-templates/
-COPY content/package.json ./content/
+COPY packages/content/package.json ./packages/content/
 COPY packages/content-types/package.json ./packages/content-types/
 COPY packages/static-site/package.json ./packages/static-site/
 COPY shared/package.json ./shared/

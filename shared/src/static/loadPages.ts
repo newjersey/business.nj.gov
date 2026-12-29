@@ -2,8 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import type { PageItem } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
-const pagesDirectory = path.join(process.cwd(), "..", "content", "src", "pages");
+const pagesDirectory = path.join(getContentDirectory(), "src", "pages");
 
 export const loadAllPages = (): PageItem[] => {
   if (!fs.existsSync(pagesDirectory)) {

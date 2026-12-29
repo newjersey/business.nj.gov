@@ -1,7 +1,7 @@
-import NonEssentialQuestions from "@businessnjgovnavigator/content/roadmaps/nonEssentialQuestions.json";
-import Steps from "@businessnjgovnavigator/content/roadmaps/steps.json";
-import DomesticEmployerSteps from "@businessnjgovnavigator/content/roadmaps/steps-domestic-employer.json";
-import ForeignSteps from "@businessnjgovnavigator/content/roadmaps/steps-foreign.json";
+import NonEssentialQuestions from "@businessnjgov/content/roadmaps/nonEssentialQuestions.json";
+import Steps from "@businessnjgov/content/roadmaps/steps.json";
+import DomesticEmployerSteps from "@businessnjgov/content/roadmaps/steps-domestic-employer.json";
+import ForeignSteps from "@businessnjgov/content/roadmaps/steps-foreign.json";
 import { getIndustries, type Industry } from "@businessnjgovnavigator/shared/industry";
 import {
   searchAnytimeActionLicenseReinstatements,

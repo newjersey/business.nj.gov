@@ -1,13 +1,13 @@
 collections:
   - name: "funding-label"
     label: "🟨 FUNDING OPPS"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
   - name: "funding-opportunities"
     label: "Fund Opps - Content"
-    folder: "content/src/fundings"
+    folder: "packages/content/src/fundings"
     summary: "[{{agency[0]}}] - {{displayName}}"
     identifier_field: "{{id}}"
     slug: "{{id}}"
@@ -254,7 +254,7 @@ collections:
 
   - name: "archived-funding-opportunities"
     label: "Fund Opps - Archived"
-    folder: "content/src/archived-fundings"
+    folder: "packages/content/src/archived-fundings"
     summary: "/{{id}} - {{name}}"
     identifier_field: "{{id}}"
     slug: "{{id}}"

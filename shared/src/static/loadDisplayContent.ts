@@ -8,8 +8,9 @@ import type {
   SidebarCardContent,
   TaskWithoutLinks,
 } from "../types";
+import { getContentDirectory } from "./contentDirectory";
 
-const displayContentDirectory = path.join(process.cwd(), "..", "content", "src", "display-content");
+const displayContentDirectory = path.join(getContentDirectory(), "src", "display-content");
 
 export const loadRoadmapSideBarDisplayContent = (): RoadmapDisplayContent => {
   const fileNames = fs.readdirSync(path.join(displayContentDirectory, "roadmap-sidebar-cards"));

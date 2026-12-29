@@ -1,7 +1,7 @@
 collections:
   - name: "environmental-requirements-label"
     label: "🌲 ENVIRONMENTAL REQUIREMENTS"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
@@ -10,7 +10,7 @@ collections:
     files:
       - label: "Environment Questionnaire Tasks"
         name: "env-questionnaire-task"
-        file: content/src/fieldConfig/env-questionnaire.json
+        file: packages/content/src/fieldConfig/env-questionnaire.json
         editor:
           preview: false
         fields:

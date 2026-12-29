@@ -23,9 +23,7 @@ const fetchRaffleBingoTab = async (filename: string): Promise<Task> => {
     This function is a paired down version of the fetchTaskByFilename function to ensure we're getting the
     real task in the context of a test environment.
   */
-  const tabTask = await import(
-    `@businessnjgovnavigator/content/roadmaps/raffle-bingo-steps/${filename}.md`
-  );
+  const tabTask = await import(`@businessnjgov/content/roadmaps/raffle-bingo-steps/${filename}.md`);
 
   return {
     ...convertTaskMd(tabTask.default),

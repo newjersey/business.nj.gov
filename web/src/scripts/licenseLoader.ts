@@ -3,15 +3,19 @@ import path from "node:path";
 import { loadAllLicenses as loadAllLicensesShared } from "@businessnjgovnavigator/shared/static/loadAllLicenses";
 import matter from "gray-matter";
 
-const webflowLicenseDir = path.resolve(`${__dirname}/../../../content/src/webflow-licenses`);
-
-const navigatorLicenseDir = path.resolve(
-  `${__dirname}/../../../content/src/roadmaps/license-tasks`,
+const webflowLicenseDir = path.resolve(
+  `${__dirname}/../../../packages/content/src/webflow-licenses`,
 );
 
-const municipalDir = path.resolve(`${__dirname}/../../../content/src/roadmaps/municipal-tasks`);
+const navigatorLicenseDir = path.resolve(
+  `${__dirname}/../../../packages/content/src/roadmaps/license-tasks`,
+);
 
-const tasksAllDir = path.resolve(`${__dirname}/../../../content/src/roadmaps/tasks`);
+const municipalDir = path.resolve(
+  `${__dirname}/../../../packages/content/src/roadmaps/municipal-tasks`,
+);
+
+const tasksAllDir = path.resolve(`${__dirname}/../../../packages/content/src/roadmaps/tasks`);
 
 export interface LicenseData {
   id: string;

@@ -1,6 +1,7 @@
 #!/usr/bin/env python
 
 import os
+from pathlib import Path
 import yaml
 
 
@@ -39,7 +40,7 @@ def validate_markdown_ids(directory):
 
 
 # Specify the directory containing markdown files
-directory = "../content/src/webflow-licenses"
+directory = Path(__file__).resolve().parent.parent / "packages/content/src/webflow-licenses"
 
 # Validate the markdown files
 mismatched_files = validate_markdown_ids(directory)

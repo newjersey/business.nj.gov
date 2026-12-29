@@ -18,7 +18,7 @@
       "@/styles/*": ["../src/styles/*"],
       "@/pages/*": ["../src/pages/*"],
       "@businessnjgovnavigator/shared/*": ["../../shared/lib/shared/src/*"],
-      "@businessnjgovnavigator/content/*": ["../../content/src/*"],
+      "@businessnjgov/content/*": ["../../packages/content/src/*"],
       "@businessnjgovnavigator/cypress/*": ["./*"],
       "*": ["../*"]
     }

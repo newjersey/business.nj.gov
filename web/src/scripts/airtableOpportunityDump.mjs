@@ -13,7 +13,7 @@ Airtable.configure({
 
 const base = Airtable.base(airtableBaseId);
 
-const outDir = `${process.cwd()}/../content/src/opportunities`;
+const outDir = `${process.cwd()}/../packages/content/src/opportunities`;
 
 const saveRecords = async () => {
   const results = await airtableSelectAll();

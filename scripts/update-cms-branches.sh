@@ -109,7 +109,7 @@ handle_file_location_conflict() {
     local commit_hash
 
     # Extract the file paths using more precise patterns
-    old_path=$(echo "$conflict_message" | grep -o "content/src/[^[:space:]]*\.md" | head -1)
+    old_path=$(echo "$conflict_message" | grep -oE "(packages/)?content/src/[^[:space:]]*\.md" | head -1)
     new_path=$(echo "$conflict_message" | grep -o "suggesting it should perhaps be moved to \(.*\.md\)" | sed 's/suggesting it should perhaps be moved to //')
 
     if [[ -z "$old_path" || -z "$new_path" ]]; then

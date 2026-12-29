@@ -78,7 +78,7 @@ export default {
     "@/pages/(.*)": "<rootDir>/src/pages/$1",
     "@/styles/(.*)": "<rootDir>/src/styles/$1",
     "@businessnjgovnavigator/shared/(.*)": "<rootDir>/../shared/lib/shared/src/$1",
-    "@businessnjgovnavigator/content/(.*)": "<rootDir>/../content/src/$1",
+    "@businessnjgov/content/(.*)": "<rootDir>/../packages/content/src/$1",
   },
   transformIgnorePatterns: [`/node_modules/(?!(${esmModulePattern}))`],
   transform: {

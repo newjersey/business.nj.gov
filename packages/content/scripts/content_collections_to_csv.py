@@ -82,8 +82,8 @@ def extract_collection_configs_from_netlifycms_config(config: Dict[str, Any]) ->
             continue
             
         # Skip collections that don't have proper folder paths
-        # or have generic placeholder folders like just "content/src"
-        if not folder or folder == 'content/src':
+        # or have generic placeholder folders like just "packages/content/src"
+        if not folder or folder == 'packages/content/src':
             continue
         
         # Extract field labels from the fields configuration
@@ -493,7 +493,7 @@ Examples:
   %(prog)s {collection_names[0] if collection_names else 'collection-name'}
   
   # Process a specific directory by path
-  %(prog)s content/src/tasks
+  %(prog)s packages/content/src/tasks
   
   # Process with custom output directory
   %(prog)s -o /custom/output/directory
@@ -542,7 +542,7 @@ def create_argument_parser_for_path_mode(project_root: Path) -> argparse.Argumen
     Returns:
         Configured ArgumentParser instance for path-based mode
     """
-    default_content_path = project_root / 'content/src/webflow-licenses'
+    default_content_path = project_root / 'packages/content/src/webflow-licenses'
     
     parser = argparse.ArgumentParser(
         description='Parse content collection files (Markdown, JSON, YAML) and generate CSV output.',
@@ -553,10 +553,10 @@ Examples:
   %(prog)s
   
   # Parse a specific directory
-  %(prog)s content/src/tasks
+  %(prog)s packages/content/src/tasks
   
   # Parse with custom output file
-  %(prog)s content/src/tasks -o my-output.csv
+  %(prog)s packages/content/src/tasks -o my-output.csv
   
   # Parse any directory with absolute path
   %(prog)s /path/to/content/files -o /path/to/output.csv
@@ -806,7 +806,7 @@ def main() -> None:
     """
     # Determine script location and project root
     script_dir = Path(__file__).parent.resolve()
-    project_root = script_dir.parent.parent  # content/scripts -> content -> project_root
+    project_root = script_dir.parent.parent.parent
     
     # Check for NetlifyCMS config file and load collections
     config_path = project_root / 'web/public/mgmt/config.yml'

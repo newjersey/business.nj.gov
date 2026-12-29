@@ -1,7 +1,7 @@
 collections:
   - name: "misc-label"
     label: "🟦 MISC"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
   - name: "anytime-action-reinstatement-and-license-calendar-event-status-defaults"
@@ -11,7 +11,7 @@ collections:
     files:
       - label: "Anytime Action Reinstatement and License Calendar Event Status Defaults"
         name: "anytime-action-reinstatement-and-license-calendar-event-status-defaults"
-        file: "content/src/fieldConfig/anytime-action-reinstatement-and-license-calendar-event-status-defaults.json"
+        file: "packages/content/src/fieldConfig/anytime-action-reinstatement-and-license-calendar-event-status-defaults.json"
         editor:
           preview: true
         fields:
@@ -42,7 +42,7 @@ collections:
     label: "Starter Kits"
     files:
       - label: "Starter Kits"
-        file: "content/src/fieldConfig/starter-kits.json"
+        file: "packages/content/src/fieldConfig/starter-kits.json"
         name: "starterKits"
         editor:
           preview: true
@@ -148,7 +148,7 @@ collections:
     label: "Callout Defaults"
     files:
       - label: "Callout Defaults"
-        file: "content/src/fieldConfig/callout-defaults.json"
+        file: "packages/content/src/fieldConfig/callout-defaults.json"
         name: "calloutDefaults"
         editor:
           preview: true
@@ -223,7 +223,7 @@ collections:
     files:
       - label: "Funding Agencies"
         name: "arrayOfFundingAgencies"
-        file: "content/src/mappings/fundingAgency.json"
+        file: "packages/content/src/mappings/fundingAgency.json"
         fields:
           - label: Funding Agencies
             name: arrayOfFundingAgencies
@@ -239,7 +239,7 @@ collections:
                 widget: hidden
       - label: "Industry Sectors"
         name: "arrayOfSectors"
-        file: "content/src/mappings/sectors.json"
+        file: "packages/content/src/mappings/sectors.json"
         fields:
           - label: Sectors
             name: arrayOfSectors
@@ -267,7 +267,7 @@ collections:
                   - nonEssentialQuestionsArray.*.id
       - label: "Tax Clearance Certificate Issuing Agencies"
         name: "arrayOfTaxClearanceCertificateIssuingAgencies"
-        file: "content/src/mappings/taxClearanceCertificateIssuingAgencies.json"
+        file: "packages/content/src/mappings/taxClearanceCertificateIssuingAgencies.json"
         fields:
           - label: Issuing Agencies
             name: arrayOfTaxClearanceCertificateIssuingAgencies
@@ -283,7 +283,7 @@ collections:
                 widget: hidden
       - label: "Ownership Types"
         name: "arrayOfOwnershipTypes"
-        file: "content/src/mappings/ownershipTypes.json"
+        file: "packages/content/src/mappings/ownershipTypes.json"
         fields:
           - label: Ownership Types
             name: arrayOfOwnershipTypes
@@ -299,7 +299,7 @@ collections:
                 widget: hidden
       - label: "Licensing and Task Agencies"
         name: "arrayOfTaskAgencies"
-        file: "content/src/mappings/taskAgency.json"
+        file: "packages/content/src/mappings/taskAgency.json"
         fields:
           - label: Licensing and Task Agencies
             name: arrayOfTaskAgencies
@@ -320,7 +320,7 @@ collections:
     files:
       - label: Skip to main content
         name: "skipToMainContent"
-        file: "content/src/fieldConfig/skip-to-main-content.json"
+        file: "packages/content/src/fieldConfig/skip-to-main-content.json"
         editor:
           preview: false
         fields:
@@ -337,7 +337,7 @@ collections:
     files:
       - label: Beta Bar
         name: "betaBar"
-        file: "content/src/fieldConfig/beta-bar.json"
+        file: "packages/content/src/fieldConfig/beta-bar.json"
         editor:
           preview: false
         fields:
@@ -356,7 +356,7 @@ collections:
     files:
       - label: Tax Calendar Defaults
         name: "taxCalendar"
-        file: "content/src/fieldConfig/tax-calendar.json"
+        file: "packages/content/src/fieldConfig/tax-calendar.json"
         editor:
           preview: false
         fields:
@@ -383,7 +383,7 @@ collections:
     files:
       - label: Formation Task - Date of Formation Modal
         name: "formationDateModal"
-        file: "content/src/fieldConfig/formation-date-modal.json"
+        file: "packages/content/src/fieldConfig/formation-date-modal.json"
         editor:
           preview: false
         fields:
@@ -428,7 +428,7 @@ collections:
     files:
       - label: Remove Business Modal
         name: "removeBusinessModal"
-        file: "content/src/fieldConfig/remove-business-modal.json"
+        file: "packages/content/src/fieldConfig/remove-business-modal.json"
         editor:
           preview: true
         fields:
@@ -461,7 +461,7 @@ collections:
     files:
       - label: Tax Task - Tax Registration Modal
         name: "registeredForTaxesModal"
-        file: "content/src/fieldConfig/registered-for-taxes-modal.json"
+        file: "packages/content/src/fieldConfig/registered-for-taxes-modal.json"
         editor:
           preview: false
         fields:
@@ -490,7 +490,7 @@ collections:
     files:
       - label: Funding Defaults
         name: "fundingDefaults"
-        file: "content/src/fieldConfig/funding-defaults.json"
+        file: "packages/content/src/fieldConfig/funding-defaults.json"
         editor:
           preview: false
         fields:
@@ -508,7 +508,7 @@ collections:
     files:
       - label: Legal Messages
         name: "legalMessageDefaults"
-        file: "content/src/fieldConfig/legal-message-defaults.json"
+        file: "packages/content/src/fieldConfig/legal-message-defaults.json"
         editor:
           preview: true
         fields:
@@ -528,7 +528,7 @@ collections:
     files:
       - label: Onboarding Defaults
         name: "onboardingDefaults"
-        file: "content/src/fieldConfig/onboarding-defaults.json"
+        file: "packages/content/src/fieldConfig/onboarding-defaults.json"
         editor:
           preview: false
         fields:
@@ -600,7 +600,7 @@ collections:
     files:
       - label: Page Footer
         name: "footer"
-        file: "content/src/fieldConfig/footer.json"
+        file: "packages/content/src/fieldConfig/footer.json"
         editor:
           preview: false
         fields:
@@ -639,7 +639,7 @@ collections:
     files:
       - label: Section Headers
         name: "sectionHeaders"
-        file: "content/src/fieldConfig/section-headers.json"
+        file: "packages/content/src/fieldConfig/section-headers.json"
         editor:
           preview: false
         fields:
@@ -663,7 +663,7 @@ collections:
     files:
       - label: Self Registration
         name: "selfRegistration"
-        file: "content/src/fieldConfig/self-registration.json"
+        file: "packages/content/src/fieldConfig/self-registration.json"
         editor:
           preview: true
         fields:
@@ -762,7 +762,7 @@ collections:
     files:
       - label: Shared Header Defaults
         name: "headerDefaults"
-        file: "content/src/fieldConfig/header-defaults.json"
+        file: "packages/content/src/fieldConfig/header-defaults.json"
         editor:
           preview: false
         fields:
@@ -791,7 +791,7 @@ collections:
     files:
       - label: Task Defaults
         name: "taskDefaults"
-        file: "content/src/fieldConfig/task-defaults.json"
+        file: "packages/content/src/fieldConfig/task-defaults.json"
         editor:
           preview: false
         fields:
@@ -852,7 +852,7 @@ collections:
     files:
       - label: Task - Business Name Search
         name: "searchBusinessNameTask"
-        file: "content/src/fieldConfig/search-business-name-task.json"
+        file: "packages/content/src/fieldConfig/search-business-name-task.json"
         editor:
           preview: false
         fields:
@@ -886,7 +886,7 @@ collections:
     files:
       - label: Task Progress
         name: "taskProgress"
-        file: "content/src/fieldConfig/task-progress.json"
+        file: "packages/content/src/fieldConfig/task-progress.json"
         editor:
           preview: false
         fields:
@@ -905,7 +905,7 @@ collections:
     files:
       - label: Task Progress Card
         name: "taskProgressCard"
-        file: "content/src/fieldConfig/task-progress-card.json"
+        file: "packages/content/src/fieldConfig/task-progress-card.json"
         editor:
           preview: false
         fields:
@@ -942,7 +942,7 @@ collections:
     files:
       - label: Navigator Unsupported User Page
         name: "unsupportedNavigatorUserPage"
-        file: "content/src/fieldConfig/unsupported-navigator-user-page.json"
+        file: "packages/content/src/fieldConfig/unsupported-navigator-user-page.json"
         editor:
           preview: false
         fields:
@@ -961,7 +961,7 @@ collections:
     files:
       - label: Autosave
         name: "autosaveDefaults"
-        file: "content/src/fieldConfig/autosave-defaults.json"
+        file: "packages/content/src/fieldConfig/autosave-defaults.json"
         editor:
           preview: false
         fields:
@@ -980,7 +980,7 @@ collections:
     files:
       - label: "Formation Date Deletion Modal"
         name: "formationDateDeletionModal"
-        file: "content/src/fieldConfig/formation-date-deletion-modal.json"
+        file: "packages/content/src/fieldConfig/formation-date-deletion-modal.json"
         editor:
           preview: true
         fields:
@@ -1001,7 +1001,7 @@ collections:
     files:
       - label: "Filing Defaults"
         name: "filingDefaults"
-        file: "content/src/fieldConfig/filing-defaults.json"
+        file: "packages/content/src/fieldConfig/filing-defaults.json"
         editor:
           preview: false
         fields:
@@ -1046,7 +1046,7 @@ collections:
     files:
       - label: "Landing Page"
         name: "landing-page"
-        file: "content/src/fieldConfig/landing-page.json"
+        file: "packages/content/src/fieldConfig/landing-page.json"
         editor:
           preview: false
         fields:
@@ -1207,7 +1207,7 @@ collections:
     files:
       - label: "License Search Task"
         name: "licenseSearchTask"
-        file: "content/src/fieldConfig/license-search-task.json"
+        file: "packages/content/src/fieldConfig/license-search-task.json"
         editor:
           preview: false
         fields:
@@ -1315,7 +1315,7 @@ collections:
     files:
       - label: "All Profile Config"
         name: "profile-fields"
-        file: "content/src/fieldConfig/profile.json"
+        file: "packages/content/src/fieldConfig/profile.json"
         editor:
           preview: true
         fields:
@@ -2999,7 +2999,7 @@ collections:
                   - { label: Security Matters Text, name: securityMattersText, widget: markdown }
       - label: "Employer Rates"
         name: "employer-rates"
-        file: "content/src/fieldConfig/employer-rates.json"
+        file: "packages/content/src/fieldConfig/employer-rates.json"
         editor:
           preview: true
         fields:
@@ -3161,7 +3161,7 @@ collections:
     files:
       - label: "Funding Onboarding Modal Config"
         name: "funding-onboarding-modal-config"
-        file: "content/src/fieldConfig/njeda-fundings-onboarding.json"
+        file: "packages/content/src/fieldConfig/njeda-fundings-onboarding.json"
         editor:
           preview: true
         fields:
@@ -3222,7 +3222,7 @@ collections:
 
   - name: "contextual-information"
     label: "Contextual Information"
-    folder: "content/src/display-content/contextual-information"
+    folder: "packages/content/src/display-content/contextual-information"
     summary: "{{displayname}}"
     identifier_field: "{{fields.id}}"
     slug: "{{fields.id}}"
@@ -3244,7 +3244,7 @@ collections:
     files:
       - label: "404 Page Text"
         name: "page-not-found-error"
-        file: "content/src/fieldConfig/page-not-found-error.json"
+        file: "packages/content/src/fieldConfig/page-not-found-error.json"
         editor:
           preview: true
         fields:
@@ -3265,7 +3265,7 @@ collections:
     files:
       - label: "Check Account Email Page Text"
         name: "check-account-email-page"
-        file: "content/src/fieldConfig/check-account-email-page.json"
+        file: "packages/content/src/fieldConfig/check-account-email-page.json"
         editor:
           preview: true
         fields:
@@ -3312,7 +3312,7 @@ collections:
     files:
       - label: "Callout Alerts"
         name: "callout-alerts"
-        file: "content/src/mappings/callout-alerts.json"
+        file: "packages/content/src/mappings/callout-alerts.json"
         editor:
           preview: true
         fields:
@@ -3339,7 +3339,7 @@ collections:
     files:
       - label: "Global Errors Defaults"
         name: "global-errors-defaults"
-        file: "content/src/fieldConfig/global-errors-defaults.json"
+        file: "packages/content/src/fieldConfig/global-errors-defaults.json"
         editor:
           preview: false
         fields:
@@ -3367,7 +3367,7 @@ collections:
     files:
       - label: "Navigation Defaults"
         name: "navigation-defaults"
-        file: "content/src/fieldConfig/navigation-defaults.json"
+        file: "packages/content/src/fieldConfig/navigation-defaults.json"
         editor:
           preview: true
         fields:
@@ -3452,7 +3452,7 @@ collections:
     files:
       - label: "Locked Tasks Prompt"
         name: "locked-tasks-prompt"
-        file: "content/src/fieldConfig/locked-tasks-prompt.json"
+        file: "packages/content/src/fieldConfig/locked-tasks-prompt.json"
         editor:
           preview: false
         fields:
@@ -3471,7 +3471,7 @@ collections:
     files:
       - label: "Learn Pages"
         name: "learn-pages"
-        file: "content/src/fieldConfig/learn-pages.json"
+        file: "packages/content/src/fieldConfig/learn-pages.json"
         editor:
           preview: false
         fields:
@@ -3508,7 +3508,7 @@ collections:
                   - { label: Name, name: name, widget: string }
       - label: "Form Your Business"
         name: "learn-page-form-business"
-        file: "content/src/fieldConfig/learn-page-form-business.json"
+        file: "packages/content/src/fieldConfig/learn-page-form-business.json"
         editor:
           preview: true
         fields:
@@ -3535,7 +3535,7 @@ collections:
               - { label: More Info Section, name: moreInfo, widget: markdown }
       - label: "Find Your Industry Classification Code"
         name: "learn-page-find-naics"
-        file: "content/src/fieldConfig/learn-page-find-naics.json"
+        file: "packages/content/src/fieldConfig/learn-page-find-naics.json"
         editor:
           preview: true
         fields:
@@ -3548,7 +3548,7 @@ collections:
               - { label: Screenshot Alt Text, name: imageAlt, widget: string }
       - label: "Get Your Employer Identification Number (EIN)"
         name: "learn-page-get-ein"
-        file: "content/src/fieldConfig/learn-page-get-ein.json"
+        file: "packages/content/src/fieldConfig/learn-page-get-ein.json"
         editor:
           preview: true
         fields:
@@ -3562,7 +3562,7 @@ collections:
               - { label: Callout Boxes, name: callouts, widget: markdown }
       - label: "Register Your Business to Pay State Taxes"
         name: "learn-page-register-taxes"
-        file: "content/src/fieldConfig/learn-page-register-taxes.json"
+        file: "packages/content/src/fieldConfig/learn-page-register-taxes.json"
         editor:
           preview: true
         fields:
@@ -3576,7 +3576,7 @@ collections:
               - { label: Callout Boxes, name: callouts, widget: markdown }
       - label: "Open Your Free Account"
         name: "learn-page-open-account"
-        file: "content/src/fieldConfig/learn-page-open-account.json"
+        file: "packages/content/src/fieldConfig/learn-page-open-account.json"
         editor:
           preview: true
         fields:
@@ -3592,7 +3592,7 @@ collections:
               - { label: Testimonial Attribution, name: testimonialAttribution, widget: string }
       - label: "Business Structure"
         name: "learn-page-business-structure"
-        file: "content/src/fieldConfig/learn-page-business-structure.json"
+        file: "packages/content/src/fieldConfig/learn-page-business-structure.json"
         editor:
           preview: true
         fields:

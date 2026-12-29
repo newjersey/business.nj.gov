@@ -58,9 +58,9 @@ functions.** If new capability is needed, add a new function; do not alter
 
 ## Content
 
-Content is compiled by the `content/` package and consumed as a library.
+Content is compiled by the `packages/content/` package and consumed as a library.
 **Never import content source files directly**. Use the built
-`@businessnjgovnavigator/content` exports.
+`@businessnjgov/content` exports.
 
 ## E2E Tests
 

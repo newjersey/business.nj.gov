@@ -1,6 +1,6 @@
 import { getNonEssentialQuestionAnytimeActions } from "@/lib/domain-logic/getNonEssentialQuestionAnytimeActions";
 
-jest.mock("../../../../content/src/roadmaps/nonEssentialQuestions.json", () => ({
+jest.mock("../../../../packages/content/src/roadmaps/nonEssentialQuestions.json", () => ({
   nonEssentialQuestionsArray: [
     {
       id: "test-non-essential",

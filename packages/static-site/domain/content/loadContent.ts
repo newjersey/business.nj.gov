@@ -25,6 +25,7 @@ import type {
  * Possible content roots for package scripts and the Next standalone server.
  */
 const CONTENT_ROOT_DIRECTORY_CANDIDATES = [
+  path.resolve(process.cwd(), "../content"),
   path.resolve(process.cwd(), "../../content"),
   path.resolve(process.cwd(), "../../../../content"),
 ] as const;

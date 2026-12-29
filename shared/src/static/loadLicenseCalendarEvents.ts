@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { convertLicenseCalendarEventMd } from "../markdownReader";
 import type { LicenseEventType } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 import { getFileNameByUrlSlug, loadUrlSlugByFilename } from "./helpers";
 
 type PathParameters<P> = { params: P; locale?: string };
@@ -10,9 +11,7 @@ export type LicenseCalendarEventUrlSlugParameter = {
 };
 
 const licenseCalendarEventsDirectory = path.join(
-  process.cwd(),
-  "..",
-  "content",
+  getContentDirectory(),
   "src",
   "license-calendar-events",
 );

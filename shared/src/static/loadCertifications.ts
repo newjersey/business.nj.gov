@@ -2,13 +2,12 @@ import fs from "node:fs";
 import path from "node:path";
 import { convertCertificationMd } from "../markdownReader";
 import type { Certification } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 import { getFileNameByUrlSlug } from "./helpers";
 
-const certificationDirectory = path.join(process.cwd(), "..", "content", "src", "certifications");
+const certificationDirectory = path.join(getContentDirectory(), "src", "certifications");
 const archivedCertificationDirectory = path.join(
-  process.cwd(),
-  "..",
-  "content",
+  getContentDirectory(),
   "src",
   "archived-certifications",
 );

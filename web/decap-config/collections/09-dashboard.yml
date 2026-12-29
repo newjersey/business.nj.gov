@@ -1,7 +1,7 @@
 collections:
   - name: "dashboard-label"
     label: "🟥 DASHBOARD"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
@@ -12,7 +12,7 @@ collections:
     files:
       - label: "Defaults"
         name: dashboardDefaults
-        file: "content/src/fieldConfig/dashboard-defaults.json"
+        file: "packages/content/src/fieldConfig/dashboard-defaults.json"
         editor:
           preview: true
         fields:
@@ -84,7 +84,7 @@ collections:
 
       - label: "Snackbars"
         name: "dashboard-config-snackbars"
-        file: "content/src/fieldConfig/dashboard-snackbars.json"
+        file: "packages/content/src/fieldConfig/dashboard-snackbars.json"
         editor:
           preview: true
         fields:
@@ -170,7 +170,7 @@ collections:
                 }
       - label: "Dashboard Calendar"
         name: "dashboard-config-calendar"
-        file: "content/src/fieldConfig/dashboard-calendar.json"
+        file: "packages/content/src/fieldConfig/dashboard-calendar.json"
         editor:
           preview: true
         fields:
@@ -226,7 +226,7 @@ collections:
 
       - label: "Dashboard Modals"
         name: "dashboard-config-modals"
-        file: "content/src/fieldConfig/dashboard-modals.json"
+        file: "packages/content/src/fieldConfig/dashboard-modals.json"
         editor:
           preview: true
         fields:
@@ -261,7 +261,7 @@ collections:
               - { label: Sector Modal Save Button, name: sectorModalSaveButton, widget: string }
       - label: "Dashboard For You / Tabs"
         name: "dashboard-config-tabs"
-        file: "content/src/fieldConfig/dashboard-tabs.json"
+        file: "packages/content/src/fieldConfig/dashboard-tabs.json"
         editor:
           preview: true
         fields:
@@ -315,7 +315,7 @@ collections:
                 }
       - label: "Account Setup Page"
         name: "account-setup-page"
-        file: "content/src/fieldConfig/account-setup-page.json"
+        file: "packages/content/src/fieldConfig/account-setup-page.json"
         editor:
           preview: true
         fields:
@@ -344,7 +344,7 @@ collections:
 
   - name: "roadmap-sidebar-card"
     label: "Sidebar Cards Content"
-    folder: "content/src/display-content/roadmap-sidebar-cards"
+    folder: "packages/content/src/display-content/roadmap-sidebar-cards"
     summary: "{{id}}"
     identifier_field: "{{id}}"
     slug: "{{id}}"

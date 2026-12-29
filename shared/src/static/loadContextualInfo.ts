@@ -2,19 +2,16 @@ import fs from "node:fs";
 import path from "node:path";
 import { convertContextualInfoMd } from "../markdownReader";
 import type { ContextualInfoFile } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
 const contextualInfoDirectory = path.join(
-  process.cwd(),
-  "..",
-  "content",
+  getContentDirectory(),
   "src",
   "display-content",
   "contextual-information",
 );
 const archivedContextualInfoDirectory = path.join(
-  process.cwd(),
-  "..",
-  "content",
+  getContentDirectory(),
   "src",
   "display-content",
   "archived-contextual-info",

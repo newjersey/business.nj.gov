@@ -83,9 +83,9 @@ function setupMockAnalytics(): typeof analytics {
   };
 }
 
-jest.mock("../../../../shared/lib/content/lib/industry.json", () => ({
+jest.mock("../../../../shared/lib/packages/content/lib/industry.json", () => ({
   industries: [
-    ...jest.requireActual("../../../../shared/lib/content/lib/industry.json").industries,
+    ...jest.requireActual("../../../../shared/lib/packages/content/lib/industry.json").industries,
     {
       id: "test-industry-with-non-essential-questions",
       name: "test-industry-with-non-essential-questions",

@@ -1,5 +1,5 @@
 import { orderBy } from "lodash";
-import industryJson from "../../content/lib/industry.json";
+import industryJson from "../../packages/content/lib/industry.json";
 import {
   findIndustryByNaicsCode,
   getIndustries,

@@ -1,7 +1,7 @@
 collections:
   - name: "calendar-label"
     label: "📅 CALENDAR"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
@@ -12,7 +12,7 @@ collections:
     files:
       - label: "Tax Access Config"
         name: "tax-access"
-        file: "content/src/fieldConfig/tax-access.json"
+        file: "packages/content/src/fieldConfig/tax-access.json"
         editor:
           preview: true
         fields:
@@ -73,7 +73,7 @@ collections:
 
   - name: "license-calendar-events"
     label: "Consumer Affairs License Expiration / Renewal Events"
-    folder: "content/src/license-calendar-events"
+    folder: "packages/content/src/license-calendar-events"
     summary: "{{renewalEventDisplayName}} - {{urlSlug}}"
     identifier_field: "{{urlSlug}}"
     slug: "{{urlSlug}}"
@@ -147,7 +147,7 @@ collections:
 
   - name: "filings"
     label: "Taxes Filings - All"
-    folder: "content/src/filings"
+    folder: "packages/content/src/filings"
     summary: "/{{urlSlug}} - {{name}}"
     identifier_field: "{{urlSlug}}"
     slug: "{{urlSlug}}"
@@ -224,7 +224,7 @@ collections:
     files:
       - label: "Xray Renewal Calendar Event"
         name: "xray-renewal"
-        file: "content/src/renewal-calendar-events/xray-renewal.md"
+        file: "packages/content/src/renewal-calendar-events/xray-renewal.md"
         editor:
           preview: true
         fields:
@@ -265,7 +265,7 @@ collections:
     files:
       - label: "Xray Renewal Config"
         name: "xray-renewal-config"
-        file: content/src/fieldConfig/xray-renewal.json
+        file: packages/content/src/fieldConfig/xray-renewal.json
         editor:
           preview: true
         fields:

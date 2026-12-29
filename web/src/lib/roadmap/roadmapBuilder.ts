@@ -70,9 +70,7 @@ const importRoadmap = async (industryId: string): Promise<IndustryRoadmap> => {
     const industries = await import(`@/lib/roadmap/fixtures/industries/${industryId}.json`);
     return industries.default as IndustryRoadmap;
   }
-  const industries = await import(
-    `@businessnjgovnavigator/content/roadmaps/industries/${industryId}.json`
-  );
+  const industries = await import(`@businessnjgov/content/roadmaps/industries/${industryId}.json`);
   return industries.default as IndustryRoadmap;
 };
 
@@ -82,9 +80,7 @@ const importDomesticEmployerSteps = async (): Promise<GenericStep[]> => {
     return steps.steps as GenericStep[];
   }
 
-  const steps = await import(
-    `@businessnjgovnavigator/content/roadmaps/steps-domestic-employer.json`
-  );
+  const steps = await import(`@businessnjgov/content/roadmaps/steps-domestic-employer.json`);
   return steps.steps as GenericStep[];
 };
 
@@ -94,7 +90,7 @@ const importGenericSteps = async (): Promise<GenericStep[]> => {
     return steps.steps as GenericStep[];
   }
 
-  const steps = await import(`@businessnjgovnavigator/content/roadmaps/steps.json`);
+  const steps = await import(`@businessnjgov/content/roadmaps/steps.json`);
   return steps.steps as GenericStep[];
 };
 
@@ -104,7 +100,7 @@ const importForeignSteps = async (): Promise<GenericStep[]> => {
     return steps.steps as GenericStep[];
   }
 
-  const steps = await import(`@businessnjgovnavigator/content/roadmaps/steps-foreign.json`);
+  const steps = await import(`@businessnjgov/content/roadmaps/steps-foreign.json`);
   return steps.steps as GenericStep[];
 };
 
@@ -114,7 +110,7 @@ const importAddOn = async (relativePath: string): Promise<IndustryRoadmap> => {
   }
 
   return (await import(
-    `@businessnjgovnavigator/content/roadmaps/add-ons/${relativePath}.json`
+    `@businessnjgov/content/roadmaps/add-ons/${relativePath}.json`
   )) as IndustryRoadmap;
 };
 

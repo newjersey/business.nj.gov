@@ -47,7 +47,7 @@ class RoadmapProcessor:
         """
         script_dir = Path(__file__).resolve().parent
         self.base_path = (
-            Path(base_path) if base_path else script_dir.parent / "content/src"
+            Path(base_path) if base_path else script_dir.parent / "packages/content/src"
         )
 
         # Define and validate required paths

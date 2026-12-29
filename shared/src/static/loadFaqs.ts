@@ -2,8 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import type { FaqItem } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
-const faqDirectory = path.join(process.cwd(), "..", "content", "src", "faqs");
+const faqDirectory = path.join(getContentDirectory(), "src", "faqs");
 
 export const loadAllFaqs = (): FaqItem[] => {
   if (!fs.existsSync(faqDirectory)) {

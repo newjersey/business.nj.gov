@@ -76,11 +76,11 @@ jobs:
         shell: bash
         run: pnpm install --frozen-lockfile
 
-      # The static site Dockerfile copies content/lib into the build, and
-      # content/lib is generated rather than committed.
+      # The static site Dockerfile copies packages/content/lib into the build, and
+      # packages/content/lib is generated rather than committed.
       - name: Build Content
         shell: bash
-        run: pnpm --filter @businessnjgovnavigator/content run build
+        run: pnpm --filter @businessnjgov/content run build
 
       - name: Build Content Types
         shell: bash
@@ -134,11 +134,11 @@ jobs:
         shell: bash
         run: pnpm install --frozen-lockfile
 
-      # The static site Dockerfile copies content/lib into the build, and
-      # content/lib is generated rather than committed.
+      # The static site Dockerfile copies packages/content/lib into the build, and
+      # packages/content/lib is generated rather than committed.
       - name: Build Content
         shell: bash
-        run: pnpm --filter @businessnjgovnavigator/content run build
+        run: pnpm --filter @businessnjgov/content run build
 
       - name: Build Content Types
         shell: bash

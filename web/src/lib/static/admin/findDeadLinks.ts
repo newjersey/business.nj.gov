@@ -16,30 +16,22 @@ import { createContentLinkChecker } from "@/lib/static/admin/contentLinkChecker"
 import type { DeadLinkLogEvent } from "@/lib/static/admin/deadLinkDebugLog";
 import type { ContentDeadLink, FoundUrl, UrlCheckResult } from "@/lib/static/admin/deadLinkTypes";
 
-const roadmapsDir = path.join(process.cwd(), "..", "content", "src", "roadmaps");
-const displayContentDir = path.join(process.cwd(), "..", "content", "src", "display-content");
-const filingsDir = path.join(process.cwd(), "..", "content", "src", "filings");
+const contentBase = path.join(process.cwd(), "..", "packages", "content", "src");
+const roadmapsDir = path.join(contentBase, "roadmaps");
+const displayContentDir = path.join(contentBase, "display-content");
+const filingsDir = path.join(contentBase, "filings");
 const tasksDir = path.join(roadmapsDir, "tasks");
 const licenseTasksDir = path.join(roadmapsDir, "license-tasks");
 const industriesDir = path.join(roadmapsDir, "industries");
 const addOnsDir = path.join(roadmapsDir, "add-ons");
 const contextualInfoDir = path.join(displayContentDir, "contextual-information");
-const fieldConfigDir = path.join(process.cwd(), "..", "content", "src", "fieldConfig");
-const fundingsDir = path.join(process.cwd(), "..", "content", "src", "fundings");
-const certificationsDir = path.join(process.cwd(), "..", "content", "src", "certifications");
-const licensesDir = path.join(process.cwd(), "..", "content", "src", "license-calendar-events");
-const anytimeActionTasksDir = path.join(
-  process.cwd(),
-  "..",
-  "content",
-  "src",
-  "anytime-action-tasks",
-);
+const fieldConfigDir = path.join(contentBase, "fieldConfig");
+const fundingsDir = path.join(contentBase, "fundings");
+const certificationsDir = path.join(contentBase, "certifications");
+const licensesDir = path.join(contentBase, "license-calendar-events");
+const anytimeActionTasksDir = path.join(contentBase, "anytime-action-tasks");
 const anytimeActionLicenseReinstatementsDir = path.join(
-  process.cwd(),
-  "..",
-  "content",
-  "src",
+  contentBase,
   "anytime-action-license-reinstatements",
 );
 
@@ -515,7 +507,6 @@ const getDisplayName = (slug: string, filePath: string): string => {
 };
 
 const collectContentFiles = (): { filePath: string; slug: string }[] => {
-  const contentBase = path.join(process.cwd(), "..", "content", "src");
   const files: { filePath: string; slug: string }[] = [];
 
   for (const dir of CONTENT_DIRS_TO_SCAN) {

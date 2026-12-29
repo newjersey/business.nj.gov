@@ -230,7 +230,7 @@
       }
     },
     {
-      "includes": ["content/build.ts", "content/validateFrontmatterDates.ts"],
+      "includes": ["packages/content/build.ts", "packages/content/validateFrontmatterDates.ts"],
       "linter": {
         "rules": {
           "suspicious": {
@@ -297,14 +297,14 @@
     },
     // Decap re-serializes these on save.
     {
-      "includes": ["content/src/**/*.json"],
+      "includes": ["packages/content/src/**/*.json"],
       "formatter": {
         "enabled": false
       }
     },
     // Decap writes content Markdown without hooks, so formatting it would only cause churn.
     {
-      "includes": ["content/src/**/*.md"],
+      "includes": ["packages/content/src/**/*.md"],
       "formatter": {
         "enabled": false
       }

@@ -1,13 +1,13 @@
 collections:
   - name: "static-site-content"
     label: "💻 Static Site Content"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
   - name: "tropical-storm-ida"
     label: "Tropical Storm Ida"
-    folder: "content/src/tropical-storm-ida"
+    folder: "packages/content/src/tropical-storm-ida"
     summary: "{{name}}"
     identifier_field: "slug"
     slug: "{{slug}}"
@@ -40,7 +40,7 @@ collections:
 
   - name: "covids"
     label: "COVIDs"
-    folder: "content/src/covids"
+    folder: "packages/content/src/covids"
     summary: "{{name}}"
     identifier_field: "slug"
     slug: "{{slug}}"
@@ -97,7 +97,7 @@ collections:
 
   - name: "recents"
     label: "Recents"
-    folder: "content/src/recents"
+    folder: "packages/content/src/recents"
     format: "recents-frontmatter"
     summary: "{{name}}"
     identifier_field: "slug"
@@ -181,7 +181,7 @@ collections:
 
   - name: "faqs"
     label: "FAQs"
-    folder: "content/src/faqs"
+    folder: "packages/content/src/faqs"
     summary: "{{name}}"
     identifier_field: "slug"
     slug: "{{slug}}"
@@ -227,7 +227,7 @@ collections:
 
   - name: "sub-categories"
     label: "Sub-Categories"
-    folder: "content/src/sub-categories"
+    folder: "packages/content/src/sub-categories"
     format: "json"
     extension: "json"
     summary: "{{name}}"
@@ -250,7 +250,7 @@ collections:
 
   - name: "categories"
     label: "Categories"
-    folder: "content/src/categories"
+    folder: "packages/content/src/categories"
     format: "json"
     extension: "json"
     summary: "{{name}}"
@@ -301,7 +301,7 @@ collections:
 
   - name: "pages"
     label: "Pages"
-    folder: "content/src/pages"
+    folder: "packages/content/src/pages"
     summary: "{{name}}"
     identifier_field: "slug"
     slug: "{{slug}}"

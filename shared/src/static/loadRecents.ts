@@ -2,8 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import type { RecentItem } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
-const recentsDirectory = path.join(process.cwd(), "..", "content", "src", "recents");
+const recentsDirectory = path.join(getContentDirectory(), "src", "recents");
 
 export const loadAllRecents = (): RecentItem[] => {
   if (!fs.existsSync(recentsDirectory)) {

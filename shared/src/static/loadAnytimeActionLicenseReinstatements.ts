@@ -2,13 +2,12 @@ import fs from "node:fs";
 import path from "node:path";
 import type { AnytimeActionLicenseReinstatement } from "../types/types";
 import { convertAnytimeActionLicenseReinstatementMd } from "../utils/tasksMarkdownReader";
+import { getContentDirectory } from "./contentDirectory";
 import { getFileNameByUrlSlug, loadUrlSlugByFilename } from "./helpers";
 
 type PathParameters<P> = { params: P; locale?: string };
 const anytimeActionsLicenseReinstatementsDirectory = path.join(
-  process.cwd(),
-  "..",
-  "content",
+  getContentDirectory(),
   "src",
   "anytime-action-license-reinstatements",
 );

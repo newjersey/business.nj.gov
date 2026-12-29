@@ -17,14 +17,14 @@ COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY api/package.json api/package.json
 COPY packages/infrastructure/package.json packages/infrastructure/package.json
 COPY packages/email-templates/package.json packages/email-templates/package.json
-COPY content/package.json content/package.json
+COPY packages/content/package.json packages/content/package.json
 COPY packages/content-types/package.json packages/content-types/package.json
 COPY packages/static-site/package.json packages/static-site/package.json
 COPY shared/package.json shared/package.json
 COPY web/package.json web/package.json
 
 RUN pnpm --filter @businessnjgov/content-types \
-  --filter @businessnjgovnavigator/content \
+  --filter @businessnjgov/content \
   --filter @businessnjgovnavigator/shared \
   --filter @businessnjgovnavigator/web install --frozen-lockfile --network-concurrency=4 --child-concurrency=2
 
@@ -33,13 +33,13 @@ FROM dependencies AS builder
 ENV NEXT_TELEMETRY_DISABLED=1
 
 COPY jest.shared.ts jest.shared.ts
-COPY content content
+COPY packages/content packages/content
 COPY packages/content-types packages/content-types
 COPY shared shared
 COPY web web
 
 RUN pnpm --filter @businessnjgov/content-types run build \
-  && pnpm --filter @businessnjgovnavigator/content run build \
+  && pnpm --filter @businessnjgov/content run build \
   && pnpm --filter @businessnjgovnavigator/shared run build
 
 RUN --mount=type=secret,id=web-build-environment,target=/app/web/.env.production,required=true \

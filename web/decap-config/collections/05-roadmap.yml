@@ -1,13 +1,13 @@
 collections:
   - name: "roadmaps-label"
     label: "🟩 ROADMAPS"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
   - name: "roadmaps"
     label: "Roadmaps - Industries"
-    folder: "content/src/roadmaps/industries"
+    folder: "packages/content/src/roadmaps/industries"
     slug: "{{id}}"
     identifier_field: "{{id}}"
     extension: "json"
@@ -204,7 +204,7 @@ collections:
             options_length: 500
   - name: addons
     label: "Roadmaps - Add-ons"
-    folder: "content/src/roadmaps/add-ons"
+    folder: "packages/content/src/roadmaps/add-ons"
     slug: "{{id}}"
     identifier_field: "{{id}}"
     extension: "json"
@@ -287,7 +287,7 @@ collections:
     files:
       - label: "Non Essential Questions"
         name: "nonEssentialQuestionsArray"
-        file: "content/src/roadmaps/nonEssentialQuestions.json"
+        file: "packages/content/src/roadmaps/nonEssentialQuestions.json"
         fields:
           - label: Non Essential Questions
             name: nonEssentialQuestionsArray
@@ -344,7 +344,7 @@ collections:
     files:
       - label: "Steps"
         name: "steps"
-        file: "content/src/roadmaps/steps.json"
+        file: "packages/content/src/roadmaps/steps.json"
         fields:
           - label: steps
             name: steps
@@ -371,7 +371,7 @@ collections:
                 value_type: int
       - label: "Steps - Domestic Employer"
         name: "steps-domestic-employer"
-        file: "content/src/roadmaps/steps-domestic-employer.json"
+        file: "packages/content/src/roadmaps/steps-domestic-employer.json"
         fields:
           - label: steps
             name: steps
@@ -398,7 +398,7 @@ collections:
                 value_type: int
       - label: "Steps - Dakota Remote Seller / Remote Worker"
         name: "steps-foreign"
-        file: "content/src/roadmaps/steps-foreign.json"
+        file: "packages/content/src/roadmaps/steps-foreign.json"
         fields:
           - label: steps
             name: steps
@@ -425,7 +425,7 @@ collections:
                 value_type: int
       - label: "Task Dependencies"
         name: "task-dependencies"
-        file: "content/src/roadmaps/task-dependencies.json"
+        file: "packages/content/src/roadmaps/task-dependencies.json"
         fields:
           - label: Tasks
             name: dependencies

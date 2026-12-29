@@ -99,7 +99,7 @@ services:
   #   tty: true
   #   volumes:
   #     - ./web:/workspace/web
-  #     - ./content:/workspace/content
+  #     - ./packages/content:/workspace/packages/content
   #   working_dir: /workspace/web
   #   ports:
   #     - "3000:3000"

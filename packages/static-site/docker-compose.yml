@@ -28,7 +28,7 @@ services:
       - ./proxy.ts:/app/packages/static-site/proxy.ts
       - ./proxyAuth.ts:/app/packages/static-site/proxyAuth.ts
       - ./tsconfig.json:/app/packages/static-site/tsconfig.json
-      - ../../content:/app/content
+      - ../content:/app/content
       - static_site_next:/app/packages/static-site/.next
 
 networks:

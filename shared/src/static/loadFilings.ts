@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { convertFilingMd } from "../markdownReader";
 import type { Filing } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 import { getFileNameByUrlSlug, loadUrlSlugByFilename } from "./helpers";
 
 type PathParameters<P> = { params: P; locale?: string };
@@ -9,7 +10,7 @@ export type FilingUrlSlugParameter = {
   filingUrlSlug: string;
 };
 
-const filingsDirectory = path.join(process.cwd(), "..", "content", "src", "filings");
+const filingsDirectory = path.join(getContentDirectory(), "src", "filings");
 
 export const loadAllFilings = (): Filing[] => {
   const fileNames = fs.readdirSync(filingsDirectory);

@@ -16,7 +16,7 @@ const generateDeadUrl = (overrides: Partial<FoundUrl>): FoundUrl => ({
 });
 
 const generateDeadLink = (overrides: Partial<ContentDeadLink>): ContentDeadLink => ({
-  file: "/repo/content/src/roadmaps/tasks/register-llc.md",
+  file: "/repo/packages/content/src/roadmaps/tasks/register-llc.md",
   slug: "register-llc",
   displayName: "Register LLC",
   collection: "Tasks - All",
@@ -50,8 +50,8 @@ describe("generateDeadLinksCsv", () => {
 
     expect(generateCsv(results)).toEqual([
       HEADER,
-      '"Tasks - All","Register LLC","register-llc","content/src/roadmaps/tasks/register-llc.md","https://example.test/tasks/register-llc","https://example.test/mgmt/cms#/collections/tasks/entries/register-llc","https://one.example.com","body","404","Not Found","","","","first"',
-      '"Tasks - All","Register LLC","register-llc","content/src/roadmaps/tasks/register-llc.md","https://example.test/tasks/register-llc","https://example.test/mgmt/cms#/collections/tasks/entries/register-llc","https://two.example.com","summary","404","Not Found","","","","second"',
+      '"Tasks - All","Register LLC","register-llc","packages/content/src/roadmaps/tasks/register-llc.md","https://example.test/tasks/register-llc","https://example.test/mgmt/cms#/collections/tasks/entries/register-llc","https://one.example.com","body","404","Not Found","","","","first"',
+      '"Tasks - All","Register LLC","register-llc","packages/content/src/roadmaps/tasks/register-llc.md","https://example.test/tasks/register-llc","https://example.test/mgmt/cms#/collections/tasks/entries/register-llc","https://two.example.com","summary","404","Not Found","","","","second"',
     ]);
   });
 
@@ -60,12 +60,12 @@ describe("generateDeadLinksCsv", () => {
     const results = [
       generateDeadLink({
         slug: "a",
-        file: "/repo/content/src/roadmaps/tasks/a.md",
+        file: "/repo/packages/content/src/roadmaps/tasks/a.md",
         deadUrls: [generateDeadUrl({ url: sharedUrl })],
       }),
       generateDeadLink({
         slug: "b",
-        file: "/repo/content/src/roadmaps/tasks/b.md",
+        file: "/repo/packages/content/src/roadmaps/tasks/b.md",
         deadUrls: [generateDeadUrl({ url: sharedUrl })],
       }),
     ];
@@ -73,8 +73,8 @@ describe("generateDeadLinksCsv", () => {
     const rows = generateCsv(results).slice(1);
 
     expect(rows).toHaveLength(2);
-    expect(rows[0]).toContain('"a","content/src/roadmaps/tasks/a.md"');
-    expect(rows[1]).toContain('"b","content/src/roadmaps/tasks/b.md"');
+    expect(rows[0]).toContain('"a","packages/content/src/roadmaps/tasks/a.md"');
+    expect(rows[1]).toContain('"b","packages/content/src/roadmaps/tasks/b.md"');
   });
 
   it("preserves context containing quotes, commas, line breaks, and Unicode", () => {
@@ -96,7 +96,7 @@ describe("generateDeadLinksCsv", () => {
     const results = [generateDeadLink({ pageUrl: "", cmsEditUrl: "" })];
 
     expect(generateCsv(results)[1]).toContain(
-      '"content/src/roadmaps/tasks/register-llc.md","","",',
+      '"packages/content/src/roadmaps/tasks/register-llc.md","","",',
     );
   });
 

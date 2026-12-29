@@ -27,7 +27,7 @@ jobs:
         run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Check for unquoted dates in content frontmatter
-        run: pnpm --filter @businessnjgovnavigator/content run validate-frontmatter-dates
+        run: pnpm --filter @businessnjgov/content run validate-frontmatter-dates
 
   spellcheck:
     runs-on: ubuntu-latest

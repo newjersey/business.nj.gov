@@ -2,14 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { convertPageMetadataMd } from "../markdownReader";
 import type { PageMetadata } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
-const pageMetadataLinksDirectory = path.join(
-  process.cwd(),
-  "..",
-  "content",
-  "src",
-  "page-metadata",
-);
+const pageMetadataLinksDirectory = path.join(getContentDirectory(), "src", "page-metadata");
 
 export const loadAllPageMetadata = (): PageMetadata[] => {
   const fileNames = fs.readdirSync(pageMetadataLinksDirectory);

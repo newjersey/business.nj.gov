@@ -246,12 +246,12 @@ importers:
       '@aws-sdk/util-format-url':
         specifier: 3.972.67
         version: 3.972.67
+      '@businessnjgov/content':
+        specifier: workspace:*
+        version: link:packages/content
       '@businessnjgov/content-types':
         specifier: workspace:*
         version: link:packages/content-types
-      '@businessnjgovnavigator/content':
-        specifier: workspace:*
-        version: link:content
       '@businessnjgovnavigator/shared':
         specifier: workspace:*
         version: link:shared
@@ -957,7 +957,7 @@ importers:
         specifier: 3.13.3
         version: 3.13.3
 
-  content:
+  packages/content:
     dependencies:
       gray-matter:
         specifier: 4.0.3
@@ -965,10 +965,10 @@ importers:
     devDependencies:
       '@businessnjgov/content-types':
         specifier: workspace:*
-        version: link:../packages/content-types
+        version: link:../content-types
       '@businessnjgovnavigator/shared':
         specifier: workspace:*
-        version: link:../shared
+        version: link:../../shared
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -1196,12 +1196,12 @@ importers:
 
   shared:
     dependencies:
+      '@businessnjgov/content':
+        specifier: workspace:*
+        version: link:../packages/content
       '@businessnjgov/content-types':
         specifier: workspace:*
         version: link:../packages/content-types
-      '@businessnjgovnavigator/content':
-        specifier: workspace:*
-        version: link:../content
       dayjs:
         specifier: 1.11.23
         version: 1.11.23

@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import type { LicenseName } from "../license";
+import { getContentDirectory } from "../static/contentDirectory";
 import type {
   AnytimeActionCategoryMapping,
   AnytimeActionLicenseReinstatement,
@@ -68,16 +69,13 @@ export const convertAnytimeActionCategoryMd = (
 };
 
 const anytimeActionsCategoriesDirectoryApp = path.join(
-  process.cwd(),
-  "..",
-  "content",
+  getContentDirectory(),
   "src",
   "anytime-action-categories",
 );
 
 const anytimeActionsCategoriesDirectoryTest = path.join(
-  process.cwd(),
-  "content",
+  getContentDirectory(),
   "src",
   "anytime-action-categories",
 );

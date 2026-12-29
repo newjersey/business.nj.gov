@@ -1,8 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { SubCategoryItem } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
-const subCategoriesDirectory = path.join(process.cwd(), "..", "content", "src", "sub-categories");
+const subCategoriesDirectory = path.join(getContentDirectory(), "src", "sub-categories");
 
 export const loadAllSubCategories = (): SubCategoryItem[] => {
   if (!fs.existsSync(subCategoriesDirectory)) {

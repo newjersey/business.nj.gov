@@ -1,7 +1,7 @@
 collections:
   - name: "page-metadata"
     label: "🟨 PAGE METADATA"
-    folder: "content/src"
+    folder: "packages/content/src"
     fields:
       - { name: "" }
 
@@ -9,7 +9,7 @@ collections:
     label: "Page Metadata"
     files:
       - label: "Page Metadata"
-        file: "content/src/page-metadata/page-metadata.json"
+        file: "packages/content/src/page-metadata/page-metadata.json"
         name: "page-metadata"
         editor:
           preview: true

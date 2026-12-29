@@ -2,15 +2,14 @@ import fs from "node:fs";
 import path from "node:path";
 import { convertXrayRenewalCalendarEventMd } from "../markdownReader";
 import type { XrayRenewalCalendarEventType } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
 export type XrayRenewalCalendarEventUrlSlugParameter = {
   xrayRenewalCalendarEventUrlSlug: string;
 };
 
 const renewalCalendarEventsDirectory = path.join(
-  process.cwd(),
-  "..",
-  "content",
+  getContentDirectory(),
   "src",
   "renewal-calendar-events",
 );

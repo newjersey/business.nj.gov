@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
+import { getContentDirectory } from "./contentDirectory";
 
 export interface WebflowLicenseCard {
   id: string;
@@ -27,18 +28,7 @@ export interface WebflowLicenseCard {
   [key: string]: unknown;
 }
 
-// process.cwd() is the invoking package's own directory ("..", then content/src)
-// when run via `pnpm --filter <pkg> run build`, but repo root (content/src directly,
-// no "..") when run via Jest, which never chdirs regardless of which package.json's
-// `test` script triggers it. Only this loader's own test exercises the real
-// filesystem (its siblings all mock fs), so it's the only one that has to resolve
-// both conventions correctly.
-const resolveContentRoot = (): string => {
-  const fromPackageDirectory = path.join(process.cwd(), "..", "content", "src");
-  const fromRepoRoot = path.join(process.cwd(), "content", "src");
-  return fs.existsSync(fromPackageDirectory) ? fromPackageDirectory : fromRepoRoot;
-};
-const contentRoot = resolveContentRoot();
+const contentRoot = path.join(getContentDirectory(), "src");
 const webflowLicenseDirectory = path.join(contentRoot, "webflow-licenses");
 const licenseTasksDirectory = path.join(contentRoot, "roadmaps", "license-tasks");
 const municipalDirectory = path.join(contentRoot, "roadmaps", "municipal-tasks");

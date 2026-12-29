@@ -1,6 +1,6 @@
 packages:
   - api
-  - content
+  - packages/content
   - packages/content-types
   - packages/email-templates
   - packages/infrastructure
