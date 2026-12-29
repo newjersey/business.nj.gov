@@ -1,4 +1,4 @@
-# Static Site Package (`@businessnjgovnavigator/static-site`)
+# Static Site Package (`@businessnjgov/static-site`)
 
 This package contains the locale-aware static landing site implementation for
 Business.NJ.Gov. It uses the Next.js App Router, renders Grove-based page
