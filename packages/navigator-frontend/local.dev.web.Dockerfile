@@ -14,7 +14,7 @@ COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 
 COPY packages/navigator-frontend/package.json ./packages/navigator-frontend/
 COPY packages/shared/package.json ./packages/shared/
-COPY api/package.json ./api/
+COPY packages/navigator-backend/package.json ./packages/navigator-backend/
 COPY packages/infrastructure/package.json ./packages/infrastructure/
 COPY packages/email-templates/package.json ./packages/email-templates/
 COPY packages/content/package.json ./packages/content/

@@ -27,6 +27,7 @@ packages/navigator-frontend/node_modules
 .pnp.js
 
 api/lib
+packages/navigator-backend/lib
 
 # scripts
 get-user-location-output.csv
@@ -68,6 +69,7 @@ packages/navigator-frontend/out_*
 .env
 packages/navigator-frontend/.env
 api/.env
+packages/navigator-backend/.env
 
 packages/navigator-frontend/cypress/videos
 packages/navigator-frontend/cypress/results
@@ -105,6 +107,10 @@ api/jspm_packages
 api/.serverless
 api/.webpack
 api/.dynamodb
+packages/navigator-backend/jspm_packages
+packages/navigator-backend/.serverless
+packages/navigator-backend/.webpack
+packages/navigator-backend/.dynamodb
 
 # IDE settings
 .vscode/launch.json
@@ -127,9 +133,12 @@ packages/navigator-frontend/src/lib/cms/CollectionMap.json
 # React Email generated templates
 api/src/functions/messagingService/email-templates/*.html
 api/src/functions/messagingService/email-templates/*.txt
+packages/navigator-backend/src/functions/messagingService/email-templates/*.html
+packages/navigator-backend/src/functions/messagingService/email-templates/*.txt
 
 # Generated user schema (produced by generate:user-schema, prebuild, prestart)
 api/src/domain/userSchema.generated.ts
+packages/navigator-backend/src/domain/userSchema.generated.ts
 
 .claude/settings.json
 claude.local.md

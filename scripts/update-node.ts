@@ -21,7 +21,7 @@ interface NodeRelease {
 const filesToUpdateDots = [
   ".nvmrc",
   "package.json",
-  "api/package.json",
+  "packages/navigator-backend/package.json",
   "BuilderImage.Dockerfile",
   "WebApp.Dockerfile",
 ];

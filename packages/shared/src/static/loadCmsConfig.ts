@@ -2,12 +2,12 @@ import fs from "node:fs";
 import path from "node:path";
 import * as yaml from "js-yaml";
 import type { CmsConfig } from "../types/types";
+import { getContentDirectory } from "./contentDirectory";
 
 const configPath = path.join(process.cwd(), "public", "mgmt", "config.yml");
 const configPathTest = path.join(
-  process.cwd(),
+  getContentDirectory(),
   "..",
-  "packages",
   "navigator-frontend",
   "public",
   "mgmt",

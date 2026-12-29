@@ -11,7 +11,7 @@
       "**",
       "!pnpm-lock.yaml",
       "!.claude",
-      "!api/wiremock/__files/tax-clearance-success.json",
+      "!packages/navigator-backend/wiremock/__files/tax-clearance-success.json",
       "!packages/navigator-frontend/public",
       "!**/*.svg",
       "!**/*.min.js"
@@ -47,7 +47,7 @@
       }
     },
     {
-      "includes": ["api/**"],
+      "includes": ["packages/navigator-backend/**"],
       "linter": {
         "rules": {
           "style": {
@@ -73,7 +73,7 @@
       }
     },
     {
-      "includes": ["api/src/db/migrations/**"],
+      "includes": ["packages/navigator-backend/src/db/migrations/**"],
       "linter": {
         "rules": {
           "style": {
@@ -88,7 +88,11 @@
       }
     },
     {
-      "includes": ["api/scripts/**", "packages/email-templates/**", "packages/infrastructure/**"],
+      "includes": [
+        "packages/navigator-backend/scripts/**",
+        "packages/email-templates/**",
+        "packages/infrastructure/**"
+      ],
       "linter": {
         "rules": {
           "style": {
@@ -99,7 +103,10 @@
       }
     },
     {
-      "includes": ["api/.dependency-cruiser.mjs", "api/jest-dynalite-config.cjs"],
+      "includes": [
+        "packages/navigator-backend/.dependency-cruiser.mjs",
+        "packages/navigator-backend/jest-dynalite-config.cjs"
+      ],
       "linter": {
         "rules": {
           "style": {
@@ -186,7 +193,7 @@
       }
     },
     {
-      "includes": ["shared/**", "api/**", "packages/navigator-frontend/**"],
+      "includes": ["shared/**", "packages/navigator-backend/**", "packages/navigator-frontend/**"],
       "linter": {
         "rules": {
           "style": {
@@ -211,7 +218,7 @@
     {
       "includes": [
         "shared/**/*.test.*",
-        "api/**/*.test.*",
+        "packages/navigator-backend/**/*.test.*",
         "packages/navigator-frontend/**/*.test.*"
       ],
       "linter": {
@@ -278,7 +285,7 @@
       }
     },
     {
-      "includes": ["api/scripts/**", "packages/email-templates/build.tsx"],
+      "includes": ["packages/navigator-backend/scripts/**", "packages/email-templates/build.tsx"],
       "linter": {
         "rules": {
           "suspicious": {
@@ -289,7 +296,7 @@
       }
     },
     {
-      "includes": ["api/src/libs/logWriter.ts"],
+      "includes": ["packages/navigator-backend/src/libs/logWriter.ts"],
       "linter": {
         "rules": {
           "suspicious": {
@@ -368,7 +375,7 @@
     // Last, so the frontend overrides above can't re-enable rules for them.
     {
       "includes": [
-        "api/src/functions/messagingService/emails/**/*.html",
+        "packages/navigator-backend/src/functions/messagingService/emails/**/*.html",
         "packages/navigator-frontend/src/powerautomate/**/*.html"
       ],
       "linter": { "enabled": false }

@@ -1,9 +1,12 @@
 import { randomBytes } from "node:crypto";
 import { createSeededRandom } from "./createSeededRandom";
+import { installReplayableRandomValues } from "./replayableRandomValues";
 
 type TestGlobalThis = {
   testRandomSeeds: Map<string, string>;
 };
+
+let restoreRandomValues: (() => void) | undefined;
 
 beforeEach(() => {
   const currentTestName = expect.getState().currentTestName;
@@ -20,4 +23,10 @@ beforeEach(() => {
   const randomSeed = process.env.RANDOM_SEED || randomBytes(32).toString("hex");
   (global as unknown as TestGlobalThis).testRandomSeeds.set(currentTestName, randomSeed);
   Math.random = createSeededRandom({ seed: randomSeed });
+  restoreRandomValues = installReplayableRandomValues();
+});
+
+afterEach(() => {
+  restoreRandomValues?.();
+  restoreRandomValues = undefined;
 });

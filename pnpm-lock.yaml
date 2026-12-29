@@ -333,6 +333,9 @@ importers:
       express:
         specifier: 5.3.0
         version: 5.3.0(supports-color@11.0.0)
+      express-rate-limit:
+        specifier: 8.7.6
+        version: 8.7.6(express@5.3.0(supports-color@11.0.0))(supports-color@11.0.0)
       fast-deep-equal:
         specifier: 3.1.5
         version: 3.1.5
@@ -764,7 +767,126 @@ importers:
         specifier: 3.13.3
         version: 3.13.3
 
-  api:
+  packages/content:
+    dependencies:
+      gray-matter:
+        specifier: 4.0.3
+        version: 4.0.3
+    devDependencies:
+      '@businessnjgov/content-types':
+        specifier: workspace:*
+        version: link:../content-types
+      '@businessnjgov/shared':
+        specifier: workspace:*
+        version: link:../shared
+      '@types/node':
+        specifier: 26.6.12
+        version: 26.6.12
+      '@typescript/native':
+        specifier: npm:typescript@7.1.2
+        version: typescript@7.1.2
+      '@vitest/coverage-v8':
+        specifier: 5.1.2
+        version: 5.1.2(vitest@5.1.2)
+      cspell:
+        specifier: 10.7.0
+        version: 10.7.0
+      rimraf:
+        specifier: 6.1.6
+        version: 6.1.6
+      tsconfig-paths:
+        specifier: 4.2.0
+        version: 4.2.0
+      tsx:
+        specifier: 4.23.16
+        version: 4.23.16
+      typescript:
+        specifier: npm:@typescript/typescript6@6.0.2
+        version: '@typescript/typescript6@6.0.2'
+      vitest:
+        specifier: 5.1.2
+        version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(happy-dom@20.14.6)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.109.0)(terser@5.51.4)(tsx@4.23.16)(yaml@2.9.1))
+
+  packages/content-types:
+    devDependencies:
+      '@typescript/native':
+        specifier: npm:typescript@7.1.2
+        version: typescript@7.1.2
+      cspell:
+        specifier: 10.7.0
+        version: 10.7.0
+      rimraf:
+        specifier: 6.1.6
+        version: 6.1.6
+      typescript:
+        specifier: npm:@typescript/typescript6@6.0.2
+        version: '@typescript/typescript6@6.0.2'
+
+  packages/email-templates:
+    dependencies:
+      '@react-email/render':
+        specifier: 2.3.2
+        version: 2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react:
+        specifier: 19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: 19.3.1
+        version: 19.3.1(react@19.3.1)
+      react-email:
+        specifier: 6.11.23
+        version: 6.11.23(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      tsx:
+        specifier: 4.23.16
+        version: 4.23.16
+
+  packages/infrastructure:
+    dependencies:
+      '@businessnjgov/navigator-backend':
+        specifier: workspace:*
+        version: link:../navigator-backend
+      constructs:
+        specifier: 10.8.1
+        version: 10.8.1
+      dotenv:
+        specifier: 18.0.10
+        version: 18.0.10
+    devDependencies:
+      '@jest/globals':
+        specifier: 30.5.2
+        version: 30.5.2(supports-color@11.0.0)
+      '@types/jest':
+        specifier: 30.0.0
+        version: 30.0.0
+      '@types/node':
+        specifier: 26.6.12
+        version: 26.6.12
+      '@typescript/native':
+        specifier: npm:typescript@7.1.2
+        version: typescript@7.1.2
+      aws-cdk:
+        specifier: 2.1152.0
+        version: 2.1152.0
+      aws-cdk-lib:
+        specifier: 2.279.0
+        version: 2.279.0(constructs@10.8.1)
+      esbuild:
+        specifier: 0.28.2
+        version: 0.28.2
+      jest:
+        specifier: 30.5.2
+        version: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@11.0.0)(ts-node@10.9.2(@swc/core@1.16.32(@swc/helpers@0.5.24))(@types/node@26.6.12)(@typescript/typescript6@6.0.2))
+      ts-node:
+        specifier: 10.9.2
+        version: 10.9.2(@swc/core@1.16.32(@swc/helpers@0.5.24))(@types/node@26.6.12)(@typescript/typescript6@6.0.2)
+      tsx:
+        specifier: 4.23.16
+        version: 4.23.16
+      typescript:
+        specifier: npm:@typescript/typescript6@6.0.2
+        version: '@typescript/typescript6@6.0.2'
+
+  packages/navigator-backend:
     dependencies:
       '@aws-crypto/client-node':
         specifier: 5.0.2
@@ -807,7 +929,7 @@ importers:
         version: 3.996.11(@aws-sdk/client-dynamodb@3.1197.0)
       '@businessnjgov/shared':
         specifier: workspace:*
-        version: link:../packages/shared
+        version: link:../shared
       '@smithy/node-http-handler':
         specifier: 4.14.2
         version: 4.14.2
@@ -829,6 +951,9 @@ importers:
       express:
         specifier: 5.3.0
         version: 5.3.0(supports-color@11.0.0)
+      express-rate-limit:
+        specifier: 8.7.6
+        version: 8.7.6(express@5.3.0(supports-color@11.0.0))(supports-color@11.0.0)
       gray-matter:
         specifier: 4.0.3
         version: 4.0.3
@@ -956,125 +1081,6 @@ importers:
       wiremock:
         specifier: 3.13.3
         version: 3.13.3
-
-  packages/content:
-    dependencies:
-      gray-matter:
-        specifier: 4.0.3
-        version: 4.0.3
-    devDependencies:
-      '@businessnjgov/content-types':
-        specifier: workspace:*
-        version: link:../content-types
-      '@businessnjgov/shared':
-        specifier: workspace:*
-        version: link:../shared
-      '@types/node':
-        specifier: 26.6.12
-        version: 26.6.12
-      '@typescript/native':
-        specifier: npm:typescript@7.1.2
-        version: typescript@7.1.2
-      '@vitest/coverage-v8':
-        specifier: 5.1.2
-        version: 5.1.2(vitest@5.1.2)
-      cspell:
-        specifier: 10.7.0
-        version: 10.7.0
-      rimraf:
-        specifier: 6.1.6
-        version: 6.1.6
-      tsconfig-paths:
-        specifier: 4.2.0
-        version: 4.2.0
-      tsx:
-        specifier: 4.23.16
-        version: 4.23.16
-      typescript:
-        specifier: npm:@typescript/typescript6@6.0.2
-        version: '@typescript/typescript6@6.0.2'
-      vitest:
-        specifier: 5.1.2
-        version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(happy-dom@20.14.6)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.109.0)(terser@5.51.4)(tsx@4.23.16)(yaml@2.9.1))
-
-  packages/content-types:
-    devDependencies:
-      '@typescript/native':
-        specifier: npm:typescript@7.1.2
-        version: typescript@7.1.2
-      cspell:
-        specifier: 10.7.0
-        version: 10.7.0
-      rimraf:
-        specifier: 6.1.6
-        version: 6.1.6
-      typescript:
-        specifier: npm:@typescript/typescript6@6.0.2
-        version: '@typescript/typescript6@6.0.2'
-
-  packages/email-templates:
-    dependencies:
-      '@react-email/render':
-        specifier: 2.3.2
-        version: 2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      react:
-        specifier: 19.3.1
-        version: 19.3.1
-      react-dom:
-        specifier: 19.3.1
-        version: 19.3.1(react@19.3.1)
-      react-email:
-        specifier: 6.11.23
-        version: 6.11.23(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
-      tsx:
-        specifier: 4.23.16
-        version: 4.23.16
-
-  packages/infrastructure:
-    dependencies:
-      '@businessnjgovnavigator/api':
-        specifier: workspace:*
-        version: link:../../api
-      constructs:
-        specifier: 10.8.1
-        version: 10.8.1
-      dotenv:
-        specifier: 18.0.10
-        version: 18.0.10
-    devDependencies:
-      '@jest/globals':
-        specifier: 30.5.2
-        version: 30.5.2(supports-color@11.0.0)
-      '@types/jest':
-        specifier: 30.0.0
-        version: 30.0.0
-      '@types/node':
-        specifier: 26.6.12
-        version: 26.6.12
-      '@typescript/native':
-        specifier: npm:typescript@7.1.2
-        version: typescript@7.1.2
-      aws-cdk:
-        specifier: 2.1152.0
-        version: 2.1152.0
-      aws-cdk-lib:
-        specifier: 2.279.0
-        version: 2.279.0(constructs@10.8.1)
-      esbuild:
-        specifier: 0.28.2
-        version: 0.28.2
-      jest:
-        specifier: 30.5.2
-        version: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@11.0.0)(ts-node@10.9.2(@swc/core@1.16.32(@swc/helpers@0.5.24))(@types/node@26.6.12)(@typescript/typescript6@6.0.2))
-      ts-node:
-        specifier: 10.9.2
-        version: 10.9.2(@swc/core@1.16.32(@swc/helpers@0.5.24))(@types/node@26.6.12)(@typescript/typescript6@6.0.2)
-      tsx:
-        specifier: 4.23.16
-        version: 4.23.16
-      typescript:
-        specifier: npm:@typescript/typescript6@6.0.2
-        version: '@typescript/typescript6@6.0.2'
 
   packages/navigator-frontend:
     dependencies:
@@ -8516,6 +8522,12 @@ packages:
   expect@30.5.2:
     resolution: {integrity: sha512-0LNuMvs8/5mRYhnCR4k+lGV7fqPMs6Bnksda4S3zsCUmdxBpAn4zU4NNzXdq1pMKe/H4W5t/zVIDSJ/H3e0vDA==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
+
+  express-rate-limit@8.7.6:
+    resolution: {integrity: sha512-dJhOEVq65pkGdDvM1sw/w8FbZTC+zvbfK53sW/7wXLnIaNw6p9lD9R5jz87T1XAyOKrxU8ICDlibW9VvlZ9p4Q==}
+    engines: {node: '>= 16'}
+    peerDependencies:
+      express: '>= 4.11'
 
   express@5.3.0:
     resolution: {integrity: sha512-qCqy1xSoaugxOD4IVHb1ZWdkvCF2W3aE2okKouWj8VwJ+ztskSiXoBnCSJqfKT+cVPJhuJqe9YLbY425+Zh00g==}
@@ -21952,6 +21964,14 @@ snapshots:
       jest-message-util: 30.5.1
       jest-mock: 30.5.2
       jest-util: 30.5.1
+
+  express-rate-limit@8.7.6(express@5.3.0(supports-color@11.0.0))(supports-color@11.0.0):
+    dependencies:
+      debug: 4.4.3(supports-color@11.0.0)
+      express: 5.3.0(supports-color@11.0.0)
+      ip-address: 10.7.8
+    transitivePeerDependencies:
+      - supports-color
 
   express@5.3.0(supports-color@11.0.0):
     dependencies:

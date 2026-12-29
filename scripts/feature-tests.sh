@@ -24,7 +24,7 @@ echo "🚀 build shared library"
 pnpm --filter @businessnjgov/shared run build
 
 echo "🚀 starting wiremock"
-pnpm --filter @businessnjgovnavigator/api run start:wiremock:with-port --port ${WIREMOCK_PORT} &
+pnpm --filter @businessnjgov/navigator-backend run start:wiremock:with-port --port ${WIREMOCK_PORT} &
 while ! echo exit | nc localhost ${WIREMOCK_PORT}; do sleep 1; done
 
 echo "🚀 starting api"
@@ -38,7 +38,7 @@ export GOV_DELIVERY_BASE_URL=http://localhost:${WIREMOCK_PORT}
 export FORMATION_API_BASE_URL=http://localhost:${WIREMOCK_PORT}
 export SKIP_SAVE_DOCUMENTS_TO_S3=true
 export USE_FAKE_SELF_REG=true
-pnpm --filter @businessnjgovnavigator/api run start &
+pnpm --filter @businessnjgov/navigator-backend run start &
 while ! echo exit | nc localhost ${API_PORT}; do sleep 1; done
 
 # need to start api before building webapp so that it can query for municipalities

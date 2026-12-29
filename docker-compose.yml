@@ -15,8 +15,8 @@ services:
     depends_on:
       - dynamodb-local
     volumes:
-      - ./api/users-dynamodb-schema.json:/users-dynamodb-schema.json:ro
-      - ./api/businesses-dynamodb-schema.json:/businesses-dynamodb-schema.json:ro
+      - ./packages/navigator-backend/users-dynamodb-schema.json:/users-dynamodb-schema.json:ro
+      - ./packages/navigator-backend/businesses-dynamodb-schema.json:/businesses-dynamodb-schema.json:ro
     environment:
       - AWS_ACCESS_KEY_ID=local
       - AWS_SECRET_ACCESS_KEY=local
@@ -53,31 +53,31 @@ services:
   # wiremock:
   #   build:
   #     context: .
-  #     dockerfile: ./api/local.dev.wiremock.Dockerfile
+  #     dockerfile: ./packages/navigator-backend/local.dev.wiremock.Dockerfile
   #   platform: linux/amd64
   #   volumes:
   #     - .:/workspace
   #     - wiremock_modules:/root/.jdeploy
-  #   working_dir: /workspace/api
+  #   working_dir: /workspace/packages/navigator-backend
   #   ports:
   #     - "9000:9000"
 
   # api:
   #   build:
   #     context: .
-  #     dockerfile: ./api/local.dev.api.Dockerfile
+  #     dockerfile: ./packages/navigator-backend/local.dev.api.Dockerfile
   #   depends_on:
   #     dynamodb-init:
   #       condition: service_completed_successfully
   #   volumes:
-  #     - ./api/src:/workspace/api/src
-  #     - ./api/scripts:/workspace/api/scripts
+  #     - ./packages/navigator-backend/src:/workspace/packages/navigator-backend/src
+  #     - ./packages/navigator-backend/scripts:/workspace/packages/navigator-backend/scripts
   #     - ~/.aws/credentials:/root/.aws/credentials:ro
-  #   working_dir: /workspace/api
+  #   working_dir: /workspace/packages/navigator-backend
   #   ports:
   #     - "5002:5002"
   #   env_file:
-  #     - ./api/.env
+  #     - ./packages/navigator-backend/.env
   #   environment:
   #     - AWS_ACCESS_KEY_ID=local
   #     - AWS_REGION=us-east-1

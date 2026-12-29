@@ -2,7 +2,7 @@
 
 React Email workspace for building static HTML and plaintext email templates.
 The messaging service Lambda reads generated templates from
-`api/src/functions/messagingService/email-templates/` at runtime.
+`packages/navigator-backend/src/functions/messagingService/email-templates/` at runtime.
 
 ## Commands
 
@@ -27,7 +27,7 @@ copy of `next`). Keep it in root, at the same version as `react-email`.
 - Email React components live in `emails/`.
 - Shared email components live in `components/`.
 - `build.tsx` imports each email component and writes generated `.html` and
-  `.txt` files to `api/src/functions/messagingService/email-templates/`.
+  `.txt` files to `packages/navigator-backend/src/functions/messagingService/email-templates/`.
 - When adding an email, update `build.tsx` and commit both the source component
   and generated template output.
 

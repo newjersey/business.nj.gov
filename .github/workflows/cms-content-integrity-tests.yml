@@ -22,4 +22,4 @@ jobs:
         uses: ./.github/actions/configure-and-build
 
       - name: Run Content Integrity Tests
-        run: pnpm --filter @businessnjgovnavigator/api run cms-integrity-tests
+        run: pnpm --filter @businessnjgov/navigator-backend run cms-integrity-tests

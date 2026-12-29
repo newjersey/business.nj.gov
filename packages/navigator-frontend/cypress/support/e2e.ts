@@ -14,11 +14,13 @@
 // ***********************************************************
 /// <reference types="cypress" />
 
+import { installReplayableRandomValues } from "@businessnjgov/shared";
 import seedrandom from "seedrandom";
 import "./commands";
 import type { LighthouseConfig, LighthouseThresholds, Pa11yThresholds } from "./types";
 
 const testRandomSeeds = new Map();
+let restoreRandomValues: (() => void) | undefined;
 
 const isRelevantSuite = () => {
   let testSuite = Cypress.expose("SUITE");
@@ -46,9 +48,12 @@ beforeEach(function () {
     Math.random().toString(36).slice(2);
   testRandomSeeds.set(testName, randomSeed);
   seedrandom(randomSeed, { global: true });
+  restoreRandomValues = installReplayableRandomValues();
 });
 
 afterEach(function () {
+  restoreRandomValues?.();
+  restoreRandomValues = undefined;
   if (!isRelevantSuite()) {
     this.skip();
   }

@@ -18,7 +18,7 @@ content tooling.
 
 This repository is a pnpm workspace with three applications:
 
-- [`api/`](api/) is an **Express** backend deployed as an **AWS Lambda**
+- [`packages/navigator-backend/`](packages/navigator-backend/) is an **Express** backend deployed as an **AWS Lambda**
   function using **AWS Cloud Development Kit**. It connects to an **AWS
   DynamoDB** instance that is also configured through **Terraform**.
 - [`packages/navigator-frontend/`](packages/navigator-frontend/) is the My Account application, built with **React** and
@@ -103,8 +103,8 @@ Before you can run locally, you will need to:
 
 - create a `./packages/navigator-frontend/.env` that includes all the values laid out in the
   `./packages/navigator-frontend/.env-template` file.
-- create a `./api/.env` that includes all the values laid out in the
-  `./api/.env-template` file.
+- create a `./packages/navigator-backend/.env` that includes all the values laid out in the
+  `./packages/navigator-backend/.env-template` file.
 - install [uv](https://docs.astral.sh/uv/) and set up the Python environment if
   working on Python helper scripts.
   1. **Install the uv version pinned in `pyproject.toml`** (if you haven't
@@ -351,12 +351,12 @@ should make use of the `useUserData` wrapper around this hook.
 
 ## Backend deep-dive
 
-The backend code lives in `./api`. It uses
+The backend code lives in `./packages/navigator-backend`. It uses
 [AWS Cloud Development Kit (CDK)](https://docs.aws.amazon.com/cdk/v2/guide/home.html)
 for handling the integration with AWS Lambdas.
 
 We use CDK to deploy the backend app. The backend app itself is defined in
-`api/src/functions/express/app.ts` and is mostly a regular Express app, except
+`packages/navigator-backend/src/functions/express/app.ts` and is mostly a regular Express app, except
 it wraps its export in `serverless-http` to become a handler. Locally, the
 Express app runs normally. API gateway routing is configured using AWS CDK in
 the `packages/infrastructure/lib/apiStack.ts` file, which defines the config structure that
@@ -405,7 +405,7 @@ If you want to change the structure of the `UserData` object, there is a helper
 script that creates and updates most of the relevant code at
 `./scripts/generate-new-migration.sh`. It takes the following actions:
 
-1. **Creates a new file** in `./api/src/db/migrations` and names it
+1. **Creates a new file** in `./packages/navigator-backend/src/db/migrations` and names it
    `v{X}_{migration_description}.ts` where `{X}` is replaced by the next
    successive version and `{migration_description}` is a snake-cased name
    describing the data being changed in the migration.
@@ -423,7 +423,7 @@ script that creates and updates most of the relevant code at
      You should also test it to verify transformations are executed properly.
 
 4. **Adds the migration function to the list** of functions in
-   `./api/src/db/migrations/migrations.ts`. This array should be ordered by
+   `./packages/navigator-backend/src/db/migrations/migrations.ts`. This array should be ordered by
    ascending version number.
 
 5. **Changes the types** in `types.ts` for `UserData` (and `factories` and
