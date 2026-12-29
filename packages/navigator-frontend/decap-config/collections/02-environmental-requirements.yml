@@ -7,7 +7,7 @@ collections:
 
   - name: "environmental-requirements-section"
     label: "Environmental Requirements - Config"
-    files:
+    files: &environmentalQuestionnaireFiles
       - label: "Environment Questionnaire Tasks"
         name: "env-questionnaire-task"
         file: packages/content/src/fieldConfig/env-questionnaire.json
@@ -327,3 +327,9 @@ collections:
                   - { label: Summary Line 2, name: summaryLineTwo, widget: markdown }
                   - { label: Callout, name: callout, widget: text }
                   - { label: Callout Redo Prompt, name: calloutRedo, widget: text }
+
+  - name: "environmental-compliance-section"
+    label: "Environmental Compliance - Legacy Workflow"
+    hide: true
+    publish: true
+    files: *environmentalQuestionnaireFiles

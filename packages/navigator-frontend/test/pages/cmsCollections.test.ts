@@ -5,6 +5,7 @@ import * as yaml from "js-yaml";
 
 interface CmsCollection {
   readonly label: string;
+  readonly hide?: boolean;
   readonly fields?: ReadonlyArray<{ readonly name: string }>;
 }
 
@@ -25,9 +26,12 @@ describe("CMS search groups", () => {
       const config = yaml.load(fs.readFileSync(filePath, "utf8")) as CmsConfig;
       return config.collections;
     });
+  const visibleCmsConfigCollections = cmsConfigCollections.filter(
+    (collection) => collection.hide !== true,
+  );
 
   it("lists the same collection labels as the CMS", () => {
-    const cmsLabels = cmsConfigCollections
+    const cmsLabels = visibleCmsConfigCollections
       .filter((collection) => !isNavigationHeading(collection))
       .map((collection) => collection.label)
       .sort();
@@ -37,7 +41,7 @@ describe("CMS search groups", () => {
   });
 
   it("uses the same section headings as the CMS", () => {
-    const cmsHeadings = cmsConfigCollections
+    const cmsHeadings = visibleCmsConfigCollections
       .filter(isNavigationHeading)
       .map((collection) => collection.label)
       .sort();

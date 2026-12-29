@@ -14,7 +14,7 @@ for (const collection of fs.readdirSync(collectionDirectory)) {
   const collectionData = data.collections;
 
   for (const section of collectionData) {
-    if (section.name.endsWith("-label")) continue;
+    if (section.name.endsWith("-label") || section.hide === true) continue;
 
     const label = section.label;
     const collectionName = section.name;
