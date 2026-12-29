@@ -1,6 +1,6 @@
 # packages/static-site/
 
-Locale-aware static landing site (`@businessnjgovnavigator/static-site`). Next.js App Router with
+Locale-aware static landing site (`@businessnjgov/static-site`). Next.js App Router with
 `next-intl` i18n, NJWDS components, and Playwright accessibility tests. Deployed to ECS/Fargate.
 
 **Toolchain differs from the rest of the repo:** uses **Vitest** (not Jest). Its `biome.json`
