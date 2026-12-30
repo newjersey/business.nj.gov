@@ -6,6 +6,7 @@
     "**/node_modules/**",
     "out/**",
     "packages/navigator-frontend/out/**",
+    "packages/navigator-frontend/src/components/njwds/iconNames.ts",
     "package.json",
     "packages/content/lib/industry.json",
     "packages/content/test/**",

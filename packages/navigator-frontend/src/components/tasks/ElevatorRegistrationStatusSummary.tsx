@@ -9,6 +9,7 @@ import { Box } from "@mui/material";
 import type { ReactElement } from "react";
 import { HorizontalLine } from "@/components/HorizontalLine";
 import { Icon } from "@/components/njwds/Icon";
+import type { IconName } from "@/components/njwds/iconNames";
 import { UnStyledButton } from "@/components/njwds-extended/UnStyledButton";
 import { UserDataErrorAlert } from "@/components/UserDataErrorAlert";
 import { useConfig } from "@/lib/data-hooks/useConfig";
@@ -24,7 +25,7 @@ interface Props {
 type CardDisplayDetails = {
   headerColor: string;
   bodyColor: string;
-  icon: string;
+  icon: IconName;
   iconTextColor: string;
 };
 
@@ -51,11 +52,18 @@ export const ElevatorRegistrationStatusSummary = (props: Props): ReactElement =>
           icon: "cancel",
           iconTextColor: "text-error-darker",
         };
+      case "Cancelled":
+        return {
+          headerColor: "bg-info-dark",
+          bodyColor: "bg-info-extra-light",
+          icon: "do_not_disturb",
+          iconTextColor: "",
+        };
       default:
         return {
           headerColor: "bg-info-dark",
           bodyColor: "bg-info-extra-light",
-          icon: "",
+          icon: "help",
           iconTextColor: "",
         };
     }
