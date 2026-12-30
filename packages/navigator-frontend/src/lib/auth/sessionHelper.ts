@@ -2,6 +2,13 @@ import type { ResourcesConfig } from "@aws-amplify/core";
 import { Sha256 } from "@aws-crypto/sha256-browser";
 import { S3RequestPresigner } from "@aws-sdk/s3-request-presigner";
 import { formatUrl } from "@aws-sdk/util-format-url";
+import {
+  getSignInProvider,
+  MYNJ_PROVIDER_NAME,
+  PROFILE_NJ_PROVIDER_NAME,
+  resolveSignedInUserId,
+  type SignedInUserClaims,
+} from "@businessnjgov/shared/signedInUser";
 import { HttpRequest } from "@smithy/protocol-http";
 import { parseUrl } from "@smithy/url-parser";
 import { Amplify } from "aws-amplify";
@@ -31,6 +38,7 @@ type CognitoIdPayload = {
   token_use: string;
   "custom:myNJUserKey": string;
   "custom:identityId": string | undefined;
+  "custom:profileNJResidentId"?: string;
   identities: CognitoIdentityPayload[] | undefined;
 };
 
@@ -83,13 +91,21 @@ export const triggerSignOut = async (): Promise<void> => {
   await signOut();
 };
 
-export const triggerSignIn = async (): Promise<void> => {
+const signInWithProvider = async (providerName: string): Promise<void> => {
   configureAmplify();
   await signInWithRedirect({
     provider: {
-      custom: "myNJ",
+      custom: providerName,
     },
   });
+};
+
+export const triggerSignIn = async (): Promise<void> => {
+  await signInWithProvider(MYNJ_PROVIDER_NAME);
+};
+
+export const triggerProfileNJSignIn = async (): Promise<void> => {
+  await signInWithProvider(PROFILE_NJ_PROVIDER_NAME);
 };
 
 export const getSignedS3Link = async (value: string, expires?: number): Promise<string> => {
@@ -148,12 +164,11 @@ const cognitoPayloadToActiveUser = ({
   cognitoPayload: CognitoIdPayload;
   encounteredMyNjLinkingError?: boolean | undefined;
 }): ActiveUser => {
-  const myNJIdentityPayload = cognitoPayload.identities?.find((it) => {
-    return it.providerName === "myNJ";
-  });
+  const claims: SignedInUserClaims = cognitoPayload;
   return {
-    id: myNJIdentityPayload?.userId || cognitoPayload.sub,
+    id: resolveSignedInUserId(claims),
     email: cognitoPayload.email,
     encounteredMyNjLinkingError,
+    signInProvider: getSignInProvider(claims),
   };
 };
