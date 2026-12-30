@@ -33,9 +33,9 @@ collections:
     delete: true
     sortable_fields: ["name", "id", "category"]
     create: true
-    editor:
+    editor: &anytimeActionTasksEditor
       preview: true
-    fields:
+    fields: &anytimeActionTasksFields
       - { label: "Internal Notes", name: "notesMd", widget: "markdown", required: false }
       - {
           label: "Id",
@@ -137,6 +137,20 @@ collections:
           widget: "string",
           required: false,
         }
+
+  - name: "anytime-action-tasks-reinstatements"
+    label: "Anytime Actions Tasks - Reinstatements (Legacy Workflow)"
+    folder: "packages/content/src/anytime-action-tasks"
+    summary: "{{name}} - {{category[0]}} - {{category[1]}}"
+    identifier_field: "{{id}}"
+    slug: "{{fields.id}}"
+    delete: true
+    sortable_fields: ["name", "id", "category"]
+    create: true
+    hide: true
+    publish: true
+    editor: *anytimeActionTasksEditor
+    fields: *anytimeActionTasksFields
 
   - name: "anytime-action-license-reinstatements"
     label: "Anytime Action With Consumer Affairs License Integrations (Reinstatements)"
