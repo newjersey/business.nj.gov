@@ -383,7 +383,11 @@ describe("onboarding - shared", () => {
       });
       renderPage({
         userData: generateUserDataForBusiness(business, {
-          user: generateUser({ id: business.userId, myNJUserKey: undefined }),
+          user: generateUser({
+            id: business.userId,
+            myNJUserKey: undefined,
+            onboardedAsLearningUser: false,
+          }),
         }),
         isAuthenticated: IsAuthenticated.TRUE,
       });
