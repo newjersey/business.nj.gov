@@ -171,15 +171,6 @@ export const TaskProgressCheckbox = (props: Props): ReactElement => {
     }
   };
 
-  const getIcon = (): string => {
-    switch (currentTaskProgress) {
-      case "TO_DO":
-        return "";
-      case "COMPLETED":
-        return "check";
-    }
-  };
-
   const getAdditionalAriaContext = (): string => {
     if (isFormationTask(props.taskId)) {
       if (getNextStatus() === "COMPLETED") {
@@ -203,7 +194,7 @@ export const TaskProgressCheckbox = (props: Props): ReactElement => {
         aria-label={`update task status. ${getAdditionalAriaContext()}`}
         aria-labelledby={props.taskId}
         onClick={isDisabled ? undefined : (): void => setToNextStatus()}
-        className={`cursor-pointer margin-neg-105 padding-105 usa-button--unstyled task-checkbox-base ${styles.hover}`}
+        className={`display-block cursor-pointer margin-neg-105 padding-105 usa-button--unstyled task-checkbox-base ${styles.hover}`}
         {...(isDisabled ? { disabled: true } : {})}
       >
         <span
@@ -214,7 +205,7 @@ export const TaskProgressCheckbox = (props: Props): ReactElement => {
           }
           style={{ width: "22px", height: "22px" }}
         >
-          <Icon iconName={getIcon()} />
+          {currentTaskProgress === "COMPLETED" && <Icon iconName="check" />}
         </span>
       </button>
     );

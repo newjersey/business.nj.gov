@@ -1,5 +1,6 @@
 import { render } from "@testing-library/react";
 import { Icon } from "@/components/njwds/Icon";
+import type { IconName } from "@/components/njwds/iconNames";
 
 describe("<Icon />", () => {
   it("references the named icon in the NJWDS sprite", () => {
@@ -14,7 +15,7 @@ describe("<Icon />", () => {
     const iconNameWithMarkup =
       'mail"></use><image href="https://example.com/a.png"></image><use xlink:href="';
 
-    const { container } = render(<Icon iconName={iconNameWithMarkup} />);
+    const { container } = render(<Icon iconName={iconNameWithMarkup as IconName} />);
 
     expect(container.querySelector("image")).toBeNull();
     expect(container.querySelectorAll("svg use")).toHaveLength(1);
