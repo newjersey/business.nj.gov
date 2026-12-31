@@ -12,8 +12,10 @@ import {
   HEALTH_CHECK_SERVICE,
   NAVIGATOR_DB_CLIENT,
   NAVIGATOR_WEBSERVICE,
+  PROD_STAGE,
   USERS_TABLE,
 } from "./constants";
+import { createProdAlerts } from "./prodAlerts";
 
 export interface MonitoringStackProps extends StackProps {
   stage: string;
@@ -639,12 +641,14 @@ export class MonitoringStack extends Stack {
         endpoint: "https://global.sns-api.chatbot.amazonaws.com",
       });
 
+      const healthCheckAlarms: cloudwatch.Alarm[] = [];
       for (const [key, endpoint] of Object.entries(HEALTH_CHECK_ENDPOINTS)) {
         const metric = new cloudwatch.Metric({
           namespace: "BFS/Navigator",
           metricName: "HealthCheckError",
           statistic: "Sum",
-          period: Duration.seconds(300),
+          // Matches the half-hourly schedule, so two datapoints are two consecutive runs.
+          period: Duration.minutes(30),
           dimensionsMap: {
             Stage: props.stage,
             Endpoint: endpoint,
@@ -658,12 +662,22 @@ export class MonitoringStack extends Stack {
           evaluationPeriods: 2,
           datapointsToAlarm: 2,
           comparisonOperator: cloudwatch.ComparisonOperator.GREATER_THAN_OR_EQUAL_TO_THRESHOLD,
-          treatMissingData: cloudwatch.TreatMissingData.NOT_BREACHING,
+          // Checks do not run overnight, so an ongoing outage should not look resolved.
+          treatMissingData: cloudwatch.TreatMissingData.IGNORE,
         });
 
         healthCheckAlarm.addAlarmAction(new cloudwatch_actions.SnsAction(healthCheckErrorTopic));
         healthCheckAlarm.addOkAction(new cloudwatch_actions.SnsAction(healthCheckErrorTopic));
         healthCheckAlarm.applyRemovalPolicy(RemovalPolicy.RETAIN);
+        healthCheckAlarms.push(healthCheckAlarm);
+      }
+
+      if (props.stage === PROD_STAGE) {
+        createProdAlerts({
+          scope: this,
+          apiLogGroup,
+          existingAlarms: [...healthCheckAlarms, selfRegAlarm],
+        });
       }
     }
   }

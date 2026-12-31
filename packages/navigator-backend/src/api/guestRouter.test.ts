@@ -93,6 +93,19 @@ describe("guestRouter", () => {
       expect(response.status).toEqual(StatusCodes.BAD_REQUEST);
     });
 
+    it.each([
+      ["empty", "?query="],
+      ["only spaces", "?query=%20%20"],
+      ["missing", ""],
+      ["repeated", "?query=first&query=second"],
+    ])("returns Bad Request without searching when the name is %s", async (_, queryString) => {
+      const response = await request(app).get(`/business-name-availability${queryString}`);
+
+      expect(response.status).toEqual(StatusCodes.BAD_REQUEST);
+      expect(response.body).toEqual({ error: "BAD_INPUT" });
+      expect(timeStampBusinessSearch.search).not.toHaveBeenCalled();
+    });
+
     it("returns Internal Server Error if name search errors", async () => {
       timeStampBusinessSearch.search.mockRejectedValue({});
       const response = await request(app).get(`/business-name-availability?query=apple%20bee%27s`);

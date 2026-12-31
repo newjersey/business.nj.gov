@@ -17,6 +17,9 @@ export const NAVIGATOR_DB_CLIENT = "NavigatorDBClient";
 export const HEALTH_CHECK_SERVICE = "HealthCheckService";
 export const ECS_SERVICE_NAME = "bfs-navigator";
 export const ECS_CLUSTER_NAME = "bfs_container_cluster";
+/** CloudWatch dimension for the prod My Account load balancer, which is managed outside CDK. */
+export const NAVIGATOR_LOAD_BALANCER_FULL_NAME = "app/bfs-navigator-lb/003bae684cddb96d";
+export const PROD_ALERTS_SLACK_CHANNEL_NAME = "bizx-alerts-prod";
 /** Shared ECS cluster name for every static-site service in an AWS account. */
 export const STATIC_SITE_CLUSTER_NAME = "bfs-static-site";
 /** STAGE tag value for static-site resources shared by every stage in an AWS account. */
