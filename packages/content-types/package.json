@@ -18,7 +18,7 @@
   "devDependencies": {
     "@typescript/native": "npm:typescript@7.1.2",
     "cspell": "10.7.0",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   }
 }

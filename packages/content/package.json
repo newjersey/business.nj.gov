@@ -27,7 +27,7 @@
     "@typescript/native": "npm:typescript@7.1.2",
     "@vitest/coverage-v8": "5.1.2",
     "cspell": "10.7.0",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "tsconfig-paths": "4.2.0",
     "tsx": "4.23.16",
     "typescript": "npm:@typescript/typescript6@6.0.2",
