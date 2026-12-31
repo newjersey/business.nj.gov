@@ -1,5 +1,6 @@
 import { generateUserData } from "@businessnjgov/shared";
 import {
+  type ElevatorSafetyRegistration,
   generateElevatorSafetyRegistration,
   generateElevatorSafetyRegistrationSummary,
 } from "@businessnjgov/shared/elevatorSafety";
@@ -9,7 +10,7 @@ import { generateTask } from "@/test/factories";
 import { WithStatefulUserData } from "@/test/mock/withStatefulUserData";
 
 describe("<ElevatorRegistrationStatusSummary />", () => {
-  const renderSummaryWithStatus = (status: string): void => {
+  const renderSummary = (registration: Partial<ElevatorSafetyRegistration>): void => {
     render(
       <WithStatefulUserData initialUserData={generateUserData({})}>
         <ElevatorRegistrationStatusSummary
@@ -17,7 +18,7 @@ describe("<ElevatorRegistrationStatusSummary />", () => {
           address={{ address1: "123 street", municipalityName: "Town Name" }}
           onEdit={jest.fn()}
           summary={generateElevatorSafetyRegistrationSummary({
-            registrations: [generateElevatorSafetyRegistration({ status })],
+            registrations: [generateElevatorSafetyRegistration(registration)],
           })}
         />
       </WithStatefulUserData>,
@@ -29,22 +30,31 @@ describe("<ElevatorRegistrationStatusSummary />", () => {
   };
 
   it("shows a check icon for an approved registration", () => {
-    renderSummaryWithStatus("Approved");
+    renderSummary({ status: "Approved" });
     expect(getStatusIcon().innerHTML).toContain("#check_circle");
   });
 
   it("shows a cancel icon for a rejected registration", () => {
-    renderSummaryWithStatus("Rejected");
+    renderSummary({ status: "Rejected" });
     expect(getStatusIcon().innerHTML).toContain("#cancel");
   });
 
   it("shows a do not disturb icon for a cancelled registration", () => {
-    renderSummaryWithStatus("Cancelled");
+    renderSummary({ status: "Cancelled" });
     expect(getStatusIcon().innerHTML).toContain("#do_not_disturb");
   });
 
   it("shows a help icon for an unrecognized status", () => {
-    renderSummaryWithStatus("UNRECOGNIZED STATUS");
+    renderSummary({ status: "UNRECOGNIZED STATUS" });
     expect(getStatusIcon().innerHTML).toContain("#help");
+  });
+
+  it.each([
+    { dateStarted: "2026-01-04T12:00:00Z", displayedDate: "January 4, 2026" },
+    { dateStarted: "2026-12-21T12:00:00Z", displayedDate: "December 21, 2026" },
+  ])("shows $displayedDate as the application date", ({ dateStarted, displayedDate }) => {
+    renderSummary({ dateStarted });
+
+    expect(screen.getByTestId("registration-0-date")).toHaveTextContent(displayedDate);
   });
 });
