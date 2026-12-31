@@ -324,7 +324,9 @@ export class LambdaStack extends Stack {
         entry: path.join(__dirname, "../../navigator-backend/src/functions/healthCheck/app.ts"),
         handler: "handler",
         runtime: Runtime.NODEJS_26_X,
-        timeout: Duration.seconds(30),
+        // Each check waits on API Gateway, which takes 29 seconds to give up on a hung dependency.
+        // A 30-second limit could stop this Lambda before it reports that failure.
+        timeout: Duration.seconds(60),
         memorySize: 1024,
         ephemeralStorageSize: Size.mebibytes(512),
         ...vpcProps,

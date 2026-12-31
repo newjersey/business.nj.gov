@@ -83,6 +83,16 @@ describe("LambdaStack", () => {
     }).not.toThrow();
   });
 
+  test("gives the healthCheck Lambda longer than API Gateway's 29-second limit", () => {
+    const healthCheck = Object.values(
+      template.findResources("AWS::Lambda::Function", {
+        Properties: { FunctionName: "businessnjgov-api-v2-local-healthCheck" },
+      }),
+    )[0].Properties;
+
+    expect(healthCheck.Timeout).toBe(60);
+  });
+
   test("creates the updateExternalStatus Lambda with correct environment variables", () => {
     expect(() => {
       template.hasResourceProperties("AWS::Lambda::Function", {

@@ -69,6 +69,32 @@ describe("healthCheck", () => {
   });
 
   it.each([
+    ["passes", 0, { data: { success: true } }],
+    ["fails", 1, { data: { success: false } }],
+  ])(
+    "reports a HealthCheckError value for every endpoint when a check %s",
+    async (_, value, response) => {
+      mockAxios.get.mockResolvedValue(response);
+      mockCloudWatchSend.mockReset();
+
+      const results = await runHealthChecks(logger);
+
+      const reported = mockCloudWatchSend.mock.calls.map(
+        ([command]) => command.input.MetricData[0],
+      );
+      expect(reported).toHaveLength(Object.keys(results).length);
+      expect(reported).toContainEqual(
+        expect.objectContaining({
+          MetricName: "HealthCheckError",
+          Dimensions: expect.arrayContaining([{ Name: "Endpoint", Value: "self" }]),
+          Value: value,
+        }),
+      );
+      expect(reported.every((metric) => metric.Value === value)).toBe(true);
+    },
+  );
+
+  it.each([
     [
       "fails",
       (): void => {
