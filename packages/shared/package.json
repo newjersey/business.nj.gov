@@ -41,7 +41,7 @@
     "cspell": "10.7.0",
     "jest": "30.5.2",
     "jest-junit": "17.0.0",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "seedrandom": "3.0.5",
     "ts-node": "10.9.2",
     "tsconfig-paths": "4.2.0",

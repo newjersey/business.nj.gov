@@ -134,7 +134,7 @@
     "jest-junit": "17.0.0",
     "next-router-mock": "1.0.5",
     "raw-loader": "4.0.2",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "sass": "1.109.0",
     "sass-loader": "17.2.0",
     "storybook": "11.1.0",
