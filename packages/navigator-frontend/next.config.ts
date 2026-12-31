@@ -63,6 +63,8 @@ const nextConfig: NextConfig = {
   },
   staticPageGenerationTimeout: 120,
   experimental: {
+    // Keeps `next dev` from adding upgrade instructions to the tracked AGENTS.md.
+    agentUpgrade: false,
     largePageDataBytes: 4.096 * 1024 * 1024,
   },
   async redirects() {
