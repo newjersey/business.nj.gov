@@ -28,21 +28,31 @@ const healthCheck = async (type: string, url: string, logger: LogWriterType): Pr
     .then(async (response: AxiosResponse): Promise<Status> => {
       if (response.data.success === true) {
         logger.LogInfo(`Health Check Status - Endpoint: ${type}: PASS`);
+        await sendMetric({ endpoint: type, errorCount: 0 }, logger);
         return "PASS";
       } else {
         logger.LogError(`Health Check Status - Endpoint: ${type}: FAIL`, response.data);
-        await sendMetric(type, logger);
+        await sendMetric({ endpoint: type, errorCount: 1 }, logger);
         return "FAIL";
       }
     })
     .catch(async (error: AxiosError): Promise<Status> => {
       logger.LogError(`Health Check Status - Endpoint: ${type}: FAIL ERROR`, error);
-      await sendMetric(type, logger);
+      await sendMetric({ endpoint: type, errorCount: 1 }, logger);
       return "ERROR";
     });
 };
 
-const sendMetric = async (endpoint: string, logger: LogWriterType): Promise<void> => {
+interface HealthCheckMetric {
+  readonly endpoint: string;
+  readonly errorCount: 0 | 1;
+}
+
+// Passing checks report 0 so that an alarm can tell "healthy" apart from "not running".
+const sendMetric = async (
+  { endpoint, errorCount }: HealthCheckMetric,
+  logger: LogWriterType,
+): Promise<void> => {
   try {
     await cw.send(
       new PutMetricDataCommand({
@@ -54,7 +64,7 @@ const sendMetric = async (endpoint: string, logger: LogWriterType): Promise<void
               { Name: "Endpoint", Value: endpoint },
               { Name: "Stage", Value: process.env.STAGE ?? "unknown" },
             ],
-            Value: 1,
+            Value: errorCount,
             Unit: "Count",
           },
         ],

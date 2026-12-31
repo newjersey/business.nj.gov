@@ -6,5 +6,5 @@ export const handler = async (): Promise<void> => {
   const isLocal = STAGE === "local";
 
   const logger = isLocal ? ConsoleLogWriter : LogWriter(`HealthCheckService/${STAGE}`, "ApiLogs");
-  if (!["content", "testing"].includes(STAGE)) runHealthChecks(logger);
+  if (!["content", "testing"].includes(STAGE)) await runHealthChecks(logger);
 };

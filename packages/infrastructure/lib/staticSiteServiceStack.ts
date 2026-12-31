@@ -4,6 +4,7 @@ import * as ec2 from "aws-cdk-lib/aws-ec2";
 import * as ecr from "aws-cdk-lib/aws-ecr";
 import * as ecs from "aws-cdk-lib/aws-ecs";
 import * as elbv2 from "aws-cdk-lib/aws-elasticloadbalancingv2";
+import * as iam from "aws-cdk-lib/aws-iam";
 import * as logs from "aws-cdk-lib/aws-logs";
 import * as sns from "aws-cdk-lib/aws-sns";
 import type { Construct } from "constructs";
@@ -154,6 +155,7 @@ export class StaticSiteServiceStack extends Stack {
       stage: props.stage,
       cluster,
       service,
+      loadBalancer,
       targetGroup,
       desiredCount: STATIC_SITE_DESIRED_COUNT,
       alarmTopic,
@@ -236,6 +238,17 @@ export class StaticSiteServiceStack extends Stack {
       protocol: sns.SubscriptionProtocol.HTTPS,
       endpoint: "https://global.sns-api.chatbot.amazonaws.com",
     });
+
+    // The deployment failure rule attaches a policy to this topic, which replaces the default one
+    // that lets CloudWatch alarms in the account publish.
+    alarmTopic.addToResourcePolicy(
+      new iam.PolicyStatement({
+        actions: ["sns:Publish"],
+        principals: [new iam.ServicePrincipal("cloudwatch.amazonaws.com")],
+        resources: [alarmTopic.topicArn],
+        conditions: { StringEquals: { "aws:SourceAccount": this.account } },
+      }),
+    );
 
     alarmTopic.applyRemovalPolicy(RemovalPolicy.RETAIN);
     applyStandardTags(alarmTopic, stage);
