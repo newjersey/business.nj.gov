@@ -32,6 +32,9 @@ export interface CreateStaticSiteAlarmsProps {
   /** Fargate service whose running task count is monitored. */
   readonly service: ecs.FargateService;
 
+  /** ALB whose own 5xx responses are monitored. */
+  readonly loadBalancer: elbv2.ApplicationLoadBalancer;
+
   /** ALB target group whose health and 5xx metrics are monitored. */
   readonly targetGroup: elbv2.ApplicationTargetGroup;
 
@@ -60,7 +63,7 @@ export interface CreateStaticSiteDeploymentFailureRuleProps {
   readonly alarmTopic: sns.ITopic;
 }
 
-/** Create CloudWatch alarms for target health, target 5xx responses, and running task count. */
+/** Create CloudWatch alarms for target health, 5xx responses, and running task count. */
 export const createStaticSiteAlarms = (props: CreateStaticSiteAlarmsProps): void => {
   const unhealthyTargetAlarm = new cloudwatch.Alarm(props.scope, "StaticSiteUnhealthyTargetAlarm", {
     alarmName: `${props.stage}-${STATIC_SITE_SERVICE_BASE_NAME}-unhealthy-targets`,
@@ -86,6 +89,23 @@ export const createStaticSiteAlarms = (props: CreateStaticSiteAlarmsProps): void
     comparisonOperator: cloudwatch.ComparisonOperator.GREATER_THAN_OR_EQUAL_TO_THRESHOLD,
     treatMissingData: cloudwatch.TreatMissingData.NOT_BREACHING,
   });
+  // The ALB returns an isolated 5xx most hours, so only a burst indicates an outage.
+  const loadBalancerFiveHundredAlarm = new cloudwatch.Alarm(
+    props.scope,
+    "StaticSiteLoadBalancer5xxAlarm",
+    {
+      alarmName: `${props.stage}-${STATIC_SITE_SERVICE_BASE_NAME}-load-balancer-5xx`,
+      metric: props.loadBalancer.metrics.httpCodeElb(elbv2.HttpCodeElb.ELB_5XX_COUNT, {
+        period: STATIC_SITE_ALARM_PERIOD,
+        statistic: "Sum",
+      }),
+      threshold: 10,
+      evaluationPeriods: 1,
+      datapointsToAlarm: 1,
+      comparisonOperator: cloudwatch.ComparisonOperator.GREATER_THAN_OR_EQUAL_TO_THRESHOLD,
+      treatMissingData: cloudwatch.TreatMissingData.NOT_BREACHING,
+    },
+  );
   const runningTaskCountAlarm = new cloudwatch.Alarm(
     props.scope,
     "StaticSiteRunningTaskCountAlarm",
@@ -109,7 +129,12 @@ export const createStaticSiteAlarms = (props: CreateStaticSiteAlarmsProps): void
     },
   );
 
-  for (const alarm of [unhealthyTargetAlarm, targetFiveHundredAlarm, runningTaskCountAlarm]) {
+  for (const alarm of [
+    unhealthyTargetAlarm,
+    targetFiveHundredAlarm,
+    loadBalancerFiveHundredAlarm,
+    runningTaskCountAlarm,
+  ]) {
     alarm.addAlarmAction(new cloudwatchActions.SnsAction(props.alarmTopic));
     alarm.addOkAction(new cloudwatchActions.SnsAction(props.alarmTopic));
     alarm.applyRemovalPolicy(RemovalPolicy.RETAIN);

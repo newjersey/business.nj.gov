@@ -311,6 +311,48 @@ describe("StaticSiteServiceStack", () => {
     });
   });
 
+  test("lets CloudWatch alarms and EventBridge publish to the static-site alert topic", () => {
+    const template = createStaticSiteTemplate("prod");
+    const policies = Object.values(template.findResources("AWS::SNS::TopicPolicy"));
+    const statements = policies.flatMap((policy) => policy.Properties.PolicyDocument.Statement);
+
+    expect(statements).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          Action: "sns:Publish",
+          Effect: "Allow",
+          Principal: { Service: "cloudwatch.amazonaws.com" },
+          Condition: { StringEquals: { "aws:SourceAccount": TEST_AWS_ACCOUNT_ID } },
+        }),
+        expect.objectContaining({
+          Action: "sns:Publish",
+          Effect: "Allow",
+          Principal: { Service: "events.amazonaws.com" },
+        }),
+      ]),
+    );
+  });
+
+  test("alarms when the load balancer itself returns a burst of 5xx responses", () => {
+    const template = createStaticSiteTemplate("prod");
+    const alarm = Object.values(
+      template.findResources("AWS::CloudWatch::Alarm", {
+        Properties: { AlarmName: "prod-bfs-static-site-load-balancer-5xx" },
+      }),
+    )[0]?.Properties;
+
+    expect(alarm).toMatchObject({
+      Namespace: "AWS/ApplicationELB",
+      MetricName: "HTTPCode_ELB_5XX_Count",
+      Period: 300,
+      Statistic: "Sum",
+      Threshold: 10,
+      ComparisonOperator: "GreaterThanOrEqualToThreshold",
+      TreatMissingData: "notBreaching",
+      AlarmActions: [{ Ref: expect.stringContaining("StaticSiteAlarmTopic") }],
+    });
+  });
+
   test("does not create per-stage ECS clusters", () => {
     const template = createStaticSiteTemplate("dev");
 
