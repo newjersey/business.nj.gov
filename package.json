@@ -113,7 +113,7 @@
     "serverless-http": "4.0.0",
     "simple-oauth2": "5.1.0",
     "swr": "2.5.1",
-    "unified": "11.0.5",
+    "unified": "11.0.6",
     "unist-util-visit": "5.2.0",
     "uuid": "14.0.3",
     "winston": "3.19.0",
