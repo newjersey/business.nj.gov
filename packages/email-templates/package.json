@@ -2,10 +2,10 @@
   "name": "@businessnjgov/email-templates",
   "type": "module",
   "dependencies": {
-    "@react-email/render": "2.3.2",
+    "@react-email/render": "2.3.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-email": "6.11.23",
+    "react-email": "6.11.24",
     "tsx": "4.23.16"
   },
   "scripts": {
